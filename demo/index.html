@@ -418,6 +418,47 @@
       </div>
 
       <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title" data-i18n-html="g6Title">Gate 6: Lossless 2-Bit Cartridges (<code>753.2 KB</code>, 6.84&times;) &amp; Shortcomings Closure</h2>
+            <p class="card-desc" data-i18n="g6Desc">Real bit-packed uint8 weights (148–152 KB each), exact shared-prefix KV compile speedup, and few-shot / variable-scale OOD boundary.</p>
+          </div>
+          <span class="badge badge-green" id="q2TotalBadge">5 files &middot; 753.2 KB Q2</span>
+        </div>
+        <div class="grid-eq" style="margin-top:8px;">
+          <div class="table-wrap">
+            <table class="data-table" id="q2SummaryTable">
+              <thead>
+                <tr>
+                  <th data-i18n="thMethod">Method (g=64)</th>
+                  <th>KB</th>
+                  <th>OP Hyb</th>
+                  <th>MM Hyb</th>
+                  <th>TA Hyb</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="prefixKvTable">
+              <thead>
+                <tr>
+                  <th data-i18n="thTask">Task</th>
+                  <th>Unshared</th>
+                  <th>Prefix-KV</th>
+                  <th>Speedup</th>
+                  <th>Argmax</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <p id="g6BoundaryNote" style="font-size:12px;color:var(--text-muted);margin:10px 0 0;"></p>
+      </div>
+
+      <div class="card">
         <h2 class="card-title" style="margin-bottom:10px;" data-i18n="limTitle">Honest Scope &amp; Limitations</h2>
         <div class="grid-3" id="limitationsGrid"></div>
       </div>

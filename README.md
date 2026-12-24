@@ -17,8 +17,9 @@
 
 - **Zero-Server Live Demo (English default, `?lang=zh` Traditional Chinese):** https://temporal-softbus-demo.pages.dev/
 - **Free Google Colab T4 Notebook (custom multi-scene stories, novel hot-swap, team allocation):** [notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb](https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb)
-- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v5_preprint.pdf`](paper/TemporalSoftBus_v5_preprint.pdf)) *(DOI reserved on draft; live once published)*
-- **All 5 Exported FP16 Cartridges (`5.031 MB` total, standard `.safetensors`):** [`cartridges/`](cartridges/manifest.json)
+- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_preprint.pdf`](paper/TemporalSoftBus_v6_preprint.pdf) · latest v6; v5 draft DOI reserved)
+- **All 5 Exported FP16 Cartridges (`5.031 MB`):** [`cartridges/`](cartridges/manifest.json) &nbsp;|&nbsp; **Real Bit-Packed 2-Bit Cartridges (`753.16 KB`, `6.84×` lossless):** [`cartridges_q2/`](cartridges_q2/manifest.json)
+- **Zero-Contamination Novel Benchmark (`CleanWhodunit-8×12`):** [`data/clean_whodunit_8x12.json`](data/clean_whodunit_8x12.json)
 - **Verified Experiment Summaries & ToMi Split:** [`data/results/`](data/results/) & [`data/tomi_test_200.json`](data/tomi_test_200.json)
 
 ## Key Highlights
@@ -38,9 +39,17 @@
   - Zero-tuning `Llama-3.2-3B-4bit + SoftBus-Def`: **`68.3%`** (`82/120`), outperforming `Qwen3.8-27B-8bit Direct` (**`55.8%`**, `67/120`, `+12.5 pp`, `p_cl = 0.0156`).
 - **3-Seed Differentiable `~1.0 MB` FP16 Cartridges vs. Feature-Matched `No-Graph + Soft-IR` Controls:**
   - Gains concentrate specifically on temporal **`OP`** (`67.6%` Hybrid vs. `45.2%` `SeqConv+Soft-IR` and `52.1%` `SoftIR-Only`, `p_cl < 0.0002`); candidly at parity on **`MM`** (`57.9%` vs. `56.4%`) and below on **`TA`** (`67.2%` vs. `73.6%` `ChoiceMLP+Soft-IR`).
-- **Full-Length Novel Hot-Swap & Pretraining Contamination Audit:**
+- **Full-Length Novel Hot-Swap, Anonymization Decomposition & `CleanWhodunit-8×12`:**
   - Compresses 56K–59K words into `275–385 KB` causal chapter cartridges (*Styles* Orig `MRR₂ = 0.929`, *Hound* `MRR₂ = 0.625`).
-  - **100% Entity-Anonymizing *Styles*** (0 residual original names) collapses culprit `MRR₂` from **`0.929 -> 0.159` (`#1 -> #7`, `Hard-SAT 12/13 UNSAT`)** — directly exposing classic detective pretraining memorization.
+  - **100% Entity-Anonymizing *Styles*** drops `MRR₂` `0.929 → 0.159` (`#1 → #7`), while adding deterministic coreference + 2-sentence rolling context rescues **`MRR₂ = 0.786` (`#2`)** — decomposing `~81%` window truncation vs. `~19%` residual memorization.
+  - **`CleanWhodunit-8×12`** (8 fictional 12-ch, 6-suspect mysteries, `21.2 KB/book`, 0% memorization): **`SoftBus MRR₂ = 0.729`** (mean final rank `1.38`, Top-1 `62.5%`, `No-Lie` Top-1 `75.0%` at `MRR₂ = 0.707`) vs. `Mention-Frequency` (`0.0%`, `0.333`) and `Hard-SAT` (`0.0%`, `0.247`).
+- **Gate 6 — Lossless 2-Bit Cartridges, Prefix-KV Speedup & Structural Prior Boundary:**
+  - **Real bit-packed 2-bit cartridges (`uint8`, 4 codes/byte):** `5,151.85 KB` FP16 → **`753.16 KB`** (`6.84×`, **`148.5–152.5 KB`** each, `4.74–5.18 ms` CPU load+unpack+forward) with **100.0% FP16 prediction agreement** on `OP` (`67.3%`) / `MM` (`57.9%`) Hybrid and **99.9%** on `TA` (`67.9%` vs. `67.7%`).
+  - **Exact Shared-Prefix KV-Cache compile speedup (`Qwen3-1.7B`):** **`2.12×` `OP`** (`2,043 → 965 ms`), **`2.13×` `MM`** (`5,457 → 2,566 ms`), **`5.39×` `TA`** (`3,905 → 725 ms`), `median Δp <= 4e-5`, `98.4–99.1%` argmax parity.
+  - **Structural prior boundary:** At `n_train = 16`, 2-bit `OP Hybrid` leads No-Graph+Soft-IR **`66.7% vs. 42.2% (+24.5 pp)`** and role-conditioned `TA` leads **`66.7% vs. 44.1% (+22.6 pp)`**; on variable-scale OOD, factor graphs lead fixed-arity ceilings by **`+35.4 pp`** (`TA P=6, H=6`: `87.5% vs. 52.1%`) and **`+29.2 pp`** (`MM S=6`: `60.5% vs. 31.3%`).
+
+![Gate 6 2-Bit Quantization](paper/figures/fig5_cartridge_2bit_quant.png)
+![Gate 6 Shortcomings Closure](paper/figures/fig6_shortcomings_closure.png)
 
 ## Pure-PyTorch Quick Start (Zero MLX Required)
 
@@ -63,9 +72,11 @@ scenes = [
 pred_idx, energies, traj = solve_temporal_epistemic_belief(scenes, locs)
 print(locs[pred_idx], traj[-1]["phys_loc"], traj[-1]["belief_loc"])  # basket box basket
 
-# 2. Load exported FP16 compatibility cartridge directly in PyTorch
+# 2. Load exported FP16 (1.00 MB) OR real bit-packed 2-bit (148 KB, 6.84x lossless!) cartridge in PyTorch
 op_cart = load_cartridge("op_temporal", "cartridges/")  # 1.004 MB FP16
-gates = op_cart.gates(torch.randn(3, 2048))
+from temporal_softbus.quant2bit import load_q2_cartridge
+op_q2 = load_q2_cartridge("op_temporal", "cartridges_q2/")  # 148.45 KB Q2 uint8!
+gates = op_q2.gates(torch.randn(3, 2048))
 ```
 
 ## MLX ↔ PyTorch Numerical Parity (`tests/test_torch_mlx_parity.py`)

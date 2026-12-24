@@ -1,0 +1,528 @@
+{
+  "ab_shifts": {
+    "means": 1.375,
+    "motive": -1.625,
+    "opp": -3.375
+  },
+  "prefix_kv_benchmark": {
+    "op": {
+      "n_groups": 80,
+      "n_probes": 320,
+      "unshared_ms_per_story": 2043.0,
+      "cached_ms_per_story": 964.6,
+      "speedup_x": 2.12,
+      "mean_prob_diff": 0.01029,
+      "median_prob_diff": 0.0,
+      "max_prob_diff": 0.39976,
+      "mean_max_logit_diff": 0.3875,
+      "argmax_agree_pct": 98.44
+    },
+    "mm": {
+      "n_groups": 229,
+      "n_probes": 916,
+      "unshared_ms_per_story": 5456.9,
+      "cached_ms_per_story": 2566.4,
+      "speedup_x": 2.13,
+      "mean_prob_diff": 0.01308,
+      "median_prob_diff": 4e-05,
+      "max_prob_diff": 0.30164,
+      "mean_max_logit_diff": 0.4934,
+      "argmax_agree_pct": 99.02
+    },
+    "ta": {
+      "n_groups": 24,
+      "n_probes": 216,
+      "unshared_ms_per_story": 3905.0,
+      "cached_ms_per_story": 724.6,
+      "speedup_x": 5.39,
+      "mean_prob_diff": 0.01085,
+      "median_prob_diff": 0.0,
+      "max_prob_diff": 0.41123,
+      "mean_max_logit_diff": 0.5133,
+      "argmax_agree_pct": 99.07
+    }
+  },
+  "styles_anon_coref_rescue": {
+    "softbus": {
+      "final_rank": 2,
+      "mrr_all": 0.6564,
+      "mrr_second_half": 0.7857
+    },
+    "no_recency": {
+      "final_rank": 2,
+      "mrr_all": 0.6564,
+      "mrr_second_half": 0.7857
+    },
+    "no_lie": {
+      "final_rank": 2,
+      "mrr_all": 0.6538,
+      "mrr_second_half": 0.7857
+    },
+    "mention_freq": {
+      "final_rank": 2,
+      "mrr_all": 0.4487,
+      "mrr_second_half": 0.5714
+    },
+    "hard_sat": {
+      "final_rank": 7,
+      "mrr_all": 0.1473,
+      "mrr_second_half": 0.1429
+    },
+    "hard_sat_unsat_chapters": 0,
+    "n_chapters": 13,
+    "n_claims": 379,
+    "gt_rank_curve": [
+      2,
+      3,
+      5,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "residual_leaks": {
+      "Inglethorp": 0,
+      "Cavendish": 0,
+      "Poirot": 0,
+      "Hastings": 0,
+      "Bauerstein": 0,
+      "Styles": 0,
+      "Agatha Christie": 0
+    },
+    "compile_seconds": 189.4,
+    "culprit_mean_p_means": 0.4286
+  },
+  "clean_whodunit_8x12": {
+    "n_books": 8,
+    "n_chapters_per_book": 12,
+    "n_suspects_per_book": 6,
+    "mean_cartridge_kb": 21.23,
+    "total_compile_seconds": 164.9,
+    "methods": {
+      "softbus": {
+        "top1_acc": 0.625,
+        "mean_mrr_all": 0.5456,
+        "mean_mrr_second_half": 0.7291,
+        "mean_final_rank": 1.38
+      },
+      "no_recency": {
+        "top1_acc": 0.625,
+        "mean_mrr_all": 0.5366,
+        "mean_mrr_second_half": 0.7048,
+        "mean_final_rank": 1.38
+      },
+      "no_lie": {
+        "top1_acc": 0.75,
+        "mean_mrr_all": 0.5309,
+        "mean_mrr_second_half": 0.7066,
+        "mean_final_rank": 1.25
+      },
+      "mention_freq": {
+        "top1_acc": 0.0,
+        "mean_mrr_all": 0.301,
+        "mean_mrr_second_half": 0.3333,
+        "mean_final_rank": 3.0
+      },
+      "hard_sat": {
+        "top1_acc": 0.0,
+        "mean_mrr_all": 0.2569,
+        "mean_mrr_second_half": 0.2465,
+        "mean_final_rank": 4.0
+      }
+    },
+    "mean_hard_sat_unsat_rate": 0.0625,
+    "per_book": [
+      {
+        "softbus": {
+          "final_rank": 2,
+          "mrr_all": 0.3514,
+          "mrr_second_half": 0.4722
+        },
+        "no_recency": {
+          "final_rank": 2,
+          "mrr_all": 0.3514,
+          "mrr_second_half": 0.4722
+        },
+        "no_lie": {
+          "final_rank": 2,
+          "mrr_all": 0.3236,
+          "mrr_second_half": 0.4306
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.3153,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 5,
+          "mrr_all": 0.2167,
+          "mrr_second_half": 0.1889
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          5,
+          5,
+          5,
+          5,
+          3,
+          4,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "book_id": "clean_01",
+        "culprit": "Graham Patel",
+        "cartridge_kb": 21.33,
+        "compile_s": 20.7
+      },
+      {
+        "softbus": {
+          "final_rank": 1,
+          "mrr_all": 0.7986,
+          "mrr_second_half": 1.0
+        },
+        "no_recency": {
+          "final_rank": 1,
+          "mrr_all": 0.7986,
+          "mrr_second_half": 1.0
+        },
+        "no_lie": {
+          "final_rank": 1,
+          "mrr_all": 0.7986,
+          "mrr_second_half": 1.0
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.2875,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 2,
+          "mrr_all": 0.4653,
+          "mrr_second_half": 0.5
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          4,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "book_id": "clean_02",
+        "culprit": "Priya Deshmukh",
+        "cartridge_kb": 21.4,
+        "compile_s": 20.7
+      },
+      {
+        "softbus": {
+          "final_rank": 1,
+          "mrr_all": 0.7639,
+          "mrr_second_half": 1.0
+        },
+        "no_recency": {
+          "final_rank": 1,
+          "mrr_all": 0.7639,
+          "mrr_second_half": 1.0
+        },
+        "no_lie": {
+          "final_rank": 1,
+          "mrr_all": 0.7639,
+          "mrr_second_half": 1.0
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.3056,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 3,
+          "mrr_all": 0.2597,
+          "mrr_second_half": 0.2306
+        },
+        "hard_sat_unsat_chapters": 6,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "book_id": "clean_03",
+        "culprit": "Irene Petrov",
+        "cartridge_kb": 21.2,
+        "compile_s": 21.4
+      },
+      {
+        "softbus": {
+          "final_rank": 1,
+          "mrr_all": 0.4958,
+          "mrr_second_half": 0.7222
+        },
+        "no_recency": {
+          "final_rank": 1,
+          "mrr_all": 0.4819,
+          "mrr_second_half": 0.6944
+        },
+        "no_lie": {
+          "final_rank": 1,
+          "mrr_all": 0.4681,
+          "mrr_second_half": 0.6667
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.3014,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 4,
+          "mrr_all": 0.2444,
+          "mrr_second_half": 0.2333
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          3,
+          5,
+          4,
+          6,
+          3,
+          3,
+          2,
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "book_id": "clean_04",
+        "culprit": "Rohan Kulkarni",
+        "cartridge_kb": 21.31,
+        "compile_s": 20.8
+      },
+      {
+        "softbus": {
+          "final_rank": 2,
+          "mrr_all": 0.3958,
+          "mrr_second_half": 0.4722
+        },
+        "no_recency": {
+          "final_rank": 2,
+          "mrr_all": 0.3958,
+          "mrr_second_half": 0.4722
+        },
+        "no_lie": {
+          "final_rank": 2,
+          "mrr_all": 0.3958,
+          "mrr_second_half": 0.4722
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.3153,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 4,
+          "mrr_all": 0.2236,
+          "mrr_second_half": 0.2056
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "book_id": "clean_05",
+        "culprit": "Darius Ndiaye",
+        "cartridge_kb": 21.14,
+        "compile_s": 20.0
+      },
+      {
+        "softbus": {
+          "final_rank": 2,
+          "mrr_all": 0.3944,
+          "mrr_second_half": 0.5
+        },
+        "no_recency": {
+          "final_rank": 2,
+          "mrr_all": 0.3944,
+          "mrr_second_half": 0.5
+        },
+        "no_lie": {
+          "final_rank": 1,
+          "mrr_all": 0.4361,
+          "mrr_second_half": 0.5833
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.2875,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 6,
+          "mrr_all": 0.1694,
+          "mrr_second_half": 0.1667
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          5,
+          5,
+          4,
+          4,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "book_id": "clean_06",
+        "culprit": "Viktor Novak",
+        "cartridge_kb": 21.14,
+        "compile_s": 21.1
+      },
+      {
+        "softbus": {
+          "final_rank": 1,
+          "mrr_all": 0.5722,
+          "mrr_second_half": 0.8333
+        },
+        "no_recency": {
+          "final_rank": 1,
+          "mrr_all": 0.5306,
+          "mrr_second_half": 0.75
+        },
+        "no_lie": {
+          "final_rank": 1,
+          "mrr_all": 0.5097,
+          "mrr_second_half": 0.75
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.2875,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 5,
+          "mrr_all": 0.2042,
+          "mrr_second_half": 0.2
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          4,
+          5,
+          4,
+          6,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "book_id": "clean_07",
+        "culprit": "Trevor Osei",
+        "cartridge_kb": 21.16,
+        "compile_s": 19.3
+      },
+      {
+        "softbus": {
+          "final_rank": 1,
+          "mrr_all": 0.5931,
+          "mrr_second_half": 0.8333
+        },
+        "no_recency": {
+          "final_rank": 1,
+          "mrr_all": 0.5764,
+          "mrr_second_half": 0.75
+        },
+        "no_lie": {
+          "final_rank": 1,
+          "mrr_all": 0.5514,
+          "mrr_second_half": 0.75
+        },
+        "mention_freq": {
+          "final_rank": 3,
+          "mrr_all": 0.3083,
+          "mrr_second_half": 0.3333
+        },
+        "hard_sat": {
+          "final_rank": 3,
+          "mrr_all": 0.2722,
+          "mrr_second_half": 0.2472
+        },
+        "hard_sat_unsat_chapters": 0,
+        "n_chapters": 12,
+        "n_claims": 46,
+        "gt_rank_curve": [
+          3,
+          4,
+          3,
+          5,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "book_id": "clean_08",
+        "culprit": "Clara Hofmann",
+        "cartridge_kb": 21.19,
+        "compile_s": 20.9
+      }
+    ]
+  },
+  "total_seconds": 733.8
+}

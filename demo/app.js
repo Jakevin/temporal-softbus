@@ -78,6 +78,8 @@
       thFile: "Checkpoint",
       thRole: "Role",
       thSize: "FP16 MB",
+      g6Title: "Gate 6: Lossless 2-Bit Cartridges (<code>753.2 KB</code>, 6.84×) & Shortcomings Closure",
+      g6Desc: "Real bit-packed uint8 weights (148–152 KB each), exact shared-prefix KV compile speedup, and few-shot / variable-scale OOD boundary.",
       limTitle: "Honest Scope & Limitations",
       footer: "Temporal SoftBus Zero-Server Interactive Demo · Exact pure-JS factor-graph solvers verified against Python · Deployed on Cloudflare Pages",
       injectNoise: "Inject Noise",
@@ -161,6 +163,8 @@
       thFile: "權重檔案",
       thRole: "功能角色",
       thSize: "FP16 MB",
+      g6Title: "Gate 6：無損 2-Bit 真實打包卡匣（<code>753.2 KB</code>，6.84×）與短板補強",
+      g6Desc: "真實 4 codes/byte uint8 權重（單顆 148–152 KB）、Exact Shared-Prefix KV 編譯加速與少樣本／變動規模邊界。",
       limTitle: "研究邊界與誠實限制",
       footer: "Temporal SoftBus 零伺服器互動展示 · 純 JS 因子圖求解器與 Python 精確對齊 · 部署於 Cloudflare Pages",
       injectNoise: "注入雜訊",
@@ -722,7 +726,7 @@
       ["Styles (100% Anonymized)", sAnon.softbus_rank, sAnon.mention_freq_rank, sAnon.hard_sat_unsat_chapters, "13"],
       ["Hound (excl. victim, 6 sus.)", sHound.softbus_rank, sHound.mention_freq_rank, sHound.hard_sat_unsat_chapters, "15"],
     ];
-    document.querySelector("#novelAuditTable tbody").innerHTML = naRows.map((r, i) => `
+    let naHtml = naRows.map((r, i) => `
       <tr style="${i === 1 ? "background:var(--oi-vermilion-bg);" : ""}">
         <td><strong>${esc(r[0])}</strong></td>
         <td class="mono">${r[1].mrr_second_half.toFixed(3)}</td>
@@ -730,6 +734,70 @@
         <td class="mono">${r[2].mrr_second_half.toFixed(3)}</td>
         <td class="mono">${r[3]}/${r[4]}</td>
       </tr>`).join("");
+    if (bm.gate6) {
+      const sac = bm.gate6.styles_anon_coref;
+      const cw = bm.gate6.clean_whodunit_8x12;
+      naHtml += `
+        <tr style="background:var(--oi-green-bg);">
+          <td><strong>Styles (Anon.+Coref, 0 leaks)</strong></td>
+          <td class="mono"><strong>${sac.softbus.mrr_second_half.toFixed(3)}</strong></td>
+          <td class="mono">#${sac.softbus.final_rank}</td>
+          <td class="mono">${sac.mention_freq.mrr_second_half.toFixed(3)}</td>
+          <td class="mono">${sac.hard_sat_unsat_chapters}/13</td>
+        </tr>
+        <tr style="background:var(--oi-blue-bg);">
+          <td><strong>CleanWhodunit-8×12 (0% mem.)</strong></td>
+          <td class="mono"><strong>${cw.methods.softbus.mean_mrr_second_half.toFixed(3)}</strong></td>
+          <td class="mono">avg ${cw.methods.softbus.mean_final_rank.toFixed(2)}</td>
+          <td class="mono">${cw.methods.mention_freq.mean_mrr_second_half.toFixed(3)}</td>
+          <td class="mono">${(100 * cw.mean_hard_sat_unsat_rate).toFixed(1)}%</td>
+        </tr>`;
+    }
+    document.querySelector("#novelAuditTable tbody").innerHTML = naHtml;
+
+    // Gate 6: 2-Bit & Prefix-KV
+    if (bm.gate6) {
+      const g6 = bm.gate6;
+      document.getElementById("q2TotalBadge").textContent = `${g6.q2_manifest.count} files · ${g6.q2_manifest.total_q2_kb.toFixed(1)} KB (${g6.q2_manifest.total_compression_ratio}×)`;
+      const qRows = [
+        ["FP16 Baseline", "FP16"],
+        ["Asymmetric 2-bit", "PTQ_Asym_2bit_g64"],
+        ["SymMSE 2-bit", "PTQ_SymMSE_2bit_g64"],
+        ["Lloyd-Max 2-bit", "PTQ_LloydMax_2bit_g64"],
+        ["RHT+Lloyd-Max 2-bit", "PTQ_Hadamard_LloydMax_2bit_g64"],
+        ["QAT-STE 2-bit", "QAT_STE_LloydMax_2bit_g64"],
+        ["Ternary 1.58-bit", "Ternary_158_g64"],
+        ["RHT+LM 2-bit (g=256)", "Hadamard_LM_2bit_g256"],
+      ];
+      document.querySelector("#q2SummaryTable tbody").innerHTML = qRows.map(([lbl, key]) => {
+        const opR = g6.quant_2bit.op_hybrid[key];
+        const mmR = g6.quant_2bit.mm_hybrid[key];
+        const taR = g6.quant_2bit.ta_hybrid[key];
+        return `<tr style="${key === "PTQ_Hadamard_LloydMax_2bit_g64" ? "background:var(--oi-blue-bg);font-weight:700;" : ""}">
+          <td>${esc(lbl)}</td>
+          <td class="mono">${opR.est_kb.toFixed(0)}</td>
+          <td class="mono">${(100 * opR.mean).toFixed(1)}%</td>
+          <td class="mono">${(100 * mmR.mean).toFixed(1)}%</td>
+          <td class="mono">${(100 * taR.mean).toFixed(1)}%</td>
+        </tr>`;
+      }).join("");
+      const kv = g6.prefix_kv;
+      document.querySelector("#prefixKvTable tbody").innerHTML = [["OP", kv.op], ["MM", kv.mm], ["TA", kv.ta]].map(([nm, r]) => `
+        <tr>
+          <td class="mono"><strong>${nm}</strong></td>
+          <td class="mono">${r.unshared_ms_per_story.toFixed(0)} ms</td>
+          <td class="mono">${r.cached_ms_per_story.toFixed(0)} ms</td>
+          <td class="mono"><strong>${r.speedup_x.toFixed(2)}×</strong></td>
+          <td class="mono">${r.argmax_agree_pct.toFixed(1)}%</td>
+        </tr>`).join("");
+      const fsOp = g6.few_shot_curves.op["16"];
+      const fsTa = g6.few_shot_curves.ta["16"];
+      const vsTa = g6.variable_scale_ood.ta_variable_scale.P6_H6;
+      const vsMm = g6.variable_scale_ood.mm_variable_suspect_p_lie06.S6;
+      document.getElementById("g6BoundaryNote").textContent = LANG === "zh"
+        ? `結構先驗邊界：16 筆少樣本 OP 2-bit ${(100 * fsOp.hybrid_q2.mean).toFixed(1)}% vs. 無圖 ${(100 * fsOp.nograph_softir.mean).toFixed(1)}%；TA 角色條件化 ${(100 * fsTa.rc_factor_graph.mean).toFixed(1)}% vs. ${(100 * fsTa.nograph_softir.mean).toFixed(1)}%；變動規模 OOD TA(P=6,H=6) ${(100 * vsTa.softbus_acc).toFixed(1)}% vs. 固定3頭上限 ${(100 * vsTa.fixed_arity_3_upper_bound).toFixed(1)}%、MM(S=6) ${(100 * vsMm.softbus_acc).toFixed(1)}% vs. 固定2頭上限 ${(100 * vsMm.fixed_2_head_ceiling).toFixed(1)}%。`
+        : `Structural prior boundary: 16-shot OP 2-bit ${(100 * fsOp.hybrid_q2.mean).toFixed(1)}% vs. No-Graph ${(100 * fsOp.nograph_softir.mean).toFixed(1)}%; role-conditioned TA ${(100 * fsTa.rc_factor_graph.mean).toFixed(1)}% vs. ${(100 * fsTa.nograph_softir.mean).toFixed(1)}%; variable-scale OOD TA(P=6,H=6) ${(100 * vsTa.softbus_acc).toFixed(1)}% vs. fixed-3-head ${(100 * vsTa.fixed_arity_3_upper_bound).toFixed(1)}%, MM(S=6) ${(100 * vsMm.softbus_acc).toFixed(1)}% vs. fixed-2-head ${(100 * vsMm.fixed_2_head_ceiling).toFixed(1)}%.`;
+    }
 
     // Manifest & Parity
     const carts = bm.cartridges.cartridges;
