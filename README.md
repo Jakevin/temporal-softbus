@@ -2,9 +2,9 @@
 
 **Unified Soft-Energy Factor Graphs and Pluggable Compatibility Cartridges for Multi-Step Narrative Reasoning**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25606560.svg)](https://doi.org/10.5281/zenodo.25606560)
 [![Live Static Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Pages-0072B2)](https://temporal-softbus-demo.pages.dev/)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb)
-[![Preprint](https://img.shields.io/badge/Preprint-v5%20PDF-D55E00)](paper/TemporalSoftBus_v5_preprint.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-009E73.svg)](LICENSE)
 
 > **HsuChen Lo\***, **Chen-Yang Cheng†**  
@@ -17,7 +17,7 @@
 
 - **Zero-Server Live Demo (English default, `?lang=zh` Traditional Chinese):** https://temporal-softbus-demo.pages.dev/
 - **Free Google Colab T4 Notebook (custom multi-scene stories, novel hot-swap, team allocation):** [notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb](https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb)
-- **Preprint PDF (v5, venue-neutral):** [`paper/TemporalSoftBus_v5_preprint.pdf`](paper/TemporalSoftBus_v5_preprint.pdf) *(Zenodo DOI badge will be added once the draft preprint is published)*
+- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v5_preprint.pdf`](paper/TemporalSoftBus_v5_preprint.pdf)) *(DOI reserved on draft; live once published)*
 - **All 5 Exported FP16 Cartridges (`5.031 MB` total, standard `.safetensors`):** [`cartridges/`](cartridges/manifest.json)
 - **Verified Experiment Summaries & ToMi Split:** [`data/results/`](data/results/) & [`data/tomi_test_200.json`](data/tomi_test_200.json)
 
@@ -107,7 +107,9 @@ temporal-softbus/
 @misc{lo2026temporalsoftbus,
   title={Temporal SoftBus: Unified Soft-Energy Factor Graphs and Pluggable Compatibility Cartridges for Multi-Step Narrative Reasoning},
   author={Lo, HsuChen and Cheng, Chen-Yang},
-  year={2026},
-  url={https://github.com/Jakevin/temporal-softbus}
+  publisher={Zenodo},
+  doi={10.5281/zenodo.25606560},
+  url={https://doi.org/10.5281/zenodo.25606560},
+  year={2026}
 }
 ```
