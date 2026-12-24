@@ -312,6 +312,7 @@
       traceCard.style.display = "none";
     }
 
+    const sScroll = document.getElementById("epScenesList").scrollTop;
     // Scene cards
     document.getElementById("epScenesList").innerHTML = scenes.map((sc) => {
       const isBad = !!epCorrupted[sc.scene_idx];
@@ -333,6 +334,7 @@
         </div>
       </div>`;
     }).join("");
+    document.getElementById("epScenesList").scrollTop = sScroll;
     document.querySelectorAll("[data-ep-corrupt]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const sidx = btn.dataset.epCorrupt;
@@ -348,7 +350,7 @@
 
   function renderEpTrajSvg(traj, locs) {
     const svg = document.getElementById("epTrajSvg");
-    const W = 600, H = 220, ml = 128, mr = 24, mt = 26, mb = 34;
+    const W = 600, H = 220, ml = 128, mr = 24, mt = 38, mb = 34;
     if (!traj || !traj.length) { svg.innerHTML = ""; return; }
     const pw = W - ml - mr, ph = H - mt - mb;
     const xAt = (i) => traj.length === 1 ? ml + pw / 2 : ml + (i / (traj.length - 1)) * pw;
@@ -655,7 +657,7 @@
     // Bar chart: MuSR OP/MM/TA + ToMi FB
     renderBarChartSvg(document.getElementById("musrBarSvg"), [
       { label: "OP", vals: [100 * findM(op, "Direct"), 100 * findM(op, "CoT"), 100 * findM(op, "Hard_State"), 100 * findM(op, "SoftBus_Cal")] },
-      { label: "MM", vals: [100 * findM(mm, "Direct"), 100 * bm.mm_cot1024.cot1024.accuracy, 100 * findM(mm, "Hard_SAT"), 100 * findM(mm, "SoftBus_Cal")] },
+      { label: "MM", vals: [100 * findM(mm, "Direct"), 100 * bm.mm_cot1024.accuracy, 100 * findM(mm, "Hard_SAT"), 100 * findM(mm, "SoftBus_Cal")] },
       { label: "TA", vals: [100 * findM(ta, "Direct"), 100 * findM(ta, "CoT"), 100 * findM(ta, "Hard_SAT"), 100 * findM(ta, "SoftBus_Cal")] },
       { label: "ToMi FB", vals: [100 * fb.direct.accuracy, 100 * fb.cot.accuracy, 100 * fb.hard.accuracy, 100 * fb.soft_cal.accuracy] },
     ], ["Direct", "CoT", "Hard", "SoftBus-Cal"], ["#9CA3AF", "#E69F00", "#D55E00", "#0072B2"]);
@@ -669,7 +671,7 @@
     const rows = [
       ["Direct (Qwen3-1.7B)", 100 * findM(op, "Direct"), 100 * findM(mm, "Direct"), 100 * findM(ta, "Direct")],
       ["RAG Top-3 (0.6B+1.7B)", 100 * findM(op, "RAG_Top3"), 100 * findM(mm, "RAG_Top3"), 100 * findM(ta, "RAG_Top3")],
-      ["Zero-Shot CoT (Qwen3-1.7B)", 100 * findM(op, "CoT"), 100 * bm.mm_cot1024.cot1024.accuracy, 100 * findM(ta, "CoT")],
+      ["Zero-Shot CoT (Qwen3-1.7B)", 100 * findM(op, "CoT"), 100 * bm.mm_cot1024.accuracy, 100 * findM(ta, "CoT")],
       ["Hard-State / Hard-SAT", 100 * findM(op, "Hard_State"), 100 * findM(mm, "Hard_SAT"), 100 * findM(ta, "Hard_SAT")],
       ["Temporal SoftBus (Default)", 100 * findM(op, "SoftBus_Def"), 100 * findM(mm, "SoftBus_Def"), 100 * findM(ta, "SoftBus_Def")],
       ["Temporal SoftBus (Calibrated)", 100 * findM(op, "SoftBus_Cal"), 100 * findM(mm, "SoftBus_Cal"), 100 * findM(ta, "SoftBus_Cal")],
@@ -690,7 +692,7 @@
 
     const m2 = bm.m2_nested_cv;
     document.getElementById("nestedCvNote").textContent =
-      `5-Fold Disjoint Nested CV: OP ${(100 * m2.op.nested_5fold.acc).toFixed(1)}% · MM ${(100 * m2.mm.nested_5fold.acc).toFixed(1)}% (zero-tuning uniq=1e6 alone: ${(100 * m2.mm_fixed_uniq1e6.acc).toFixed(1)}%) · TA ${(100 * m2.ta.nested_5fold.acc).toFixed(1)}%.`;
+      `5-Fold Disjoint Nested CV: OP ${(100 * m2.op.nested_5fold.acc).toFixed(1)}% · MM ${(100 * m2.mm.nested_5fold.acc).toFixed(1)}% (zero-tuning uniq=1e6 alone: ${(100 * m2.mm_fixed_uniq1e6.default_all_acc).toFixed(1)}%) · TA ${(100 * m2.ta.nested_5fold.acc).toFixed(1)}%.`;
 
     // 3-seed Feature-matched controls
     const m1 = bm.m1_softir_controls;
@@ -712,10 +714,13 @@
 
     // Novel audit table
     const na = bm.novel_audit;
+    const sOrig = na.styles_orig.summary || na.styles_orig;
+    const sAnon = na.styles_anon.summary || na.styles_anon;
+    const sHound = na.hound.summary || na.hound;
     const naRows = [
-      ["Styles (Original, 7 sus.)", na.styles_orig.softbus_rank, na.styles_orig.mention_freq_rank, na.styles_orig.hard_sat_unsat_chapters, "13"],
-      ["Styles (100% Anonymized)", na.styles_anon.softbus_rank, na.styles_anon.mention_freq_rank, na.styles_anon.hard_sat_unsat_chapters, "13"],
-      ["Hound (excl. victim, 6 sus.)", na.hound.softbus_rank, na.hound.mention_freq_rank, na.hound.hard_sat_unsat_chapters, "15"],
+      ["Styles (Original, 7 sus.)", sOrig.softbus_rank, sOrig.mention_freq_rank, sOrig.hard_sat_unsat_chapters, "13"],
+      ["Styles (100% Anonymized)", sAnon.softbus_rank, sAnon.mention_freq_rank, sAnon.hard_sat_unsat_chapters, "13"],
+      ["Hound (excl. victim, 6 sus.)", sHound.softbus_rank, sHound.mention_freq_rank, sHound.hard_sat_unsat_chapters, "15"],
     ];
     document.querySelector("#novelAuditTable tbody").innerHTML = naRows.map((r, i) => `
       <tr style="${i === 1 ? "background:var(--oi-vermilion-bg);" : ""}">

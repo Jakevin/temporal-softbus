@@ -868,6 +868,7 @@ footer {
   font-size: 11px;
   border-radius: 5px;
 }
+.verdict-grid { gap: 10px; }
 .verdict-card.good { border-color: #86EFAC; background: var(--oi-green-bg); }
 .verdict-card.bad { border-color: #FDBA74; background: var(--oi-vermilion-bg); }
 .verdict-card.neutral { border-color: var(--border); background: var(--surface-alt); }
