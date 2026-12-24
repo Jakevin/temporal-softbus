@@ -1,0 +1,383 @@
+{
+  "package": "temporal-softbus",
+  "version": "1.0.0",
+  "total_size_mb": 5.031,
+  "count": 5,
+  "cartridges": [
+    {
+      "id": "op_temporal",
+      "filename": "op_temporal_cartridge_fp16.safetensors",
+      "role": "Hybrid residual temporal DP gate head (MuSR OP)",
+      "benchmark": "MuSR Object Placements (n=256)",
+      "backbone": "Qwen3-1.7B",
+      "params": 526088,
+      "size_bytes": 1052867,
+      "size_mb": 1.004,
+      "sha256": "56c67ed6c5fafb4989deeecdfb9eac84f4ec708fbe9cc8af9a0948d87792c3b8",
+      "tensors": [
+        {
+          "name": "fc1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc1.weight",
+          "shape": [
+            256,
+            2048
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.bias",
+          "shape": [
+            4
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.weight",
+          "shape": [
+            4,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_init",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_move",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_obs",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_phys",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        }
+      ]
+    },
+    {
+      "id": "op_singlepass",
+      "filename": "op_singlepass_cartridge_fp16.safetensors",
+      "role": "Single-pass temporal DP potential head (MuSR OP)",
+      "benchmark": "MuSR Object Placements (n=256)",
+      "backbone": "Qwen3-1.7B",
+      "params": 528144,
+      "size_bytes": 1056981,
+      "size_mb": 1.008,
+      "sha256": "8928c5fb229d07411d48b3831b02664260dcdd0d30a6980bd30bcc4768d1e1da",
+      "tensors": [
+        {
+          "name": "fc1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc1.weight",
+          "shape": [
+            256,
+            2048
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.bias",
+          "shape": [
+            12
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.weight",
+          "shape": [
+            12,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_init",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_move",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_obs",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_phys",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        }
+      ]
+    },
+    {
+      "id": "mm_hybrid",
+      "filename": "mm_hybrid_cartridge_fp16.safetensors",
+      "role": "Hybrid residual unreliable-narrator head (MuSR MM)",
+      "benchmark": "MuSR Murder Mysteries (n=250)",
+      "backbone": "Qwen3-1.7B",
+      "params": 527629,
+      "size_bytes": 1055896,
+      "size_mb": 1.007,
+      "sha256": "862c92df3ad3cb580f7a3a0089a7d2d52afe3cf890dcb4bbcded990fcb62ef14",
+      "tensors": [
+        {
+          "name": "fc1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc1.weight",
+          "shape": [
+            256,
+            2048
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.bias",
+          "shape": [
+            10
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.weight",
+          "shape": [
+            10,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_lie_g",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_lie_i",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "self_disc_logit",
+          "shape": [],
+          "dtype": "float16"
+        }
+      ]
+    },
+    {
+      "id": "mm_singlepass",
+      "filename": "mm_singlepass_cartridge_fp16.safetensors",
+      "role": "Single-pass unreliable-narrator head (MuSR MM)",
+      "benchmark": "MuSR Murder Mysteries (n=250)",
+      "backbone": "Qwen3-1.7B",
+      "params": 527628,
+      "size_bytes": 1055828,
+      "size_mb": 1.007,
+      "sha256": "baa104559b945b0206a7a63e20cc63871b8fcc020dc2adb0afcb4bfa6584cc47",
+      "tensors": [
+        {
+          "name": "fc1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc1.weight",
+          "shape": [
+            256,
+            2048
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.bias",
+          "shape": [
+            10
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2.weight",
+          "shape": [
+            10,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_lie_g",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_lie_i",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        }
+      ]
+    },
+    {
+      "id": "ta_hybrid",
+      "filename": "ta_hybrid_cartridge_fp16.safetensors",
+      "role": "Hybrid residual role-synergy head (MuSR TA)",
+      "benchmark": "MuSR Team Allocation (n=250)",
+      "backbone": "Qwen3-1.7B",
+      "params": 526600,
+      "size_bytes": 1053924,
+      "size_mb": 1.005,
+      "sha256": "ec2f710c8b5e3d540c9acf64840a110e0877137acab02c90a0d1416efeb6a231",
+      "tensors": [
+        {
+          "name": "fc1.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc1.weight",
+          "shape": [
+            256,
+            2048
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2_pair.bias",
+          "shape": [
+            3
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2_pair.weight",
+          "shape": [
+            3,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2_skill.bias",
+          "shape": [
+            3
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "fc2_skill.weight",
+          "shape": [
+            3,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_skill",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "lam_syn",
+          "shape": [],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.bias",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "ln.weight",
+          "shape": [
+            256
+          ],
+          "dtype": "float16"
+        }
+      ]
+    }
+  ]
+}

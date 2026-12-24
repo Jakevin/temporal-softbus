@@ -1,0 +1,123 @@
+{
+  "object_placements": {
+    "n": 256,
+    "n_clusters": 64,
+    "size_mb": 1.004,
+    "methods": {
+      "ZS_SoftBus_Def": {
+        "correct": 157,
+        "accuracy": 0.6133,
+        "cluster_ci95": [
+          0.543,
+          0.6836
+        ],
+        "cluster_p_vs_hybrid": 0.0004
+      },
+      "NoGraph_MLP": {
+        "correct": 68,
+        "accuracy": 0.2656,
+        "cluster_ci95": [
+          0.2109,
+          0.3242
+        ],
+        "cluster_p_vs_hybrid": 0.0
+      },
+      "Hybrid_Cartridge": {
+        "correct": 173,
+        "accuracy": 0.6758,
+        "cluster_ci95": [
+          0.6094,
+          0.7383
+        ],
+        "cluster_p_vs_hybrid": null
+      }
+    }
+  },
+  "murder_mysteries": {
+    "n": 250,
+    "n_clusters": 115,
+    "size_mb_singlepass": 1.007,
+    "size_mb_hybrid": 1.007,
+    "methods": {
+      "ZS_SoftBus_Def": {
+        "correct": 125,
+        "accuracy": 0.5,
+        "cluster_ci95": [
+          0.4431,
+          0.5569
+        ],
+        "cluster_p_vs_hybrid": 0.0182
+      },
+      "NoGraph_MLP": {
+        "correct": 153,
+        "accuracy": 0.612,
+        "cluster_ci95": [
+          0.5569,
+          0.6653
+        ],
+        "cluster_p_vs_hybrid": 0.2998
+      },
+      "SinglePass_Cartridge": {
+        "correct": 135,
+        "accuracy": 0.54,
+        "cluster_ci95": [
+          0.4879,
+          0.5938
+        ],
+        "cluster_p_vs_hybrid": 0.4632
+      },
+      "Hybrid_Cartridge": {
+        "correct": 143,
+        "accuracy": 0.572,
+        "cluster_ci95": [
+          0.5229,
+          0.6229
+        ],
+        "cluster_p_vs_hybrid": null
+      }
+    }
+  },
+  "team_allocation": {
+    "n": 250,
+    "n_clusters": 250,
+    "size_mb": 1.005,
+    "methods": {
+      "ZS_SoftBus_Def": {
+        "correct": 169,
+        "accuracy": 0.676,
+        "cluster_ci95": [
+          0.616,
+          0.732
+        ],
+        "cluster_p_vs_hybrid": 0.904
+      },
+      "NoGraph_MLP": {
+        "correct": 97,
+        "accuracy": 0.388,
+        "cluster_ci95": [
+          0.328,
+          0.448
+        ],
+        "cluster_p_vs_hybrid": 0.0
+      },
+      "SinglePass_Cartridge": {
+        "correct": 155,
+        "accuracy": 0.62,
+        "cluster_ci95": [
+          0.56,
+          0.68
+        ],
+        "cluster_p_vs_hybrid": 0.1408
+      },
+      "Hybrid_Cartridge": {
+        "correct": 170,
+        "accuracy": 0.68,
+        "cluster_ci95": [
+          0.62,
+          0.736
+        ],
+        "cluster_p_vs_hybrid": null
+      }
+    }
+  }
+}

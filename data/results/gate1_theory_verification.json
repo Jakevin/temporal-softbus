@@ -1,0 +1,76 @@
+{
+  "op_noise_curve": [
+    {
+      "eta": 0.0,
+      "hard_acc": 1.0,
+      "soft_acc": 1.0
+    },
+    {
+      "eta": 0.05,
+      "hard_acc": 0.84,
+      "soft_acc": 0.995
+    },
+    {
+      "eta": 0.1,
+      "hard_acc": 0.755,
+      "soft_acc": 0.98
+    },
+    {
+      "eta": 0.15,
+      "hard_acc": 0.7,
+      "soft_acc": 0.98
+    },
+    {
+      "eta": 0.2,
+      "hard_acc": 0.555,
+      "soft_acc": 0.965
+    },
+    {
+      "eta": 0.25,
+      "hard_acc": 0.485,
+      "soft_acc": 0.945
+    },
+    {
+      "eta": 0.3,
+      "hard_acc": 0.435,
+      "soft_acc": 0.945
+    },
+    {
+      "eta": 0.35,
+      "hard_acc": 0.425,
+      "soft_acc": 0.865
+    }
+  ],
+  "dp_scaling_L4": [
+    {
+      "T_scenes": 5,
+      "L_locs": 4,
+      "mean_ms": 0.0655
+    },
+    {
+      "T_scenes": 10,
+      "L_locs": 4,
+      "mean_ms": 0.1299
+    },
+    {
+      "T_scenes": 20,
+      "L_locs": 4,
+      "mean_ms": 0.2542
+    },
+    {
+      "T_scenes": 40,
+      "L_locs": 4,
+      "mean_ms": 0.5022
+    },
+    {
+      "T_scenes": 80,
+      "L_locs": 4,
+      "mean_ms": 1.0173
+    },
+    {
+      "T_scenes": 160,
+      "L_locs": 4,
+      "mean_ms": 2.2665
+    }
+  ]
+}

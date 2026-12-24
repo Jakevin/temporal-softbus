@@ -1,0 +1,642 @@
+{
+  "novel": "The Mysterious Affair at Styles (Agatha Christie, Project Gutenberg #863)",
+  "ground_truth_culprits": [
+    "Alfred Inglethorp",
+    "Evelyn Howard"
+  ],
+  "suspects": [
+    "Alfred Inglethorp",
+    "John Cavendish",
+    "Mary Cavendish",
+    "Lawrence Cavendish",
+    "Evelyn Howard",
+    "Cynthia Murdoch",
+    "Dr. Bauerstein"
+  ],
+  "ab_shifts": {
+    "means": 1.375,
+    "motive": -1.625,
+    "opp": -3.375
+  },
+  "n_chapters": 13,
+  "total_cartridge_kb": 385.09,
+  "trajectory": [
+    {
+      "chapter": 1,
+      "title": "CHAPTER I.",
+      "phase": "spoiler_free",
+      "cum_claims": 37,
+      "cum_edges": 26,
+      "unique_char_pairs": 26,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Cynthia Murdoch",
+        "Mary Cavendish"
+      ],
+      "alfred_rank": 5,
+      "evelyn_rank": 4,
+      "energies": {
+        "John Cavendish": 85.93,
+        "Cynthia Murdoch": 95.12,
+        "Mary Cavendish": 99.59,
+        "Evelyn Howard": 108.48,
+        "Alfred Inglethorp": 109.5,
+        "Dr. Bauerstein": 116.38,
+        "Lawrence Cavendish": 116.41
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 1,
+        "John Cavendish": 1,
+        "Mary Cavendish": 1,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 1,
+        "Dr. Bauerstein": 1
+      }
+    },
+    {
+      "chapter": 2,
+      "title": "CHAPTER II.",
+      "phase": "spoiler_free",
+      "cum_claims": 64,
+      "cum_edges": 42,
+      "unique_char_pairs": 31,
+      "graph_nodes": 10,
+      "top1": "Cynthia Murdoch",
+      "top3": [
+        "Cynthia Murdoch",
+        "John Cavendish",
+        "Mary Cavendish"
+      ],
+      "alfred_rank": 4,
+      "evelyn_rank": 5,
+      "energies": {
+        "Cynthia Murdoch": 115.63,
+        "John Cavendish": 135.39,
+        "Mary Cavendish": 142.75,
+        "Alfred Inglethorp": 151.25,
+        "Evelyn Howard": 153.55,
+        "Lawrence Cavendish": 154.77,
+        "Dr. Bauerstein": 159.5
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 1,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 1,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 3,
+      "title": "CHAPTER III.",
+      "phase": "spoiler_free",
+      "cum_claims": 86,
+      "cum_edges": 55,
+      "unique_char_pairs": 34,
+      "graph_nodes": 10,
+      "top1": "Cynthia Murdoch",
+      "top3": [
+        "Cynthia Murdoch",
+        "John Cavendish",
+        "Lawrence Cavendish"
+      ],
+      "alfred_rank": 5,
+      "evelyn_rank": 7,
+      "energies": {
+        "Cynthia Murdoch": 182.98,
+        "John Cavendish": 184.71,
+        "Lawrence Cavendish": 209.6,
+        "Mary Cavendish": 211.29,
+        "Alfred Inglethorp": 223.0,
+        "Dr. Bauerstein": 223.99,
+        "Evelyn Howard": 228.26
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 1,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 1,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 4,
+      "title": "CHAPTER IV.",
+      "phase": "spoiler_free",
+      "cum_claims": 101,
+      "cum_edges": 77,
+      "unique_char_pairs": 36,
+      "graph_nodes": 10,
+      "top1": "Cynthia Murdoch",
+      "top3": [
+        "Cynthia Murdoch",
+        "John Cavendish",
+        "Alfred Inglethorp"
+      ],
+      "alfred_rank": 3,
+      "evelyn_rank": 7,
+      "energies": {
+        "Cynthia Murdoch": 213.3,
+        "John Cavendish": 230.11,
+        "Alfred Inglethorp": 247.58,
+        "Lawrence Cavendish": 251.13,
+        "Mary Cavendish": 259.21,
+        "Dr. Bauerstein": 270.12,
+        "Evelyn Howard": 270.94
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 1,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 1,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 5,
+      "title": "CHAPTER V.",
+      "phase": "spoiler_free",
+      "cum_claims": 145,
+      "cum_edges": 104,
+      "unique_char_pairs": 39,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Cynthia Murdoch",
+        "Alfred Inglethorp"
+      ],
+      "alfred_rank": 3,
+      "evelyn_rank": 7,
+      "energies": {
+        "John Cavendish": 289.75,
+        "Cynthia Murdoch": 315.08,
+        "Alfred Inglethorp": 323.41,
+        "Lawrence Cavendish": 356.27,
+        "Mary Cavendish": 357.18,
+        "Dr. Bauerstein": 370.97,
+        "Evelyn Howard": 371.93
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 1,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 6,
+      "title": "CHAPTER VI.",
+      "phase": "spoiler_free",
+      "cum_claims": 161,
+      "cum_edges": 122,
+      "unique_char_pairs": 40,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Cynthia Murdoch",
+        "Alfred Inglethorp"
+      ],
+      "alfred_rank": 3,
+      "evelyn_rank": 6,
+      "energies": {
+        "John Cavendish": 305.71,
+        "Cynthia Murdoch": 332.62,
+        "Alfred Inglethorp": 332.64,
+        "Lawrence Cavendish": 370.86,
+        "Mary Cavendish": 373.56,
+        "Evelyn Howard": 386.17,
+        "Dr. Bauerstein": 389.09
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 7,
+      "title": "CHAPTER VII.",
+      "phase": "spoiler_free",
+      "cum_claims": 179,
+      "cum_edges": 137,
+      "unique_char_pairs": 40,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Alfred Inglethorp",
+        "Cynthia Murdoch"
+      ],
+      "alfred_rank": 2,
+      "evelyn_rank": 6,
+      "energies": {
+        "John Cavendish": 342.46,
+        "Alfred Inglethorp": 362.55,
+        "Cynthia Murdoch": 370.09,
+        "Lawrence Cavendish": 405.9,
+        "Mary Cavendish": 406.31,
+        "Evelyn Howard": 423.42,
+        "Dr. Bauerstein": 424.08
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 8,
+      "title": "CHAPTER VIII.",
+      "phase": "spoiler_free",
+      "cum_claims": 214,
+      "cum_edges": 163,
+      "unique_char_pairs": 41,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Alfred Inglethorp",
+        "Cynthia Murdoch"
+      ],
+      "alfred_rank": 2,
+      "evelyn_rank": 7,
+      "energies": {
+        "John Cavendish": 459.1,
+        "Alfred Inglethorp": 467.79,
+        "Cynthia Murdoch": 477.89,
+        "Lawrence Cavendish": 510.46,
+        "Mary Cavendish": 522.72,
+        "Dr. Bauerstein": 541.53,
+        "Evelyn Howard": 554.01
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 9,
+      "title": "CHAPTER IX.",
+      "phase": "spoiler_free",
+      "cum_claims": 251,
+      "cum_edges": 185,
+      "unique_char_pairs": 43,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Alfred Inglethorp",
+        "Cynthia Murdoch"
+      ],
+      "alfred_rank": 2,
+      "evelyn_rank": 7,
+      "energies": {
+        "John Cavendish": 513.58,
+        "Alfred Inglethorp": 514.56,
+        "Cynthia Murdoch": 527.39,
+        "Lawrence Cavendish": 550.11,
+        "Mary Cavendish": 574.18,
+        "Dr. Bauerstein": 576.57,
+        "Evelyn Howard": 595.37
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 10,
+      "title": "CHAPTER X.",
+      "phase": "spoiler_free",
+      "cum_claims": 280,
+      "cum_edges": 211,
+      "unique_char_pairs": 44,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Alfred Inglethorp",
+        "Cynthia Murdoch"
+      ],
+      "alfred_rank": 2,
+      "evelyn_rank": 7,
+      "energies": {
+        "John Cavendish": 584.37,
+        "Alfred Inglethorp": 586.24,
+        "Cynthia Murdoch": 586.6,
+        "Lawrence Cavendish": 606.64,
+        "Mary Cavendish": 633.74,
+        "Dr. Bauerstein": 645.66,
+        "Evelyn Howard": 652.2
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 11,
+      "title": "CHAPTER XI.",
+      "phase": "spoiler_free",
+      "cum_claims": 317,
+      "cum_edges": 230,
+      "unique_char_pairs": 44,
+      "graph_nodes": 10,
+      "top1": "Alfred Inglethorp",
+      "top3": [
+        "Alfred Inglethorp",
+        "John Cavendish",
+        "Cynthia Murdoch"
+      ],
+      "alfred_rank": 1,
+      "evelyn_rank": 7,
+      "energies": {
+        "Alfred Inglethorp": 650.9,
+        "John Cavendish": 656.15,
+        "Cynthia Murdoch": 661.83,
+        "Lawrence Cavendish": 687.23,
+        "Mary Cavendish": 702.88,
+        "Dr. Bauerstein": 721.83,
+        "Evelyn Howard": 731.76
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 12,
+      "title": "CHAPTER XII.",
+      "phase": "spoiler_free",
+      "cum_claims": 340,
+      "cum_edges": 250,
+      "unique_char_pairs": 44,
+      "graph_nodes": 10,
+      "top1": "Cynthia Murdoch",
+      "top3": [
+        "Cynthia Murdoch",
+        "Alfred Inglethorp",
+        "John Cavendish"
+      ],
+      "alfred_rank": 2,
+      "evelyn_rank": 7,
+      "energies": {
+        "Cynthia Murdoch": 733.72,
+        "Alfred Inglethorp": 747.28,
+        "John Cavendish": 755.94,
+        "Lawrence Cavendish": 780.62,
+        "Mary Cavendish": 788.57,
+        "Dr. Bauerstein": 826.5,
+        "Evelyn Howard": 828.35
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    },
+    {
+      "chapter": 13,
+      "title": "CHAPTER XIII.",
+      "phase": "post_reveal",
+      "cum_claims": 373,
+      "cum_edges": 271,
+      "unique_char_pairs": 44,
+      "graph_nodes": 10,
+      "top1": "John Cavendish",
+      "top3": [
+        "John Cavendish",
+        "Cynthia Murdoch",
+        "Alfred Inglethorp"
+      ],
+      "alfred_rank": 3,
+      "evelyn_rank": 6,
+      "energies": {
+        "John Cavendish": 877.51,
+        "Cynthia Murdoch": 878.42,
+        "Alfred Inglethorp": 887.72,
+        "Lawrence Cavendish": 928.67,
+        "Mary Cavendish": 957.05,
+        "Evelyn Howard": 960.75,
+        "Dr. Bauerstein": 991.53
+      },
+      "r_as_guilty": {
+        "Alfred Inglethorp": 0,
+        "John Cavendish": 0,
+        "Mary Cavendish": 0,
+        "Lawrence Cavendish": 0,
+        "Evelyn Howard": 0,
+        "Cynthia Murdoch": 0,
+        "Dr. Bauerstein": 0
+      }
+    }
+  ],
+  "top_character_edges": [
+    {
+      "chapter_idx": 1,
+      "src": "Emily Inglethorp",
+      "dst": "Evelyn Howard",
+      "relation": "conflict_or_hostile",
+      "confidence": 1.0,
+      "quote": "\u201cLook after her, Mr. Hastings. My poor Emily. They\u2019re a lot of sharks\u2014all of them. Oh, I know what I\u2019m talking about. There isn\u2019t one of them that\u2019s not hard up and trying to get money out of her. I\u2019ve protected her as m"
+    },
+    {
+      "chapter_idx": 5,
+      "src": "Evelyn Howard",
+      "dst": "John Cavendish",
+      "relation": "conflict_or_hostile",
+      "confidence": 1.0,
+      "quote": "\u201cNot until fiddlesticks!\u201d The snort Miss Howard gave was truly magnificent. \u201cYou\u2019re all off your heads. The man will be out of the country by then. If he\u2019s any sense, he won\u2019t stay here tamely and wait to be hanged.\u201d Joh"
+    },
+    {
+      "chapter_idx": 10,
+      "src": "Arthur Hastings",
+      "dst": "Mary Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 1.0,
+      "quote": "\u201cYes, sir, now you mention it, it did; though I don\u2019t know how you came to hear of it. A mouse, or some such, must have nibbled the wire through. The man came and put it right on Tuesday morning.\u201d With a long drawn excla"
+    },
+    {
+      "chapter_idx": 10,
+      "src": "Cynthia Murdoch",
+      "dst": "Lawrence Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 1.0,
+      "quote": "\u201cGood heavens!\u201d I exclaimed. \u201cBut what were Lawrence Cavendish\u2019s finger-marks doing on it? He never went near the poison cupboard the day we were there!\u201d \u201cOh, yes, he did!\u201d \u201cImpossible! We were all together the whole tim"
+    },
+    {
+      "chapter_idx": 4,
+      "src": "Cynthia Murdoch",
+      "dst": "Emily Inglethorp",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "\u201cYes. Coarse kitchen salt, it looked. I never noticed it when I took the tray up, but when I came to take it into the mistress\u2019s room I saw it at once, and I suppose I ought to have taken it down again, and asked cook to"
+    },
+    {
+      "chapter_idx": 5,
+      "src": "Alfred Inglethorp",
+      "dst": "Evelyn Howard",
+      "relation": "conflict_or_hostile",
+      "confidence": 0.9999,
+      "quote": "\u201cNot until fiddlesticks!\u201d The snort Miss Howard gave was truly magnificent. \u201cYou\u2019re all off your heads. The man will be out of the country by then. If he\u2019s any sense, he won\u2019t stay here tamely and wait to be hanged.\u201d Joh"
+    },
+    {
+      "chapter_idx": 6,
+      "src": "Alfred Inglethorp",
+      "dst": "Dr. Bauerstein",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "\u201cBe careful, Mr. Inglethorp.\u201d Poirot was fidgeting nervously. \u201c_Sacr\u00e9!_\u201d he murmured. \u201cDoes this imbecile of a man _want_ to be arrested?\u201d Inglethorp was indeed creating a bad impression. His futile denials would not hav"
+    },
+    {
+      "chapter_idx": 8,
+      "src": "Alfred Inglethorp",
+      "dst": "Evelyn Howard",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "\u201cIn clearing Alfred Inglethorp,\u201d continued Poirot, \u201cI have been obliged to show my hand sooner than I intended. As long as I might be thought to be pursuing him, the criminal would be off his guard. Now, he will be doubl"
+    },
+    {
+      "chapter_idx": 8,
+      "src": "Evelyn Howard",
+      "dst": "Hercule Poirot",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "\u201cIn clearing Alfred Inglethorp,\u201d continued Poirot, \u201cI have been obliged to show my hand sooner than I intended. As long as I might be thought to be pursuing him, the criminal would be off his guard. Now, he will be doubl"
+    },
+    {
+      "chapter_idx": 8,
+      "src": "Arthur Hastings",
+      "dst": "Evelyn Howard",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "\u201cIn clearing Alfred Inglethorp,\u201d continued Poirot, \u201cI have been obliged to show my hand sooner than I intended. As long as I might be thought to be pursuing him, the criminal would be off his guard. Now, he will be doubl"
+    },
+    {
+      "chapter_idx": 9,
+      "src": "Dr. Bauerstein",
+      "dst": "Hercule Poirot",
+      "relation": "secret_or_suspicious",
+      "confidence": 0.9999,
+      "quote": "\u201cCan\u2019t it, though? It can last long enough for us never to be able to hold up our heads again.\u201d \u201cNo, no, you\u2019re getting morbid on the subject.\u201d \u201cEnough to make a man morbid, to be stalked by beastly journalists and stare"
+    },
+    {
+      "chapter_idx": 9,
+      "src": "Arthur Hastings",
+      "dst": "Dr. Bauerstein",
+      "relation": "secret_or_suspicious",
+      "confidence": 0.9999,
+      "quote": "\u201cCan\u2019t it, though? It can last long enough for us never to be able to hold up our heads again.\u201d \u201cNo, no, you\u2019re getting morbid on the subject.\u201d \u201cEnough to make a man morbid, to be stalked by beastly journalists and stare"
+    },
+    {
+      "chapter_idx": 10,
+      "src": "Hercule Poirot",
+      "dst": "Mary Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "Behind me, with a wild cry, Mary Cavendish fell heavily against me, and as I turned to catch her I met the quiet triumph in Poirot\u2019s eyes."
+    },
+    {
+      "chapter_idx": 10,
+      "src": "Hercule Poirot",
+      "dst": "Lawrence Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "\u201cGood heavens!\u201d I exclaimed. \u201cBut what were Lawrence Cavendish\u2019s finger-marks doing on it? He never went near the poison cupboard the day we were there!\u201d \u201cOh, yes, he did!\u201d \u201cImpossible! We were all together the whole tim"
+    },
+    {
+      "chapter_idx": 13,
+      "src": "Cynthia Murdoch",
+      "dst": "Mary Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9999,
+      "quote": "His words took me back to earlier events. I remembered Mary as she lay white and exhausted on the sofa, listening, listening. There had come the sound of the bell below. She had started up. Poirot had opened the door, an"
+    },
+    {
+      "chapter_idx": 4,
+      "src": "Hercule Poirot",
+      "dst": "John Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9998,
+      "quote": "\u201cTherefore she drank it between then and half-past eight\u2014certainly not much later. Well, strychnine is a fairly rapid poison. Its effects would be felt very soon, probably in about an hour. Yet, in Mrs. Inglethorp\u2019s case"
+    },
+    {
+      "chapter_idx": 5,
+      "src": "Alfred Inglethorp",
+      "dst": "Emily Inglethorp",
+      "relation": "conflict_or_hostile",
+      "confidence": 0.9998,
+      "quote": "\u201cNo question of another. Poor Emily was never murdered until _he_ came along. I don\u2019t say she wasn\u2019t surrounded by sharks\u2014she was. But it was only her purse they were after. Her life was safe enough. But along comes Mr. "
+    },
+    {
+      "chapter_idx": 5,
+      "src": "John Cavendish",
+      "dst": "Lawrence Cavendish",
+      "relation": "financial_or_inheritance_motive",
+      "confidence": 0.9998,
+      "quote": "\u201cI need not tell you, my dear Cavendish, how distressed I am at this most tragic affair.\u201d \u201cCan you give us no help in solving it, monsieur?\u201d interposed Poirot, speaking for the first time since we had entered the room. \u201c"
+    },
+    {
+      "chapter_idx": 5,
+      "src": "Arthur Hastings",
+      "dst": "Hercule Poirot",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9998,
+      "quote": "\u201cBut it was a glorious day!\u201d I interrupted. \u201cPoirot, you\u2019re pulling my leg!\u201d \u201cNot at all. The thermometer registered 80 degrees in the shade. Do not forget that, my friend. It is the key to the whole riddle!\u201d \u201cAnd the se"
+    },
+    {
+      "chapter_idx": 8,
+      "src": "Emily Inglethorp",
+      "dst": "John Cavendish",
+      "relation": "alibi_or_witness",
+      "confidence": 0.9998,
+      "quote": "\u201cMy dear Poirot,\u201d I expostulated, \u201cI never thought it would interest you. I didn\u2019t know it was of any importance.\u201d \u201cImportance? It is of the first importance! So Dr. Bauerstein was here on Tuesday night\u2014the night of the "
+    }
+  ]
+}

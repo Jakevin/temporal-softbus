@@ -1,0 +1,92 @@
+{
+  "op_ablations": {
+    "Full (SoftBus Cal)": {
+      "correct": 153,
+      "accuracy": 0.6375
+    },
+    "No lam_init (lam_init=0)": {
+      "correct": 134,
+      "accuracy": 0.5583
+    },
+    "No obs-phys coupling (lam_phys=0)": {
+      "correct": 146,
+      "accuracy": 0.6083
+    },
+    "No bias shift (obs=move=0)": {
+      "correct": 148,
+      "accuracy": 0.6167
+    },
+    "Default untuned": {
+      "correct": 145,
+      "accuracy": 0.6042
+    }
+  },
+  "op_conflict_rescue": {
+    "n_conflict_items": 67,
+    "hard_acc_on_conflict": 0.3881,
+    "soft_acc_on_conflict": 0.5075
+  },
+  "mm_ablations": {
+    "Full (r_s enabled, Dev-Cal)": {
+      "correct": 141,
+      "accuracy": 0.6026
+    },
+    "No lie variable (lam_lie=1e6)": {
+      "correct": 142,
+      "accuracy": 0.6068
+    },
+    "Symmetric lie cost (g=i=1.0)": {
+      "correct": 141,
+      "accuracy": 0.6026
+    },
+    "No self-discount (self_disc=0.0)": {
+      "correct": 142,
+      "accuracy": 0.6068
+    },
+    "Full self-discount (self_disc=1.0)": {
+      "correct": 120,
+      "accuracy": 0.5128
+    },
+    "Clipped uniq (lam_uniq=1.2)": {
+      "correct": 103,
+      "accuracy": 0.4402
+    },
+    "mcnemar_full_vs_nolie": {
+      "b_a_win": 13,
+      "c_b_win": 14,
+      "p_two_sided": 1.0
+    }
+  },
+  "mm_nonunique_rescue": {
+    "n_unsat_or_tie": 131,
+    "hard_acc_on_nonunique": 0.542,
+    "soft_acc_on_nonunique": 0.626
+  },
+  "ta_ablations": {
+    "Full (Skill+Synergy, Dev-Cal)": {
+      "correct": 162,
+      "accuracy": 0.6923
+    },
+    "Skill only (lam_syn=0)": {
+      "correct": 129,
+      "accuracy": 0.5513
+    },
+    "Synergy only (lam_skill=0)": {
+      "correct": 143,
+      "accuracy": 0.6111
+    },
+    "No diff-role clash bonus (pcb=0)": {
+      "correct": 153,
+      "accuracy": 0.6538
+    },
+    "Default untuned": {
+      "correct": 160,
+      "accuracy": 0.6838
+    }
+  },
+  "ta_unsat_rescue": {
+    "n_unsat": 173,
+    "hard_acc_on_unsat": 0.6012,
+    "soft_acc_on_unsat": 0.6763
+  }
+}

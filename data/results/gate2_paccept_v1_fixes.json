@@ -1,0 +1,58 @@
+{
+  "mm_cot_1024": {
+    "n": 234,
+    "orig_320_truncated": 50,
+    "new_1024_truncated": 1,
+    "new_1024_fallback": 2,
+    "correct": 133,
+    "accuracy": 0.5684,
+    "mean_ms": 4966.5,
+    "mcnemar_softbus_vs_cot1024": {
+      "b_a_win": 48,
+      "c_b_win": 40,
+      "p_two_sided": 0.45574127943791326
+    }
+  },
+  "symbcot_n60": {
+    "op": {
+      "n": 60,
+      "correct": 31,
+      "accuracy": 0.5167,
+      "fallback": 0,
+      "truncated": 0,
+      "mean_ms": 4520.0
+    },
+    "mm": {
+      "n": 60,
+      "correct": 35,
+      "accuracy": 0.5833,
+      "fallback": 2,
+      "truncated": 2,
+      "mean_ms": 5687.2
+    },
+    "ta": {
+      "n": 60,
+      "correct": 24,
+      "accuracy": 0.4,
+      "fallback": 3,
+      "truncated": 3,
+      "mean_ms": 5821.1
+    }
+  },
+  "bias_shift_ablation_n60": {
+    "mm_n60": {
+      "uncentered_correct": 35,
+      "uncentered_acc": 0.5833,
+      "centered_correct": 38,
+      "centered_acc": 0.6333,
+      "delta_pp": 5.0
+    },
+    "ta_n60": {
+      "uncentered_correct": 47,
+      "uncentered_acc": 0.7833,
+      "centered_correct": 46,
+      "centered_acc": 0.7667,
+      "delta_pp": -1.67
+    }
+  }
+}

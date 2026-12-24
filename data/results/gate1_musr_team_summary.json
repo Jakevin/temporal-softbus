@@ -1,0 +1,142 @@
+{
+  "null_ab_shifts": {
+    "skill": -2.3125,
+    "pair": -2.375
+  },
+  "dev_cal": {
+    "acc": "11/16",
+    "cfg": {
+      "lam_syn": 1.0,
+      "lam_skill": 0.5,
+      "pair_conflict_boost": 1.0
+    }
+  },
+  "n_test": 234,
+  "extract_offline_ms": 4267.9,
+  "methods": [
+    {
+      "name": "Direct",
+      "n": 234,
+      "correct": 109,
+      "accuracy": 0.4658,
+      "item_ci95": [
+        0.4017,
+        0.5299
+      ],
+      "cluster_ci95": [
+        0.406,
+        0.5299
+      ],
+      "mean_ms": 443.8,
+      "mcnemar_vs_softbus_cal": {
+        "b_a_win": 92,
+        "c_b_win": 39,
+        "p_two_sided": 4.153603353439939e-06
+      },
+      "cluster_p_vs_softbus_cal": 0.0
+    },
+    {
+      "name": "CoT",
+      "n": 234,
+      "correct": 109,
+      "accuracy": 0.4658,
+      "item_ci95": [
+        0.4017,
+        0.5299
+      ],
+      "cluster_ci95": [
+        0.4017,
+        0.5299
+      ],
+      "mean_ms": 3359.66,
+      "mcnemar_vs_softbus_cal": {
+        "b_a_win": 89,
+        "c_b_win": 36,
+        "p_two_sided": 2.3655419809308213e-06
+      },
+      "cluster_p_vs_softbus_cal": 0.0,
+      "fallback": 1,
+      "truncated": 2
+    },
+    {
+      "name": "RAG_Top3",
+      "n": 234,
+      "correct": 104,
+      "accuracy": 0.4444,
+      "item_ci95": [
+        0.3846,
+        0.5085
+      ],
+      "cluster_ci95": [
+        0.3803,
+        0.5085
+      ],
+      "mean_ms": 435.34,
+      "mcnemar_vs_softbus_cal": {
+        "b_a_win": 98,
+        "c_b_win": 40,
+        "p_two_sided": 8.536575781113919e-07
+      },
+      "cluster_p_vs_softbus_cal": 0.0
+    },
+    {
+      "name": "Hard_SAT",
+      "n": 234,
+      "correct": 146,
+      "accuracy": 0.6239,
+      "item_ci95": [
+        0.564,
+        0.688
+      ],
+      "cluster_ci95": [
+        0.5598,
+        0.688
+      ],
+      "mean_ms": 0.01,
+      "mcnemar_vs_softbus_cal": {
+        "b_a_win": 39,
+        "c_b_win": 23,
+        "p_two_sided": 0.05589722669971113
+      },
+      "cluster_p_vs_softbus_cal": 0.0474,
+      "unsat_rate": 0.7393,
+      "tie_rate": 0.0983
+    },
+    {
+      "name": "SoftBus_Def",
+      "n": 234,
+      "correct": 160,
+      "accuracy": 0.6838,
+      "item_ci95": [
+        0.6239,
+        0.7436
+      ],
+      "cluster_ci95": [
+        0.6239,
+        0.7436
+      ],
+      "mean_ms": 0.01,
+      "mcnemar_vs_softbus_cal": {
+        "b_a_win": 5,
+        "c_b_win": 3,
+        "p_two_sided": 0.7265625
+      },
+      "cluster_p_vs_softbus_cal": 0.5994
+    },
+    {
+      "name": "SoftBus_Cal",
+      "n": 234,
+      "correct": 162,
+      "accuracy": 0.6923,
+      "item_ci95": [
+        0.6325,
+        0.7521
+      ],
+      "cluster_ci95": [
+        0.6325,
+        0.7521
+      ],
+      "mean_ms": 0.01
+    }
+  ]
+}

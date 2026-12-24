@@ -1,0 +1,285 @@
+{
+  "op_dev_cal": {
+    "acc": "14/16",
+    "cfg": {
+      "lam_move": 0.2,
+      "lam_obs": 0.2,
+      "lam_phys": 3.0,
+      "lam_init": 0.5,
+      "obs_bias": -0.5,
+      "move_bias": -0.5
+    }
+  },
+  "mm_dev_cal": {
+    "acc": "10/16",
+    "cfg": {
+      "lam_lie_guilty": 0.5,
+      "lam_lie_innocent": 2.0,
+      "lam_uniq": 1000000.0,
+      "self_discount_weight": 0.5
+    }
+  },
+  "tasks": {
+    "object_placements": {
+      "n_test": 240,
+      "n_clusters": 60,
+      "extract_offline_ms": 1621.4,
+      "methods": [
+        {
+          "name": "Direct",
+          "n": 240,
+          "correct": 106,
+          "accuracy": 0.4417,
+          "item_ci95": [
+            0.3792,
+            0.5042
+          ],
+          "cluster_ci95": [
+            0.3792,
+            0.5042
+          ],
+          "mean_ms": 652.36,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 80,
+            "c_b_win": 33,
+            "p_two_sided": 1.1461598747783254e-05
+          },
+          "cluster_p_vs_softbus_cal": 0.0
+        },
+        {
+          "name": "CoT",
+          "n": 240,
+          "correct": 119,
+          "accuracy": 0.4958,
+          "item_ci95": [
+            0.4333,
+            0.5625
+          ],
+          "cluster_ci95": [
+            0.4375,
+            0.5583
+          ],
+          "mean_ms": 2481.76,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 69,
+            "c_b_win": 35,
+            "p_two_sided": 0.0011086208878113386
+          },
+          "cluster_p_vs_softbus_cal": 0.0,
+          "fallback": 0,
+          "truncated": 0
+        },
+        {
+          "name": "RAG_Top3",
+          "n": 240,
+          "correct": 107,
+          "accuracy": 0.4458,
+          "item_ci95": [
+            0.3833,
+            0.5083
+          ],
+          "cluster_ci95": [
+            0.3792,
+            0.5125
+          ],
+          "mean_ms": 372.7,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 79,
+            "c_b_win": 33,
+            "p_two_sided": 1.6356858141740275e-05
+          },
+          "cluster_p_vs_softbus_cal": 0.0
+        },
+        {
+          "name": "Hard_State",
+          "n": 240,
+          "correct": 142,
+          "accuracy": 0.5917,
+          "item_ci95": [
+            0.5292,
+            0.6542
+          ],
+          "cluster_ci95": [
+            0.5167,
+            0.6625
+          ],
+          "mean_ms": 0.11,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 16,
+            "c_b_win": 5,
+            "p_two_sided": 0.02660369873046875
+          },
+          "cluster_p_vs_softbus_cal": 0.0368,
+          "conflict_rate": 0.2792
+        },
+        {
+          "name": "SoftBus_Def",
+          "n": 240,
+          "correct": 145,
+          "accuracy": 0.6042,
+          "item_ci95": [
+            0.5417,
+            0.6667
+          ],
+          "cluster_ci95": [
+            0.5333,
+            0.6708
+          ],
+          "mean_ms": 0.11,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 10,
+            "c_b_win": 2,
+            "p_two_sided": 0.03857421875
+          },
+          "cluster_p_vs_softbus_cal": 0.0286
+        },
+        {
+          "name": "SoftBus_Cal",
+          "n": 240,
+          "correct": 153,
+          "accuracy": 0.6375,
+          "item_ci95": [
+            0.575,
+            0.6958
+          ],
+          "cluster_ci95": [
+            0.5708,
+            0.7042
+          ],
+          "mean_ms": 0.11
+        }
+      ]
+    },
+    "murder_mysteries": {
+      "n_test": 234,
+      "n_clusters": 107,
+      "extract_offline_ms": 7313.7,
+      "methods": [
+        {
+          "name": "Direct",
+          "n": 234,
+          "correct": 121,
+          "accuracy": 0.5171,
+          "item_ci95": [
+            0.453,
+            0.5812
+          ],
+          "cluster_ci95": [
+            0.4867,
+            0.5488
+          ],
+          "mean_ms": 760.18,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 68,
+            "c_b_win": 48,
+            "p_two_sided": 0.07726226461070669
+          },
+          "cluster_p_vs_softbus_cal": 0.006
+        },
+        {
+          "name": "CoT",
+          "n": 234,
+          "correct": 136,
+          "accuracy": 0.5812,
+          "item_ci95": [
+            0.5171,
+            0.6453
+          ],
+          "cluster_ci95": [
+            0.5217,
+            0.6405
+          ],
+          "mean_ms": 4746.28,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 47,
+            "c_b_win": 42,
+            "p_two_sided": 0.6718086491746106
+          },
+          "cluster_p_vs_softbus_cal": 0.5872,
+          "fallback": 48,
+          "truncated": 50
+        },
+        {
+          "name": "RAG_Top3",
+          "n": 234,
+          "correct": 123,
+          "accuracy": 0.5256,
+          "item_ci95": [
+            0.4615,
+            0.5897
+          ],
+          "cluster_ci95": [
+            0.4715,
+            0.5789
+          ],
+          "mean_ms": 573.91,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 68,
+            "c_b_win": 50,
+            "p_two_sided": 0.11721294197631507
+          },
+          "cluster_p_vs_softbus_cal": 0.047
+        },
+        {
+          "name": "Hard_SAT",
+          "n": 234,
+          "correct": 126,
+          "accuracy": 0.5385,
+          "item_ci95": [
+            0.4744,
+            0.6026
+          ],
+          "cluster_ci95": [
+            0.4784,
+            0.6008
+          ],
+          "mean_ms": 0.54,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 38,
+            "c_b_win": 23,
+            "p_two_sided": 0.07217743850092258
+          },
+          "cluster_p_vs_softbus_cal": 0.0552,
+          "unsat_rate": 0.1026,
+          "tie_rate": 0.4573
+        },
+        {
+          "name": "SoftBus_Def",
+          "n": 234,
+          "correct": 119,
+          "accuracy": 0.5085,
+          "item_ci95": [
+            0.4444,
+            0.5726
+          ],
+          "cluster_ci95": [
+            0.4492,
+            0.567
+          ],
+          "mean_ms": 0.54,
+          "mcnemar_vs_softbus_cal": {
+            "b_a_win": 44,
+            "c_b_win": 22,
+            "p_two_sided": 0.00921048969455458
+          },
+          "cluster_p_vs_softbus_cal": 0.0024
+        },
+        {
+          "name": "SoftBus_Cal",
+          "n": 234,
+          "correct": 141,
+          "accuracy": 0.6026,
+          "item_ci95": [
+            0.5385,
+            0.6667
+          ],
+          "cluster_ci95": [
+            0.547,
+            0.6597
+          ],
+          "mean_ms": 0.54
+        }
+      ]
+    }
+  }
+}

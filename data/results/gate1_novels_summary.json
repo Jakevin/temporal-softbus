@@ -1,0 +1,1785 @@
+{
+  "styles": {
+    "novel": "The Mysterious Affair at Styles (PG #863)",
+    "ground_truth": [
+      "Alfred Inglethorp",
+      "Evelyn Howard"
+    ],
+    "n_chapters": 13,
+    "trajectory": [
+      {
+        "chapter": 1,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          "energy": 48.538
+        },
+        "single_top1": "John Cavendish",
+        "single_top3": [
+          "John Cavendish",
+          "Cynthia Murdoch",
+          "Mary Cavendish"
+        ],
+        "gt_primary_rank": 4,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "pair_top3": [
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "John Cavendish",
+            "Mary Cavendish"
+          ],
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.0,
+          "John Cavendish": 0.0,
+          "Mary Cavendish": 0.0,
+          "Lawrence Cavendish": 0.333,
+          "Evelyn Howard": 0.0,
+          "Cynthia Murdoch": 0.0,
+          "Dr. Bauerstein": 0.0
+        },
+        "cum_claims": 37,
+        "cum_edges": 26
+      },
+      {
+        "chapter": 2,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Mary Cavendish",
+            "Cynthia Murdoch"
+          ],
+          "energy": 56.033
+        },
+        "single_top1": "Cynthia Murdoch",
+        "single_top3": [
+          "Cynthia Murdoch",
+          "Mary Cavendish",
+          "John Cavendish"
+        ],
+        "gt_primary_rank": 4,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Mary Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "pair_top3": [
+          [
+            "Mary Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.0,
+          "John Cavendish": 0.182,
+          "Mary Cavendish": 0.125,
+          "Lawrence Cavendish": 0.5,
+          "Evelyn Howard": 0.25,
+          "Cynthia Murdoch": 0.0,
+          "Dr. Bauerstein": 0.333
+        },
+        "cum_claims": 64,
+        "cum_edges": 42
+      },
+      {
+        "chapter": 3,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          "energy": 68.731
+        },
+        "single_top1": "Cynthia Murdoch",
+        "single_top3": [
+          "Cynthia Murdoch",
+          "John Cavendish",
+          "Mary Cavendish"
+        ],
+        "gt_primary_rank": 5,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "pair_top3": [
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Mary Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "John Cavendish",
+            "Mary Cavendish"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.0,
+          "John Cavendish": 0.154,
+          "Mary Cavendish": 0.091,
+          "Lawrence Cavendish": 0.429,
+          "Evelyn Howard": 0.25,
+          "Cynthia Murdoch": 0.0,
+          "Dr. Bauerstein": 0.222
+        },
+        "cum_claims": 86,
+        "cum_edges": 55
+      },
+      {
+        "chapter": 4,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          "energy": 73.687
+        },
+        "single_top1": "Cynthia Murdoch",
+        "single_top3": [
+          "Cynthia Murdoch",
+          "John Cavendish",
+          "Alfred Inglethorp"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "pair_top3": [
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Mary Cavendish",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.0,
+          "John Cavendish": 0.143,
+          "Mary Cavendish": 0.167,
+          "Lawrence Cavendish": 0.429,
+          "Evelyn Howard": 0.167,
+          "Cynthia Murdoch": 0.0,
+          "Dr. Bauerstein": 0.2
+        },
+        "cum_claims": 101,
+        "cum_edges": 77
+      },
+      {
+        "chapter": 5,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 81.15
+        },
+        "single_top1": "John Cavendish",
+        "single_top3": [
+          "John Cavendish",
+          "Alfred Inglethorp",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 2,
+        "gt_pair_top10_rank": 10,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.067,
+          "John Cavendish": 0.095,
+          "Mary Cavendish": 0.231,
+          "Lawrence Cavendish": 0.556,
+          "Evelyn Howard": 0.2,
+          "Cynthia Murdoch": 0.0,
+          "Dr. Bauerstein": 0.167
+        },
+        "cum_claims": 145,
+        "cum_edges": 104
+      },
+      {
+        "chapter": 6,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 82.658
+        },
+        "single_top1": "John Cavendish",
+        "single_top3": [
+          "John Cavendish",
+          "Alfred Inglethorp",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 2,
+        "gt_pair_top10_rank": 9,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.105,
+          "John Cavendish": 0.091,
+          "Mary Cavendish": 0.2,
+          "Lawrence Cavendish": 0.455,
+          "Evelyn Howard": 0.154,
+          "Cynthia Murdoch": 0.143,
+          "Dr. Bauerstein": 0.214
+        },
+        "cum_claims": 161,
+        "cum_edges": 122
+      },
+      {
+        "chapter": 7,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 84.496
+        },
+        "single_top1": "John Cavendish",
+        "single_top3": [
+          "John Cavendish",
+          "Alfred Inglethorp",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 2,
+        "gt_pair_top10_rank": 9,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.091,
+          "John Cavendish": 0.087,
+          "Mary Cavendish": 0.2,
+          "Lawrence Cavendish": 0.417,
+          "Evelyn Howard": 0.154,
+          "Cynthia Murdoch": 0.143,
+          "Dr. Bauerstein": 0.2
+        },
+        "cum_claims": 179,
+        "cum_edges": 137
+      },
+      {
+        "chapter": 8,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 97.517
+        },
+        "single_top1": "Alfred Inglethorp",
+        "single_top3": [
+          "Alfred Inglethorp",
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 1,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.148,
+          "John Cavendish": 0.083,
+          "Mary Cavendish": 0.2,
+          "Lawrence Cavendish": 0.385,
+          "Evelyn Howard": 0.267,
+          "Cynthia Murdoch": 0.125,
+          "Dr. Bauerstein": 0.188
+        },
+        "cum_claims": 214,
+        "cum_edges": 163
+      },
+      {
+        "chapter": 9,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 98.867
+        },
+        "single_top1": "Alfred Inglethorp",
+        "single_top3": [
+          "Alfred Inglethorp",
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 1,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.148,
+          "John Cavendish": 0.172,
+          "Mary Cavendish": 0.211,
+          "Lawrence Cavendish": 0.375,
+          "Evelyn Howard": 0.312,
+          "Cynthia Murdoch": 0.2,
+          "Dr. Bauerstein": 0.167
+        },
+        "cum_claims": 251,
+        "cum_edges": 185
+      },
+      {
+        "chapter": 10,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 106.224
+        },
+        "single_top1": "Alfred Inglethorp",
+        "single_top3": [
+          "Alfred Inglethorp",
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 1,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Mary Cavendish"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.148,
+          "John Cavendish": 0.152,
+          "Mary Cavendish": 0.174,
+          "Lawrence Cavendish": 0.353,
+          "Evelyn Howard": 0.312,
+          "Cynthia Murdoch": 0.182,
+          "Dr. Bauerstein": 0.182
+        },
+        "cum_claims": 280,
+        "cum_edges": 211
+      },
+      {
+        "chapter": 11,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          "energy": 110.923
+        },
+        "single_top1": "Alfred Inglethorp",
+        "single_top3": [
+          "Alfred Inglethorp",
+          "John Cavendish",
+          "Cynthia Murdoch"
+        ],
+        "gt_primary_rank": 1,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "John Cavendish"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Mary Cavendish"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.167,
+          "John Cavendish": 0.139,
+          "Mary Cavendish": 0.154,
+          "Lawrence Cavendish": 0.381,
+          "Evelyn Howard": 0.333,
+          "Cynthia Murdoch": 0.182,
+          "Dr. Bauerstein": 0.174
+        },
+        "cum_claims": 317,
+        "cum_edges": 230
+      },
+      {
+        "chapter": 12,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          "energy": 116.571
+        },
+        "single_top1": "Alfred Inglethorp",
+        "single_top3": [
+          "Alfred Inglethorp",
+          "Cynthia Murdoch",
+          "Mary Cavendish"
+        ],
+        "gt_primary_rank": 1,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "Cynthia Murdoch"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "Mary Cavendish"
+          ],
+          [
+            "Mary Cavendish",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.156,
+          "John Cavendish": 0.135,
+          "Mary Cavendish": 0.148,
+          "Lawrence Cavendish": 0.348,
+          "Evelyn Howard": 0.316,
+          "Cynthia Murdoch": 0.167,
+          "Dr. Bauerstein": 0.16
+        },
+        "cum_claims": 340,
+        "cum_edges": 250
+      },
+      {
+        "chapter": 13,
+        "phase": "post_reveal",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          "energy": 124.681
+        },
+        "single_top1": "Alfred Inglethorp",
+        "single_top3": [
+          "Alfred Inglethorp",
+          "Cynthia Murdoch",
+          "John Cavendish"
+        ],
+        "gt_primary_rank": 1,
+        "gt_pair_top10_rank": 9,
+        "pair_top1": [
+          "Alfred Inglethorp",
+          "Cynthia Murdoch"
+        ],
+        "pair_top3": [
+          [
+            "Alfred Inglethorp",
+            "Cynthia Murdoch"
+          ],
+          [
+            "Alfred Inglethorp",
+            "John Cavendish"
+          ],
+          [
+            "John Cavendish",
+            "Cynthia Murdoch"
+          ]
+        ],
+        "lie_rates": {
+          "Alfred Inglethorp": 0.176,
+          "John Cavendish": 0.175,
+          "Mary Cavendish": 0.143,
+          "Lawrence Cavendish": 0.375,
+          "Evelyn Howard": 0.316,
+          "Cynthia Murdoch": 0.154,
+          "Dr. Bauerstein": 0.154
+        },
+        "cum_claims": 373,
+        "cum_edges": 271
+      }
+    ],
+    "total_kb": 385.1
+  },
+  "hound": {
+    "novel": "The Hound of the Baskervilles (PG #2852)",
+    "ground_truth": [
+      "Jack Stapleton"
+    ],
+    "n_chapters": 15,
+    "trajectory": [
+      {
+        "chapter": 1,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 1,
+          "culprits": [
+            "Dr. James Mortimer"
+          ],
+          "energy": 0.0
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "pair_top3": [
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Selden",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.0,
+          "John Barrymore": 0.0,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.0
+        },
+        "cum_claims": 5,
+        "cum_edges": 3
+      },
+      {
+        "chapter": 2,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          "energy": 12.26
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "John Barrymore",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "John Barrymore",
+          "Dr. James Mortimer"
+        ],
+        "pair_top3": [
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.0,
+          "John Barrymore": 0.0,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.0
+        },
+        "cum_claims": 18,
+        "cum_edges": 11
+      },
+      {
+        "chapter": 3,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 20.305
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 4,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.0,
+          "John Barrymore": 0.0,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.0
+        },
+        "cum_claims": 30,
+        "cum_edges": 20
+      },
+      {
+        "chapter": 4,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 19.299
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 4,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.0,
+          "John Barrymore": 0.0,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.0
+        },
+        "cum_claims": 47,
+        "cum_edges": 26
+      },
+      {
+        "chapter": 5,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 20.84
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 4,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.0,
+          "John Barrymore": 0.0,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.083
+        },
+        "cum_claims": 60,
+        "cum_edges": 36
+      },
+      {
+        "chapter": 6,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 26.514
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "Selden"
+        ],
+        "gt_primary_rank": 5,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Selden",
+            "Dr. James Mortimer"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.0,
+          "John Barrymore": 0.333,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.062
+        },
+        "cum_claims": 78,
+        "cum_edges": 47
+      },
+      {
+        "chapter": 7,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 39.724
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.143,
+          "John Barrymore": 0.333,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.05
+        },
+        "cum_claims": 106,
+        "cum_edges": 64
+      },
+      {
+        "chapter": 8,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 48.333
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.125,
+          "John Barrymore": 0.333,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.045
+        },
+        "cum_claims": 125,
+        "cum_edges": 74
+      },
+      {
+        "chapter": 9,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 65.573
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.091,
+          "John Barrymore": 0.125,
+          "Selden": 0.0,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.0,
+          "Sir Henry Baskerville": 0.056
+        },
+        "cum_claims": 157,
+        "cum_edges": 89
+      },
+      {
+        "chapter": 10,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 83.484
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.067,
+          "John Barrymore": 0.083,
+          "Selden": 0.2,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.333,
+          "Sir Henry Baskerville": 0.05
+        },
+        "cum_claims": 186,
+        "cum_edges": 111
+      },
+      {
+        "chapter": 11,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 96.813
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.067,
+          "John Barrymore": 0.083,
+          "Selden": 0.2,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.0,
+          "Mr. Frankland": 0.143,
+          "Sir Henry Baskerville": 0.071
+        },
+        "cum_claims": 203,
+        "cum_edges": 122
+      },
+      {
+        "chapter": 12,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 103.141
+        },
+        "single_top1": "Sir Henry Baskerville",
+        "single_top3": [
+          "Sir Henry Baskerville",
+          "Dr. James Mortimer",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.111,
+          "John Barrymore": 0.083,
+          "Selden": 0.333,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.111,
+          "Mr. Frankland": 0.143,
+          "Sir Henry Baskerville": 0.087
+        },
+        "cum_claims": 226,
+        "cum_edges": 141
+      },
+      {
+        "chapter": 13,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 105.184
+        },
+        "single_top1": "Sir Henry Baskerville",
+        "single_top3": [
+          "Sir Henry Baskerville",
+          "Dr. James Mortimer",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Dr. James Mortimer",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.095,
+          "John Barrymore": 0.083,
+          "Selden": 0.333,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.091,
+          "Mr. Frankland": 0.143,
+          "Sir Henry Baskerville": 0.078
+        },
+        "cum_claims": 244,
+        "cum_edges": 152
+      },
+      {
+        "chapter": 14,
+        "phase": "post_reveal",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 103.21
+        },
+        "single_top1": "Sir Henry Baskerville",
+        "single_top3": [
+          "Sir Henry Baskerville",
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "gt_primary_rank": 2,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.087,
+          "John Barrymore": 0.083,
+          "Selden": 0.333,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.091,
+          "Mr. Frankland": 0.125,
+          "Sir Henry Baskerville": 0.073
+        },
+        "cum_claims": 259,
+        "cum_edges": 160
+      },
+      {
+        "chapter": 15,
+        "phase": "post_reveal",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ],
+          "energy": 104.411
+        },
+        "single_top1": "Sir Henry Baskerville",
+        "single_top3": [
+          "Sir Henry Baskerville",
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "gt_primary_rank": 2,
+        "gt_pair_top10_rank": null,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Sir Henry Baskerville"
+        ],
+        "pair_top3": [
+          [
+            "Jack Stapleton",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Dr. James Mortimer",
+            "Sir Henry Baskerville"
+          ],
+          [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ]
+        ],
+        "lie_rates": {
+          "Jack Stapleton": 0.067,
+          "John Barrymore": 0.083,
+          "Selden": 0.333,
+          "Dr. James Mortimer": 0.0,
+          "Laura Lyons": 0.083,
+          "Mr. Frankland": 0.125,
+          "Sir Henry Baskerville": 0.068
+        },
+        "cum_claims": 286,
+        "cum_edges": 168
+      }
+    ]
+  },
+  "hound_excl_victim": {
+    "novel": "The Hound of the Baskervilles (PG #2852, excl. intended victim)",
+    "ground_truth": [
+      "Jack Stapleton"
+    ],
+    "suspects": [
+      "Jack Stapleton",
+      "John Barrymore",
+      "Selden",
+      "Dr. James Mortimer",
+      "Laura Lyons",
+      "Mr. Frankland"
+    ],
+    "n_chapters": 15,
+    "total_kb": 274.9,
+    "trajectory": [
+      {
+        "chapter": 1,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 1,
+          "culprits": [
+            "Dr. James Mortimer"
+          ],
+          "energy": 0.0
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 5,
+        "cum_edges": 3
+      },
+      {
+        "chapter": 2,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          "energy": 7.949
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "John Barrymore",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "pair_top1": [
+          "John Barrymore",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 18,
+        "cum_edges": 11
+      },
+      {
+        "chapter": 3,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          "energy": 9.955
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "John Barrymore",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "pair_top1": [
+          "John Barrymore",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 30,
+        "cum_edges": 20
+      },
+      {
+        "chapter": 4,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          "energy": 9.497
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "John Barrymore",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "pair_top1": [
+          "John Barrymore",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 47,
+        "cum_edges": 26
+      },
+      {
+        "chapter": 5,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "John Barrymore",
+            "Dr. James Mortimer"
+          ],
+          "energy": 8.871
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "John Barrymore",
+          "Jack Stapleton"
+        ],
+        "gt_primary_rank": 3,
+        "pair_top1": [
+          "John Barrymore",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 60,
+        "cum_edges": 36
+      },
+      {
+        "chapter": 6,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Selden",
+            "Dr. James Mortimer"
+          ],
+          "energy": 17.466
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Selden",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 4,
+        "pair_top1": [
+          "Selden",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 78,
+        "cum_edges": 47
+      },
+      {
+        "chapter": 7,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 19.935
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "Selden"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 106,
+        "cum_edges": 64
+      },
+      {
+        "chapter": 8,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 25.629
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "Selden"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 125,
+        "cum_edges": 74
+      },
+      {
+        "chapter": 9,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 41.02
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 157,
+        "cum_edges": 89
+      },
+      {
+        "chapter": 10,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 57.821
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 186,
+        "cum_edges": 111
+      },
+      {
+        "chapter": 11,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 69.998
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 203,
+        "cum_edges": 122
+      },
+      {
+        "chapter": 12,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 73.57
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 226,
+        "cum_edges": 141
+      },
+      {
+        "chapter": 13,
+        "phase": "spoiler_free",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 73.473
+        },
+        "single_top1": "Dr. James Mortimer",
+        "single_top3": [
+          "Dr. James Mortimer",
+          "Jack Stapleton",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 2,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 244,
+        "cum_edges": 152
+      },
+      {
+        "chapter": 14,
+        "phase": "post_reveal",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 69.281
+        },
+        "single_top1": "Jack Stapleton",
+        "single_top3": [
+          "Jack Stapleton",
+          "Dr. James Mortimer",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 1,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 259,
+        "cum_edges": 160
+      },
+      {
+        "chapter": 15,
+        "phase": "post_reveal",
+        "best_hyp": {
+          "k": 2,
+          "culprits": [
+            "Jack Stapleton",
+            "Dr. James Mortimer"
+          ],
+          "energy": 68.619
+        },
+        "single_top1": "Jack Stapleton",
+        "single_top3": [
+          "Jack Stapleton",
+          "Dr. James Mortimer",
+          "John Barrymore"
+        ],
+        "gt_primary_rank": 1,
+        "pair_top1": [
+          "Jack Stapleton",
+          "Dr. James Mortimer"
+        ],
+        "cum_claims": 286,
+        "cum_edges": 168
+      }
+    ]
+  }
+}

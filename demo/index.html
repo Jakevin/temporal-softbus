@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Temporal SoftBus Interactive Demo — Soft-Energy Factor Graphs &amp; Pluggable Cartridges</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="hero-title-group">
+          <div class="eyebrow" data-i18n="eyebrow">Zero-Server Interactive Demo &middot; Exact In-Browser Factor-Graph Solvers</div>
+          <h1 data-i18n="heroTitle">Temporal SoftBus: Soft-Energy Factor Graphs &amp; Pluggable Cartridges for Multi-Step Narrative Reasoning</h1>
+          <p class="hero-sub" data-i18n-html="heroSub">
+            Explore real <strong>Qwen3-1.7B</strong> Soft-IR potentials across <strong>ToMi (n=200 zero-shot)</strong>, <strong>MuSR (708 held-out stories)</strong>, and full-length detective novel hot-swap — including the <strong>100% entity-anonymized <em>Styles</em> contamination audit</strong> — solved live in pure JavaScript.
+          </p>
+          <div class="authors">
+            <strong>HsuChen Lo</strong> &middot; <strong>Chen-Yang Cheng</strong> &middot;
+            <span data-i18n="affiliation">Department of Industrial Engineering and Management, National Taipei University of Technology, Taipei, Taiwan</span>
+            <span class="badge badge-blue" style="margin-left:6px;" data-i18n="venueBadge">Preprint Interactive Demo</span>
+          </div>
+          <div class="artifact-strip" role="navigation" aria-label="Open-source and paper artifacts">
+            <a class="artifact-btn artifact-primary" href="https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb" target="_blank" rel="noopener noreferrer" data-i18n="btnColab">Open in Colab (Free T4 &middot; Custom Stories)</a>
+            <a class="artifact-btn" href="https://github.com/Jakevin/temporal-softbus" target="_blank" rel="noopener noreferrer" data-i18n="btnGithub">GitHub (Code + 5.03 MB FP16 Weights)</a>
+            <a id="paperLinkBtn" class="artifact-btn" href="https://github.com/Jakevin/temporal-softbus/blob/main/paper/TemporalSoftBus_v5_preprint.pdf" target="_blank" rel="noopener noreferrer" data-i18n="btnPaper">Preprint PDF (v5)</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="en">English</button>
+            <button type="button" class="lang-btn" data-lang="zh">繁體中文</button>
+          </div>
+          <div class="kpi-strip">
+            <div class="kpi-pill">
+              <div class="kpi-val">64.4% Mean</div>
+              <div class="kpi-lbl" data-i18n="kpi1Lbl">MuSR 708 Held-Out &middot; 0.01–0.54 ms solve</div>
+            </div>
+            <div class="kpi-pill">
+              <div class="kpi-val">87.5% / 82.0%</div>
+              <div class="kpi-lbl" data-i18n="kpi2Lbl">ToMi Zero-Shot All / False-Belief (vs 23% CoT)</div>
+            </div>
+            <div class="kpi-pill">
+              <div class="kpi-val">68.3% vs 55.8%</div>
+              <div class="kpi-lbl" data-i18n="kpi3Lbl">Llama-3.2-3B+SB vs 27B Direct (OP n=120)</div>
+            </div>
+            <div class="kpi-pill">
+              <div class="kpi-val">0.929 &rarr; 0.159</div>
+              <div class="kpi-lbl" data-i18n="kpi4Lbl">Styles Anonymization Audit (MRR&#8322;)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="Demo workspaces">
+        <button class="tab-btn active" data-tab="tab-epistemic" role="tab" aria-selected="true" data-i18n="tab1">1. Epistemic Belief &amp; ToMi Lab</button>
+        <button class="tab-btn" data-tab="tab-whodunit" role="tab" aria-selected="false" data-i18n="tab2">2. Whodunit, Deception &amp; Novel Hot-Swap</button>
+        <button class="tab-btn" data-tab="tab-team" role="tab" aria-selected="false" data-i18n="tab3">3. Team Allocation Lab</button>
+        <button class="tab-btn" data-tab="tab-bench" role="tab" aria-selected="false" data-i18n="tab4">4. Benchmarks, Controls &amp; Cartridges</button>
+      </nav>
+    </header>
+
+    <div id="loadingBanner" class="card callout-blue" style="text-align:center;" data-i18n-html="loading">
+      Loading <code>data/demo_bundle.json</code> (real ToMi, MuSR OP/MM/TA, 3 full-length novel cartridge series, verified stats)…
+    </div>
+
+    <!-- TAB 1: EPISTEMIC BELIEF & TOMI LAB -->
+    <section id="tab-epistemic" class="tab-panel active" role="tabpanel">
+      <div class="card">
+        <div class="scenario-bar">
+          <div class="sub-switch" role="group" aria-label="Dataset switch">
+            <button type="button" class="active" data-ep-src="tomi" data-i18n="epSrcTomi">ToMi Zero-Shot (12 real)</button>
+            <button type="button" data-ep-src="op" data-i18n="epSrcOp">MuSR OP (14 held-out)</button>
+          </div>
+          <div class="scenario-select-wrap" style="flex:1 1 340px;">
+            <label for="epSelect" style="font-size:12px;font-weight:700;color:var(--text-muted);" data-i18n="scenarioLbl">Story:</label>
+            <select id="epSelect" style="flex:1;"></select>
+          </div>
+          <button class="btn btn-sm" id="epResetBtn" data-i18n="resetBtn">Reset Noise</button>
+        </div>
+        <div class="profile-box">
+          <div class="profile-label">
+            <span id="epQueryText"></span>
+            <span id="epMetaBadges"></span>
+          </div>
+          <div id="epPremiseText" style="font-size:12.5px;color:var(--text-muted);"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title" data-i18n="epVerdictTitle">Live Verdict Comparison (In-Browser Exact Viterbi DP vs. Baselines)</h2>
+            <p class="card-desc" data-i18n="epVerdictDesc">Compare Temporal SoftBus Viterbi DP against Hard-State argmax and cached Qwen3-1.7B Direct / CoT / SymbCoT predictions.</p>
+          </div>
+          <span id="epStatusBadge"></span>
+        </div>
+        <div id="epVerdictGrid" class="verdict-grid"></div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="card">
+            <h2 class="card-title" data-i18n="epParamsTitle">Viterbi DP Energy Parameters</h2>
+            <p class="card-desc" style="margin-bottom:10px;" data-i18n-html="epParamsDesc">Tune physical-belief alignment &lambda;<sub>phys</sub>, initial coupling &lambda;<sub>init</sub>, and event costs (&lambda;<sub>move</sub>, &lambda;<sub>obs</sub>).</p>
+            <div class="controls-grid">
+              <div class="ctrl-item">
+                <label for="epLamPhys"><span>&lambda;<sub>phys</sub></span><span class="mono" id="epLamPhysVal">3.00</span></label>
+                <input id="epLamPhys" type="range" min="0.1" max="5.0" step="0.1" value="3.0" />
+              </div>
+              <div class="ctrl-item">
+                <label for="epLamInit"><span>&lambda;<sub>init</sub></span><span class="mono" id="epLamInitVal">0.50</span></label>
+                <input id="epLamInit" type="range" min="0.0" max="3.0" step="0.1" value="0.5" />
+              </div>
+              <div class="ctrl-item">
+                <label for="epLamMove"><span>&lambda;<sub>move</sub></span><span class="mono" id="epLamMoveVal">0.20</span></label>
+                <input id="epLamMove" type="range" min="0.0" max="1.5" step="0.05" value="0.2" />
+              </div>
+              <div class="ctrl-item">
+                <label for="epLamObs"><span>&lambda;<sub>obs</sub></span><span class="mono" id="epLamObsVal">0.20</span></label>
+                <input id="epLamObs" type="range" min="0.0" max="1.5" step="0.05" value="0.2" />
+              </div>
+            </div>
+            <div class="pill-row" style="margin-top:10px;">
+              <button type="button" class="btn btn-sm" id="epPresetCal" data-i18n="presetCal">MuSR-Calibrated (Frozen on ToMi)</button>
+              <button type="button" class="btn btn-sm" id="epPresetDef" data-i18n="presetDef">Zero-Tuning Default</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title" data-i18n="epTrajTitle">Exact Joint Trajectory (x<sub>t</sub> Physical vs. b<sub>t</sub> Belief)</h2>
+            <p class="card-desc" style="margin-bottom:8px;" data-i18n="epTrajDesc">Decoupled states preserve false beliefs when an unseen move happens (m=1, o=0).</p>
+            <div class="svg-box">
+              <svg id="epTrajSvg" viewBox="0 0 600 220" role="img" aria-label="Epistemic state trajectory"></svg>
+            </div>
+            <div id="epEnergyBars" style="margin-top:10px;"></div>
+          </div>
+
+          <div class="card" id="epTraceCard" style="display:none;">
+            <h2 class="card-title" data-i18n="epTraceTitle">Verbatim Qwen3-1.7B CoT Reality-Bias Failure Trace</h2>
+            <p class="card-desc" style="margin-bottom:8px;" data-i18n="epTraceDesc">Exact generated output showing how chain-of-thought collapses onto physical reality rather than agent belief.</p>
+            <div id="epTraceBox" class="trace-box"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title" data-i18n="epScenesTitle">Per-Scene Soft-IR Potentials &amp; Noise Injection</h2>
+              <p class="card-desc" data-i18n="epScenesDesc">Click "Inject Noise" on any scene to simulate a spurious LLM observation spike and compare Hard-State vs. Viterbi DP.</p>
+            </div>
+          </div>
+          <div id="epScenesList" class="clause-list" style="max-height:660px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: WHODUNIT, DECEPTION & NOVEL HOT-SWAP -->
+    <section id="tab-whodunit" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <div class="scenario-bar">
+          <div class="sub-switch" role="group" aria-label="Whodunit mode">
+            <button type="button" class="active" data-wh-mode="novel" data-i18n="whModeNovel">Novel Hot-Swap &amp; Anonymization Audit</button>
+            <button type="button" data-wh-mode="mm" data-i18n="whModeMm">MuSR Murder Mysteries (11 held-out)</button>
+          </div>
+          <div id="whSelectorWrap" style="flex:1 1 360px;display:flex;gap:8px;align-items:center;">
+            <select id="whSelect" style="flex:1;"></select>
+          </div>
+        </div>
+        <div class="profile-box" id="whContextBox"></div>
+      </div>
+
+      <div id="whNovelPane">
+        <div class="card">
+          <div class="controls-grid">
+            <div class="ctrl-item">
+              <label for="nvChSlider"><span data-i18n="nvChLbl">Hot-Swap Chapters 1..k</span><span class="mono" id="nvChVal">13</span></label>
+              <input id="nvChSlider" type="range" min="1" max="13" step="1" value="13" />
+            </div>
+            <div class="ctrl-item">
+              <label for="nvLieSlider"><span>&lambda;<sub>lie</sub></span><span class="mono" id="nvLieVal">0.60</span></label>
+              <input id="nvLieSlider" type="range" min="0.1" max="2.5" step="0.05" value="0.6" />
+            </div>
+            <div class="ctrl-item">
+              <label for="nvGammaSlider"><span data-i18n="nvGammaLbl">Recency &gamma;</span><span class="mono" id="nvGammaVal">0.95</span></label>
+              <input id="nvGammaSlider" type="range" min="0.6" max="1.0" step="0.01" value="0.95" />
+            </div>
+            <div class="ctrl-item">
+              <label for="nvPairSlider"><span data-i18n="nvPairLbl">Pair Penalty &lambda;<sub>pair</sub></span><span class="mono" id="nvPairVal">0.80</span></label>
+              <input id="nvPairSlider" type="range" min="0.0" max="2.5" step="0.05" value="0.8" />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2 class="card-title" data-i18n="nvTrajTitle">Chapter-by-Chapter Culprit Rank Trajectory</h2>
+                <p class="card-desc" data-i18n="nvTrajDesc">Rank 1 is top suspect. Compare Original Styles vs. 100% Entity-Anonymized Styles to see memorization collapse live.</p>
+              </div>
+              <span id="nvAuditBadge"></span>
+            </div>
+            <div class="svg-box">
+              <svg id="nvRankSvg" viewBox="0 0 600 280" role="img" aria-label="Novel culprit rank trajectory"></svg>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title" data-i18n="nvRankTableTitle">Live Suspect Ranking &amp; Hard-SAT Status</h2>
+            <p class="card-desc" id="nvHardStatLine" style="margin-bottom:8px;"></p>
+            <div class="table-wrap">
+              <table class="data-table" id="nvRankTable">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th data-i18n="thSuspect">Suspect</th>
+                    <th data-i18n="thEnergy">Energy</th>
+                    <th data-i18n="thLieRate">Lie Rate</th>
+                    <th data-i18n="thHardF">Hard F</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <div id="nvPairBox" style="margin-top:10px;font-size:12px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="whMmPane" style="display:none;">
+        <div class="card">
+          <div id="mmVerdictGrid" class="verdict-grid"></div>
+          <div class="controls-grid" style="margin-top:12px;">
+            <div class="ctrl-item">
+              <label for="mmLieG"><span>&lambda;<sub>lie,guilty</sub></span><span class="mono" id="mmLieGVal">0.50</span></label>
+              <input id="mmLieG" type="range" min="0.1" max="3.0" step="0.1" value="0.5" />
+            </div>
+            <div class="ctrl-item">
+              <label for="mmLieI"><span>&lambda;<sub>lie,innocent</sub></span><span class="mono" id="mmLieIVal">2.00</span></label>
+              <input id="mmLieI" type="range" min="0.5" max="4.0" step="0.1" value="2.0" />
+            </div>
+            <div class="ctrl-item">
+              <label for="mmDisc"><span data-i18n="mmDiscLbl">Self-Discount w<sub>disc</sub></span><span class="mono" id="mmDiscVal">0.50</span></label>
+              <input id="mmDisc" type="range" min="0.0" max="1.0" step="0.05" value="0.5" />
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title" data-i18n="mmClaimsTitle">Extracted Suspect Claims (Click to Flip Self-Alibi)</h2>
+              <p class="card-desc" data-i18n="mmClaimsDesc">Test how latent speaker reliability r_s rescues SoftBus when a killer lies on opportunity, whereas Hard-SAT hits UNSAT.</p>
+            </div>
+            <button class="btn btn-sm" id="mmResetBtn" data-i18n="resetBtn">Reset Flips</button>
+          </div>
+          <div id="mmClaimsList" class="clause-list" style="max-height:500px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: TEAM ALLOCATION LAB -->
+    <section id="tab-team" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <div class="scenario-bar">
+          <div class="scenario-select-wrap" style="flex:1 1 360px;">
+            <label for="taSelect" style="font-size:12px;font-weight:700;color:var(--text-muted);" data-i18n="scenarioLbl">Scenario:</label>
+            <select id="taSelect" style="flex:1;"></select>
+          </div>
+          <button class="btn btn-sm" id="taResetBtn" data-i18n="resetBtn">Reset Perturbations</button>
+        </div>
+        <div class="controls-grid" style="margin-top:12px;">
+          <div class="ctrl-item">
+            <label for="taLamSkill"><span>&lambda;<sub>skill</sub></span><span class="mono" id="taLamSkillVal">0.50</span></label>
+            <input id="taLamSkill" type="range" min="0.0" max="2.5" step="0.1" value="0.5" />
+          </div>
+          <div class="ctrl-item">
+            <label for="taLamSyn"><span>&lambda;<sub>syn</sub></span><span class="mono" id="taLamSynVal">1.00</span></label>
+            <input id="taLamSyn" type="range" min="0.0" max="2.5" step="0.1" value="1.0" />
+          </div>
+          <div class="ctrl-item">
+            <label for="taBoost"><span data-i18n="taBoostLbl">Conflict Boost</span><span class="mono" id="taBoostVal">1.00</span></label>
+            <input id="taBoost" type="range" min="0.0" max="2.5" step="0.1" value="1.0" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div id="taVerdictGrid" class="verdict-grid"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title" data-i18n="taChoicesTitle">Candidate Assignments &amp; Exact Soft-Energy</h2>
+          <div class="table-wrap" style="margin-top:8px;">
+            <table class="data-table" id="taChoicesTable">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-i18n="thAssign">Assignment</th>
+                  <th data-i18n="thEnergy">Energy</th>
+                  <th data-i18n="thHardViol">Hard Viol.</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2 class="card-title" data-i18n="taEdgesTitle">Skill &amp; Pairwise Synergy Potentials (Click to Perturb)</h2>
+          <p class="card-desc" style="margin-bottom:8px;" data-i18n="taEdgesDesc">Inject a noisy clash or poor-fit flip to watch Hard-SAT hit UNSAT while Soft-Energy degrades gracefully.</p>
+          <div id="taSkillsGrid" class="ta-grid" style="margin-bottom:10px;"></div>
+          <div id="taPairsGrid" class="ta-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: BENCHMARKS, CONTROLS & CARTRIDGES -->
+    <section id="tab-bench" class="tab-panel" role="tabpanel">
+      <div class="grid-eq">
+        <div class="card">
+          <h2 class="card-title" data-i18n="chartMusrTitle">MuSR 708 Held-Out &amp; ToMi False-Belief Accuracy</h2>
+          <p class="card-desc" style="margin-bottom:8px;" data-i18n="chartMusrDesc">Frozen Qwen3-1.7B across all 3 MuSR splits plus zero-shot transfer to ToMi False-Belief (n=100).</p>
+          <div class="svg-box">
+            <svg id="musrBarSvg" viewBox="0 0 560 300" role="img" aria-label="MuSR and ToMi accuracy comparison"></svg>
+          </div>
+        </div>
+        <div class="card">
+          <h2 class="card-title" data-i18n="chartDecTitle">Controlled Deception Phase Transition (r<sub>s</sub> Ablation)</h2>
+          <p class="card-desc" style="margin-bottom:8px;" data-i18n="chartDecDesc">500 4-suspect cases per level: conservative at low p_lie, crosses over at p_lie=0.4 (+3.6 pp), rescues +13.4 pp at p_lie=1.0.</p>
+          <div class="svg-box">
+            <svg id="deceptionSvg" viewBox="0 0 560 300" role="img" aria-label="Controlled deception phase transition curve"></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title" data-i18n="tblMusrTitle">MuSR Full Held-Out (n=708), 5-Fold Nested CV &amp; Cross-Backbone Summary</h2>
+        <div class="table-wrap" style="margin-top:8px;">
+          <table class="data-table" id="musrSummaryTable">
+            <thead>
+              <tr>
+                <th data-i18n="thMethod">Method / Backbone</th>
+                <th>OP (n=240)</th>
+                <th>MM (n=234)</th>
+                <th>TA (n=234)</th>
+                <th data-i18n="thMean">3-Task Mean</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="nestedCvNote" style="font-size:12px;color:var(--text-muted);margin:10px 0 0;"></p>
+      </div>
+
+      <div class="grid-eq">
+        <div class="card">
+          <h2 class="card-title" data-i18n="tblCtrlTitle">3-Seed Feature-Matched Controls (No-Graph + Soft-IR)</h2>
+          <p class="card-desc" style="margin-bottom:8px;" data-i18n="tblCtrlDesc">Cartridge advantage concentrates specifically on temporal OP (+22.4 pp over SeqConv+Soft-IR), candidly reported at parity/below on MM &amp; TA.</p>
+          <div class="table-wrap">
+            <table class="data-table" id="controlsTable">
+              <thead>
+                <tr>
+                  <th data-i18n="thTask">Task</th>
+                  <th data-i18n="thControl">Control Model</th>
+                  <th data-i18n="thAcc">3-Seed Mean</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title" data-i18n="tblNovelTitle">Novel Audit: Original vs. 100% Entity-Anonymized</h2>
+          <p class="card-desc" style="margin-bottom:8px;" data-i18n="tblNovelDesc">Replacing every original name in Styles exposes classic detective pretraining memorization.</p>
+          <div class="table-wrap">
+            <table class="data-table" id="novelAuditTable">
+              <thead>
+                <tr>
+                  <th data-i18n="thNovel">Novel</th>
+                  <th>SoftBus MRR&#8322;</th>
+                  <th>Final Rank</th>
+                  <th>Mention MRR&#8322;</th>
+                  <th>Hard-SAT UNSAT</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title" data-i18n-html="manifestTitle">Exported FP16 Cartridges &amp; MLX&harr;PyTorch Parity (<code>cartridges/manifest.json</code>)</h2>
+            <p class="card-desc" data-i18n="manifestDesc">All 5 checkpoints verified across MLX and PyTorch (B=16 unit-norm inputs, FP32 eval).</p>
+          </div>
+          <span class="badge badge-green" id="totalCartBadge"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="manifestTable">
+            <thead>
+              <tr>
+                <th data-i18n="thFile">Checkpoint</th>
+                <th data-i18n="thRole">Role</th>
+                <th data-i18n="thSize">FP16 MB</th>
+                <th>Max |&Delta;|</th>
+                <th>Argmax</th>
+                <th>SHA-256</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title" style="margin-bottom:10px;" data-i18n="limTitle">Honest Scope &amp; Limitations</h2>
+        <div class="grid-3" id="limitationsGrid"></div>
+      </div>
+    </section>
+
+    <footer data-i18n-html="footer">
+      Temporal SoftBus Zero-Server Interactive Demo &middot; Exact pure-JS factor-graph solvers verified against Python &middot; Deployed on Cloudflare Pages
+    </footer>
+  </div>
+
+  <script src="solver.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

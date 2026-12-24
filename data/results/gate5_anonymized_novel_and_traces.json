@@ -1,0 +1,212 @@
+{
+  "styles_anonymized": {
+    "total_kb": 383.7,
+    "n_suspects": 7,
+    "ground_truth": "Martin Halvorsen",
+    "residual_leaks": {
+      "Inglethorp": 0,
+      "Cavendish": 0,
+      "Poirot": 0,
+      "Hastings": 0,
+      "Bauerstein": 0,
+      "Styles": 0,
+      "Agatha Christie": 0
+    },
+    "summary": {
+      "softbus_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1641,
+        "mrr_second_half": 0.1592,
+        "chapters_at_rank1": 0
+      },
+      "no_recency_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1597,
+        "mrr_second_half": 0.1544,
+        "chapters_at_rank1": 0
+      },
+      "no_lie_rank": {
+        "final_rank": 6,
+        "mrr_all": 0.1837,
+        "mrr_second_half": 0.1694,
+        "chapters_at_rank1": 0
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank_by_contrad": {
+        "final_rank": 7,
+        "mrr_all": 0.152,
+        "mrr_second_half": 0.1429,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 12
+    },
+    "trajectory": [
+      {
+        "chapter": 1,
+        "softbus_rank": 6,
+        "no_recency_rank": 6,
+        "no_lie_rank": 6,
+        "mention_freq_rank": 5,
+        "hard_sat_rank_by_contrad": 6,
+        "hard_sat_status": "sat_tie"
+      },
+      {
+        "chapter": 2,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 7,
+        "mention_freq_rank": 7,
+        "hard_sat_rank_by_contrad": 6,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 3,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 7,
+        "mention_freq_rank": 6,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 4,
+        "softbus_rank": 6,
+        "no_recency_rank": 7,
+        "no_lie_rank": 4,
+        "mention_freq_rank": 4,
+        "hard_sat_rank_by_contrad": 6,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 5,
+        "softbus_rank": 5,
+        "no_recency_rank": 5,
+        "no_lie_rank": 4,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 6,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 6,
+        "softbus_rank": 5,
+        "no_recency_rank": 5,
+        "no_lie_rank": 4,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 6,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 7,
+        "softbus_rank": 5,
+        "no_recency_rank": 6,
+        "no_lie_rank": 5,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 8,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 6,
+        "mention_freq_rank": 1,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 9,
+        "softbus_rank": 5,
+        "no_recency_rank": 5,
+        "no_lie_rank": 5,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 10,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 7,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 11,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 7,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 12,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 6,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      },
+      {
+        "chapter": 13,
+        "softbus_rank": 7,
+        "no_recency_rank": 7,
+        "no_lie_rank": 6,
+        "mention_freq_rank": 2,
+        "hard_sat_rank_by_contrad": 7,
+        "hard_sat_status": "unsat"
+      }
+    ]
+  },
+  "tomi_cot_traces": {
+    "prompt_template_example": "Story:\nOwen entered the cellar. Mason entered the back yard. Ella entered the back yard. Owen exited the cellar. The lettuce is in the green container. Mason exited the back yard. Ella moved the lettuce to the blue suitcase.\n\nQuestion: Where will Mason look for the lettuce?\nChoices:\nA) green container\nB) blue suitcase\n\nThink step by step concisely, then end your response with exactly 'Answer: X' where X is the single letter.",
+    "traces": [
+      {
+        "idx": 0,
+        "premise": "Owen entered the cellar. Mason entered the back yard. Ella entered the back yard. Owen exited the cellar. The lettuce is in the green container. Mason exited the back yard. Ella moved the lettuce to the blue suitcase.",
+        "question": "Where will Mason look for the lettuce?",
+        "choices": [
+          "green container",
+          "blue suitcase"
+        ],
+        "gold_choice": "green container",
+        "cot_pred_choice": "blue suitcase",
+        "softbus_cal_pred_choice": "green container",
+        "cot_output": "Owen entered the cellar. Mason entered the back yard. Ella entered the back yard. Owen exited the cellar. The lettuce is in the green container. Mason exited the back yard. Ella moved the lettuce to the blue suitcase.\n\nMason exited the back yard. Ella moved the lettuce to the blue suitcase. Therefore, the lettuce is now in the blue suitcase.\n\nAnswer: B"
+      },
+      {
+        "idx": 1,
+        "premise": "Elizabeth entered the dining room. Mason hates the crawlspace Mason entered the dining room. The watermelon is in the blue container. Elizabeth exited the dining room. Mason moved the watermelon to the red suitcase.",
+        "question": "Where will Elizabeth look for the watermelon?",
+        "choices": [
+          "red suitcase",
+          "blue container"
+        ],
+        "gold_choice": "blue container",
+        "cot_pred_choice": "red suitcase",
+        "softbus_cal_pred_choice": "blue container",
+        "cot_output": "Elizabeth entered the dining room. Mason moved the watermelon to the red suitcase. Elizabeth exited the dining room.  \n\nTherefore, Elizabeth will look for the watermelon in the place where it was moved, which is the red suitcase.  \n\nAnswer: A"
+      },
+      {
+        "idx": 2,
+        "premise": "Carter entered the front yard. Isabella entered the front yard. Nathan entered the lounge. Nathan exited the lounge. The onion is in the green basket. Carter exited the front yard. Isabella moved the onion to the green crate.",
+        "question": "Where will Carter look for the onion?",
+        "choices": [
+          "green basket",
+          "green crate"
+        ],
+        "gold_choice": "green basket",
+        "cot_pred_choice": "green crate",
+        "softbus_cal_pred_choice": "green basket",
+        "cot_output": "Carter entered the front yard.  \nIsabella moved the onion to the green crate.  \nCarter exited the front yard.  \n\nSince Isabella moved the onion to the green crate, and Carter exited the front yard, he will look in the green crate.  \n\nAnswer: B"
+      }
+    ]
+  }
+}

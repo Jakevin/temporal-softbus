@@ -1,0 +1,4701 @@
+[
+  {
+    "premise": "Owen entered the cellar. Mason entered the back yard. Ella entered the back yard. Owen exited the cellar. The lettuce is in the green container. Mason exited the back yard. Ella moved the lettuce to the blue suitcase.",
+    "scenes": [
+      "Owen entered the cellar.",
+      "Mason entered the back yard.",
+      "Ella entered the back yard.",
+      "Owen exited the cellar.",
+      "The lettuce is in the green container.",
+      "Mason exited the back yard.",
+      "Ella moved the lettuce to the blue suitcase."
+    ],
+    "agent": "Mason",
+    "obj": "lettuce",
+    "question": "Where will Mason look for the lettuce?",
+    "choices": [
+      "green container",
+      "blue suitcase"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the dining room. Mason hates the crawlspace Mason entered the dining room. The watermelon is in the blue container. Elizabeth exited the dining room. Mason moved the watermelon to the red suitcase.",
+    "scenes": [
+      "Elizabeth entered the dining room.",
+      "Mason hates the crawlspace Mason entered the dining room.",
+      "The watermelon is in the blue container.",
+      "Elizabeth exited the dining room.",
+      "Mason moved the watermelon to the red suitcase."
+    ],
+    "agent": "Elizabeth",
+    "obj": "watermelon",
+    "question": "Where will Elizabeth look for the watermelon?",
+    "choices": [
+      "red suitcase",
+      "blue container"
+    ],
+    "answer_choice": "blue container",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Carter entered the front yard. Isabella entered the front yard. Nathan entered the lounge. Nathan exited the lounge. The onion is in the green basket. Carter exited the front yard. Isabella moved the onion to the green crate.",
+    "scenes": [
+      "Carter entered the front yard.",
+      "Isabella entered the front yard.",
+      "Nathan entered the lounge.",
+      "Nathan exited the lounge.",
+      "The onion is in the green basket.",
+      "Carter exited the front yard.",
+      "Isabella moved the onion to the green crate."
+    ],
+    "agent": "Carter",
+    "obj": "onion",
+    "question": "Where will Carter look for the onion?",
+    "choices": [
+      "green basket",
+      "green crate"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "green crate",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ethan entered the garden. Hannah entered the garden. Aria entered the garden. The onion is in the green container. Hannah exited the garden. Aria exited the garden. Hannah entered the TV room. Ethan moved the onion to the green crate. Ethan dislikes the corn",
+    "scenes": [
+      "Ethan entered the garden.",
+      "Hannah entered the garden.",
+      "Aria entered the garden.",
+      "The onion is in the green container.",
+      "Hannah exited the garden.",
+      "Aria exited the garden.",
+      "Hannah entered the TV room.",
+      "Ethan moved the onion to the green crate.",
+      "Ethan dislikes the corn."
+    ],
+    "agent": "Hannah",
+    "obj": "onion",
+    "question": "Where will Hannah look for the onion?",
+    "choices": [
+      "green crate",
+      "green container"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green crate",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Nathan entered the front yard. Carter entered the front yard. The strawberry is in the red bottle. Hunter entered the front yard. Nathan exited the front yard. Carter moved the strawberry to the green crate.",
+    "scenes": [
+      "Nathan entered the front yard.",
+      "Carter entered the front yard.",
+      "The strawberry is in the red bottle.",
+      "Hunter entered the front yard.",
+      "Nathan exited the front yard.",
+      "Carter moved the strawberry to the green crate."
+    ],
+    "agent": "Nathan",
+    "obj": "strawberry",
+    "question": "Where will Nathan look for the strawberry?",
+    "choices": [
+      "red bottle",
+      "green crate"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "green crate",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Nathan entered the office. Abigail entered the office. The melon is in the blue container. Abigail loves the green pepper Nathan exited the office. Nathan dislikes the turnip Abigail moved the melon to the green cupboard.",
+    "scenes": [
+      "Nathan entered the office.",
+      "Abigail entered the office.",
+      "The melon is in the blue container.",
+      "Abigail loves the green pepper Nathan exited the office.",
+      "Nathan dislikes the turnip Abigail moved the melon to the green cupboard."
+    ],
+    "agent": "Nathan",
+    "obj": "melon",
+    "question": "Where will Nathan look for the melon?",
+    "choices": [
+      "green cupboard",
+      "blue container"
+    ],
+    "answer_choice": "blue container",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mia entered the attic. Hannah entered the attic. Hannah exited the attic. Ella entered the attic. The potato is in the green crate. Mia exited the attic. Ella moved the potato to the blue pantry.",
+    "scenes": [
+      "Mia entered the attic.",
+      "Hannah entered the attic.",
+      "Hannah exited the attic.",
+      "Ella entered the attic.",
+      "The potato is in the green crate.",
+      "Mia exited the attic.",
+      "Ella moved the potato to the blue pantry."
+    ],
+    "agent": "Mia",
+    "obj": "potato",
+    "question": "Where will Mia look for the potato?",
+    "choices": [
+      "green crate",
+      "blue pantry"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "blue pantry",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Isabella entered the attic. Olivia entered the hall. Oliver entered the hall. The strawberry is in the blue pantry. Olivia exited the hall. Isabella exited the attic. Oliver moved the strawberry to the blue bucket. Olivia entered the attic.",
+    "scenes": [
+      "Isabella entered the attic.",
+      "Olivia entered the hall.",
+      "Oliver entered the hall.",
+      "The strawberry is in the blue pantry.",
+      "Olivia exited the hall.",
+      "Isabella exited the attic.",
+      "Oliver moved the strawberry to the blue bucket.",
+      "Olivia entered the attic."
+    ],
+    "agent": "Olivia",
+    "obj": "strawberry",
+    "question": "Where will Olivia look for the strawberry?",
+    "choices": [
+      "blue bucket",
+      "blue pantry"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Jack entered the garage. James entered the garage. The turnip is in the red basket. Jack exited the garage. James moved the turnip to the blue container. Aria entered the cellar.",
+    "scenes": [
+      "Jack entered the garage.",
+      "James entered the garage.",
+      "The turnip is in the red basket.",
+      "Jack exited the garage.",
+      "James moved the turnip to the blue container.",
+      "Aria entered the cellar."
+    ],
+    "agent": "Jack",
+    "obj": "turnip",
+    "question": "Where will Jack look for the turnip?",
+    "choices": [
+      "red basket",
+      "blue container"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "blue container",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "James entered the staircase. Logan likes the cellar Carter entered the staircase. The potato is in the blue bucket. James hates the melon Carter exited the staircase. James moved the potato to the red cupboard.",
+    "scenes": [
+      "James entered the staircase.",
+      "Logan likes the cellar Carter entered the staircase.",
+      "The potato is in the blue bucket.",
+      "James hates the melon Carter exited the staircase.",
+      "James moved the potato to the red cupboard."
+    ],
+    "agent": "Carter",
+    "obj": "potato",
+    "question": "Where will Carter look for the potato?",
+    "choices": [
+      "red cupboard",
+      "blue bucket"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "red cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isabella likes the attic Noah entered the garage. Isabella entered the garage. Olivia entered the garage. The persimmon is in the blue pantry. Noah exited the garage. Olivia moved the persimmon to the red drawer.",
+    "scenes": [
+      "Isabella likes the attic Noah entered the garage.",
+      "Isabella entered the garage.",
+      "Olivia entered the garage.",
+      "The persimmon is in the blue pantry.",
+      "Noah exited the garage.",
+      "Olivia moved the persimmon to the red drawer."
+    ],
+    "agent": "Noah",
+    "obj": "persimmon",
+    "question": "Where will Noah look for the persimmon?",
+    "choices": [
+      "blue pantry",
+      "red drawer"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Owen entered the laundry. Mia entered the laundry. Abigail entered the basement. The peas is in the blue bathtub. Abigail exited the basement. Mia exited the laundry. Owen moved the peas to the green drawer.",
+    "scenes": [
+      "Owen entered the laundry.",
+      "Mia entered the laundry.",
+      "Abigail entered the basement.",
+      "The peas is in the blue bathtub.",
+      "Abigail exited the basement.",
+      "Mia exited the laundry.",
+      "Owen moved the peas to the green drawer."
+    ],
+    "agent": "Mia",
+    "obj": "peas",
+    "question": "Where will Mia look for the peas?",
+    "choices": [
+      "green drawer",
+      "blue bathtub"
+    ],
+    "answer_choice": "blue bathtub",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Jayden entered the office. Liam entered the office. The melon is in the blue drawer. Liam dislikes the cabbage Jayden exited the office. Liam moved the melon to the blue suitcase.",
+    "scenes": [
+      "Jayden entered the office.",
+      "Liam entered the office.",
+      "The melon is in the blue drawer.",
+      "Liam dislikes the cabbage Jayden exited the office.",
+      "Liam moved the melon to the blue suitcase."
+    ],
+    "agent": "Jayden",
+    "obj": "melon",
+    "question": "Where will Jayden look for the melon?",
+    "choices": [
+      "blue drawer",
+      "blue suitcase"
+    ],
+    "answer_choice": "blue drawer",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Hunter dislikes the patio Liam entered the patio. Ethan entered the cellar. Hunter entered the cellar. Liam dislikes the cabbage The corn is in the blue suitcase. Hunter exited the cellar. Ethan moved the corn to the red cupboard.",
+    "scenes": [
+      "Hunter dislikes the patio Liam entered the patio.",
+      "Ethan entered the cellar.",
+      "Hunter entered the cellar.",
+      "Liam dislikes the cabbage The corn is in the blue suitcase.",
+      "Hunter exited the cellar.",
+      "Ethan moved the corn to the red cupboard."
+    ],
+    "agent": "Hunter",
+    "obj": "corn",
+    "question": "Where will Hunter look for the corn?",
+    "choices": [
+      "red cupboard",
+      "blue suitcase"
+    ],
+    "answer_choice": "blue suitcase",
+    "final_obj_loc": "red cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mason entered the workshop. Owen entered the workshop. The orange is in the blue suitcase. Ava entered the workshop. Ava likes the spinach Mason exited the workshop. Ava likes the cellar Owen moved the orange to the blue pantry. Ava exited the workshop. Owen exited the workshop. Mason entered the staircase.",
+    "scenes": [
+      "Mason entered the workshop.",
+      "Owen entered the workshop.",
+      "The orange is in the blue suitcase.",
+      "Ava entered the workshop.",
+      "Ava likes the spinach Mason exited the workshop.",
+      "Ava likes the cellar Owen moved the orange to the blue pantry.",
+      "Ava exited the workshop.",
+      "Owen exited the workshop.",
+      "Mason entered the staircase."
+    ],
+    "agent": "Mason",
+    "obj": "orange",
+    "question": "Where will Mason look for the orange?",
+    "choices": [
+      "blue suitcase",
+      "blue pantry"
+    ],
+    "answer_choice": "blue suitcase",
+    "final_obj_loc": "blue pantry",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Carter entered the master bedroom. Olivia entered the sunroom. Aiden entered the sunroom. The grapes is in the green drawer. Olivia exited the sunroom. Aiden moved the grapes to the red bucket.",
+    "scenes": [
+      "Carter entered the master bedroom.",
+      "Olivia entered the sunroom.",
+      "Aiden entered the sunroom.",
+      "The grapes is in the green drawer.",
+      "Olivia exited the sunroom.",
+      "Aiden moved the grapes to the red bucket."
+    ],
+    "agent": "Olivia",
+    "obj": "grapes",
+    "question": "Where will Olivia look for the grapes?",
+    "choices": [
+      "red bucket",
+      "green drawer"
+    ],
+    "answer_choice": "green drawer",
+    "final_obj_loc": "red bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isla entered the staircase. Isla loves the pumpkin Sophia entered the staircase. Carter entered the staircase. Sophia exited the staircase. The spinach is in the blue pantry. Carter exited the staircase. Isla moved the spinach to the green bathtub.",
+    "scenes": [
+      "Isla entered the staircase.",
+      "Isla loves the pumpkin Sophia entered the staircase.",
+      "Carter entered the staircase.",
+      "Sophia exited the staircase.",
+      "The spinach is in the blue pantry.",
+      "Carter exited the staircase.",
+      "Isla moved the spinach to the green bathtub."
+    ],
+    "agent": "Carter",
+    "obj": "spinach",
+    "question": "Where will Carter look for the spinach?",
+    "choices": [
+      "blue pantry",
+      "green bathtub"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "green bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ella entered the office. Oliver entered the office. Oliver exited the office. Noah entered the office. The onion is in the green bathtub. Noah exited the office. Ella moved the onion to the red bathtub.",
+    "scenes": [
+      "Ella entered the office.",
+      "Oliver entered the office.",
+      "Oliver exited the office.",
+      "Noah entered the office.",
+      "The onion is in the green bathtub.",
+      "Noah exited the office.",
+      "Ella moved the onion to the red bathtub."
+    ],
+    "agent": "Noah",
+    "obj": "onion",
+    "question": "Where will Noah look for the onion?",
+    "choices": [
+      "red bathtub",
+      "green bathtub"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "red bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mila entered the lounge. William entered the lounge. Oliver dislikes the onion The plum is in the blue suitcase. Mila exited the lounge. William moved the plum to the green bucket. Mila loves the turnip",
+    "scenes": [
+      "Mila entered the lounge.",
+      "William entered the lounge.",
+      "Oliver dislikes the onion The plum is in the blue suitcase.",
+      "Mila exited the lounge.",
+      "William moved the plum to the green bucket.",
+      "Mila loves the turnip."
+    ],
+    "agent": "Mila",
+    "obj": "plum",
+    "question": "Where will Mila look for the plum?",
+    "choices": [
+      "blue suitcase",
+      "green bucket"
+    ],
+    "answer_choice": "blue suitcase",
+    "final_obj_loc": "green bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Oliver entered the bedroom. Owen entered the staircase. Owen exited the staircase. Liam entered the bedroom. Owen likes the pumpkin The banana is in the green bucket. Liam exited the bedroom. Oliver moved the banana to the green container.",
+    "scenes": [
+      "Oliver entered the bedroom.",
+      "Owen entered the staircase.",
+      "Owen exited the staircase.",
+      "Liam entered the bedroom.",
+      "Owen likes the pumpkin The banana is in the green bucket.",
+      "Liam exited the bedroom.",
+      "Oliver moved the banana to the green container."
+    ],
+    "agent": "Liam",
+    "obj": "banana",
+    "question": "Where will Liam look for the banana?",
+    "choices": [
+      "green container",
+      "green bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green container",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Carter entered the cellar. Noah entered the cellar. The strawberry is in the red suitcase. Carter exited the cellar. Noah moved the strawberry to the blue drawer.",
+    "scenes": [
+      "Carter entered the cellar.",
+      "Noah entered the cellar.",
+      "The strawberry is in the red suitcase.",
+      "Carter exited the cellar.",
+      "Noah moved the strawberry to the blue drawer."
+    ],
+    "agent": "Carter",
+    "obj": "strawberry",
+    "question": "Where will Carter look for the strawberry?",
+    "choices": [
+      "red suitcase",
+      "blue drawer"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Nathan entered the hallway. James entered the hallway. The grapefruit is in the green bucket. Owen entered the hallway. James exited the hallway. Nathan moved the grapefruit to the green bottle.",
+    "scenes": [
+      "Nathan entered the hallway.",
+      "James entered the hallway.",
+      "The grapefruit is in the green bucket.",
+      "Owen entered the hallway.",
+      "James exited the hallway.",
+      "Nathan moved the grapefruit to the green bottle."
+    ],
+    "agent": "James",
+    "obj": "grapefruit",
+    "question": "Where will James look for the grapefruit?",
+    "choices": [
+      "green bottle",
+      "green bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bottle",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Hunter entered the kitchen. Mia entered the kitchen. Hunter hates the cabbage Hunter loves the sunroom The orange is in the blue crate. Mia exited the kitchen. Hunter moved the orange to the green envelope.",
+    "scenes": [
+      "Hunter entered the kitchen.",
+      "Mia entered the kitchen.",
+      "Hunter hates the cabbage Hunter loves the sunroom The orange is in the blue crate.",
+      "Mia exited the kitchen.",
+      "Hunter moved the orange to the green envelope."
+    ],
+    "agent": "Mia",
+    "obj": "orange",
+    "question": "Where will Mia look for the orange?",
+    "choices": [
+      "blue crate",
+      "green envelope"
+    ],
+    "answer_choice": "blue crate",
+    "final_obj_loc": "green envelope",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Olivia entered the sunroom. Olivia dislikes the strawberry Logan entered the sunroom. Olivia dislikes the peas The strawberry is in the blue bottle. Olivia exited the sunroom. Olivia entered the back yard. Logan moved the strawberry to the red bathtub.",
+    "scenes": [
+      "Olivia entered the sunroom.",
+      "Olivia dislikes the strawberry Logan entered the sunroom.",
+      "Olivia dislikes the peas The strawberry is in the blue bottle.",
+      "Olivia exited the sunroom.",
+      "Olivia entered the back yard.",
+      "Logan moved the strawberry to the red bathtub."
+    ],
+    "agent": "Olivia",
+    "obj": "strawberry",
+    "question": "Where will Olivia look for the strawberry?",
+    "choices": [
+      "red bathtub",
+      "blue bottle"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "red bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "William entered the study. Aria entered the study. The pineapple is in the red bucket. William exited the study. Aria moved the pineapple to the green drawer.",
+    "scenes": [
+      "William entered the study.",
+      "Aria entered the study.",
+      "The pineapple is in the red bucket.",
+      "William exited the study.",
+      "Aria moved the pineapple to the green drawer."
+    ],
+    "agent": "William",
+    "obj": "pineapple",
+    "question": "Where will William look for the pineapple?",
+    "choices": [
+      "red bucket",
+      "green drawer"
+    ],
+    "answer_choice": "red bucket",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Liam loves the cucumber Mila entered the attic. Liam entered the attic. The cabbage is in the red basket. Mila exited the attic. Liam moved the cabbage to the blue bucket. Mia entered the lounge. Mia loves the cucumber Liam exited the attic. Mila entered the lounge.",
+    "scenes": [
+      "Liam loves the cucumber Mila entered the attic.",
+      "Liam entered the attic.",
+      "The cabbage is in the red basket.",
+      "Mila exited the attic.",
+      "Liam moved the cabbage to the blue bucket.",
+      "Mia entered the lounge.",
+      "Mia loves the cucumber Liam exited the attic.",
+      "Mila entered the lounge."
+    ],
+    "agent": "Mila",
+    "obj": "cabbage",
+    "question": "Where will Mila look for the cabbage?",
+    "choices": [
+      "blue bucket",
+      "red basket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Logan entered the dining room. Hunter entered the dining room. The melon is in the green container. Logan loves the radish Hunter exited the dining room. Logan moved the melon to the red cupboard.",
+    "scenes": [
+      "Logan entered the dining room.",
+      "Hunter entered the dining room.",
+      "The melon is in the green container.",
+      "Logan loves the radish Hunter exited the dining room.",
+      "Logan moved the melon to the red cupboard."
+    ],
+    "agent": "Hunter",
+    "obj": "melon",
+    "question": "Where will Hunter look for the melon?",
+    "choices": [
+      "green container",
+      "red cupboard"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "red cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Liam likes the pineapple Ella entered the hallway. Liam entered the hallway. Chloe entered the hallway. The banana is in the green envelope. Chloe exited the hallway. Ella exited the hallway. Liam moved the banana to the red cupboard.",
+    "scenes": [
+      "Liam likes the pineapple Ella entered the hallway.",
+      "Liam entered the hallway.",
+      "Chloe entered the hallway.",
+      "The banana is in the green envelope.",
+      "Chloe exited the hallway.",
+      "Ella exited the hallway.",
+      "Liam moved the banana to the red cupboard."
+    ],
+    "agent": "Chloe",
+    "obj": "banana",
+    "question": "Where will Chloe look for the banana?",
+    "choices": [
+      "red cupboard",
+      "green envelope"
+    ],
+    "answer_choice": "green envelope",
+    "final_obj_loc": "red cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isla entered the workshop. Aria likes the peas Aria entered the workshop. Amelia entered the workshop. The plum is in the green crate. Aria exited the workshop. Aria hates the pear Amelia moved the plum to the green bathtub.",
+    "scenes": [
+      "Isla entered the workshop.",
+      "Aria likes the peas Aria entered the workshop.",
+      "Amelia entered the workshop.",
+      "The plum is in the green crate.",
+      "Aria exited the workshop.",
+      "Aria hates the pear Amelia moved the plum to the green bathtub."
+    ],
+    "agent": "Aria",
+    "obj": "plum",
+    "question": "Where will Aria look for the plum?",
+    "choices": [
+      "green crate",
+      "green bathtub"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Amelia entered the hallway. Logan entered the hallway. Amelia dislikes the living room Nathan entered the TV room. The potato is in the green drawer. Logan exited the hallway. Amelia moved the potato to the red drawer.",
+    "scenes": [
+      "Amelia entered the hallway.",
+      "Logan entered the hallway.",
+      "Amelia dislikes the living room Nathan entered the TV room.",
+      "The potato is in the green drawer.",
+      "Logan exited the hallway.",
+      "Amelia moved the potato to the red drawer."
+    ],
+    "agent": "Logan",
+    "obj": "potato",
+    "question": "Where will Logan look for the potato?",
+    "choices": [
+      "red drawer",
+      "green drawer"
+    ],
+    "answer_choice": "green drawer",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Liam entered the laundry. Oliver entered the laundry. Elizabeth entered the laundry. The watermelon is in the blue bottle. Liam exited the laundry. Elizabeth moved the watermelon to the red drawer. Oliver exited the laundry. Oliver dislikes the peas Liam entered the front yard.",
+    "scenes": [
+      "Liam entered the laundry.",
+      "Oliver entered the laundry.",
+      "Elizabeth entered the laundry.",
+      "The watermelon is in the blue bottle.",
+      "Liam exited the laundry.",
+      "Elizabeth moved the watermelon to the red drawer.",
+      "Oliver exited the laundry.",
+      "Oliver dislikes the peas Liam entered the front yard."
+    ],
+    "agent": "Liam",
+    "obj": "watermelon",
+    "question": "Where will Liam look for the watermelon?",
+    "choices": [
+      "blue bottle",
+      "red drawer"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mila entered the lounge. Hunter entered the lounge. The asparagus is in the blue container. Hunter likes the garage Hunter exited the lounge. Hunter loves the peas Mila moved the asparagus to the red drawer.",
+    "scenes": [
+      "Mila entered the lounge.",
+      "Hunter entered the lounge.",
+      "The asparagus is in the blue container.",
+      "Hunter likes the garage Hunter exited the lounge.",
+      "Hunter loves the peas Mila moved the asparagus to the red drawer."
+    ],
+    "agent": "Hunter",
+    "obj": "asparagus",
+    "question": "Where will Hunter look for the asparagus?",
+    "choices": [
+      "red drawer",
+      "blue container"
+    ],
+    "answer_choice": "blue container",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mason entered the closet. Carter entered the closet. The spinach is in the green cupboard. Mason exited the closet. Mason entered the laundry. Carter moved the spinach to the green bucket. Logan dislikes the closet",
+    "scenes": [
+      "Mason entered the closet.",
+      "Carter entered the closet.",
+      "The spinach is in the green cupboard.",
+      "Mason exited the closet.",
+      "Mason entered the laundry.",
+      "Carter moved the spinach to the green bucket.",
+      "Logan dislikes the closet."
+    ],
+    "agent": "Mason",
+    "obj": "spinach",
+    "question": "Where will Mason look for the spinach?",
+    "choices": [
+      "green cupboard",
+      "green bucket"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Oliver entered the staircase. Aiden entered the staircase. Avery entered the staircase. The grapefruit is in the blue suitcase. Avery exited the staircase. Oliver moved the grapefruit to the green suitcase.",
+    "scenes": [
+      "Oliver entered the staircase.",
+      "Aiden entered the staircase.",
+      "Avery entered the staircase.",
+      "The grapefruit is in the blue suitcase.",
+      "Avery exited the staircase.",
+      "Oliver moved the grapefruit to the green suitcase."
+    ],
+    "agent": "Avery",
+    "obj": "grapefruit",
+    "question": "Where will Avery look for the grapefruit?",
+    "choices": [
+      "green suitcase",
+      "blue suitcase"
+    ],
+    "answer_choice": "blue suitcase",
+    "final_obj_loc": "green suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aiden entered the workshop. James entered the workshop. Abigail entered the cellar. The asparagus is in the blue bathtub. Aiden exited the workshop. James moved the asparagus to the blue suitcase.",
+    "scenes": [
+      "Aiden entered the workshop.",
+      "James entered the workshop.",
+      "Abigail entered the cellar.",
+      "The asparagus is in the blue bathtub.",
+      "Aiden exited the workshop.",
+      "James moved the asparagus to the blue suitcase."
+    ],
+    "agent": "Aiden",
+    "obj": "asparagus",
+    "question": "Where will Aiden look for the asparagus?",
+    "choices": [
+      "blue bathtub",
+      "blue suitcase"
+    ],
+    "answer_choice": "blue bathtub",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "William entered the bathroom. Ella entered the bathroom. The tangerine is in the blue bathtub. William exited the bathroom. Ella moved the tangerine to the green container.",
+    "scenes": [
+      "William entered the bathroom.",
+      "Ella entered the bathroom.",
+      "The tangerine is in the blue bathtub.",
+      "William exited the bathroom.",
+      "Ella moved the tangerine to the green container."
+    ],
+    "agent": "William",
+    "obj": "tangerine",
+    "question": "Where will William look for the tangerine?",
+    "choices": [
+      "green container",
+      "blue bathtub"
+    ],
+    "answer_choice": "blue bathtub",
+    "final_obj_loc": "green container",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Sophia entered the office. Hunter dislikes the cucumber Hunter entered the office. Carter entered the staircase. The orange is in the red basket. Sophia likes the orange Sophia exited the office. Carter exited the staircase. Hunter moved the orange to the blue suitcase.",
+    "scenes": [
+      "Sophia entered the office.",
+      "Hunter dislikes the cucumber Hunter entered the office.",
+      "Carter entered the staircase.",
+      "The orange is in the red basket.",
+      "Sophia likes the orange Sophia exited the office.",
+      "Carter exited the staircase.",
+      "Hunter moved the orange to the blue suitcase."
+    ],
+    "agent": "Sophia",
+    "obj": "orange",
+    "question": "Where will Sophia look for the orange?",
+    "choices": [
+      "red basket",
+      "blue suitcase"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Jack entered the hallway. James entered the hallway. The melon is in the red bottle. James exited the hallway. William entered the hallway. Jack moved the melon to the blue crate.",
+    "scenes": [
+      "Jack entered the hallway.",
+      "James entered the hallway.",
+      "The melon is in the red bottle.",
+      "James exited the hallway.",
+      "William entered the hallway.",
+      "Jack moved the melon to the blue crate."
+    ],
+    "agent": "James",
+    "obj": "melon",
+    "question": "Where will James look for the melon?",
+    "choices": [
+      "blue crate",
+      "red bottle"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "blue crate",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Nathan entered the cellar. Hunter likes the crawlspace Hunter entered the cellar. Owen entered the cellar. The banana is in the green basket. Hunter exited the cellar. Owen moved the banana to the red bathtub.",
+    "scenes": [
+      "Nathan entered the cellar.",
+      "Hunter likes the crawlspace Hunter entered the cellar.",
+      "Owen entered the cellar.",
+      "The banana is in the green basket.",
+      "Hunter exited the cellar.",
+      "Owen moved the banana to the red bathtub."
+    ],
+    "agent": "Hunter",
+    "obj": "banana",
+    "question": "Where will Hunter look for the banana?",
+    "choices": [
+      "green basket",
+      "red bathtub"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "red bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Nathan entered the attic. Ella entered the attic. The pumpkin is in the green container. Mila hates the peas Ella exited the attic. Ella dislikes the front yard Nathan moved the pumpkin to the red drawer.",
+    "scenes": [
+      "Nathan entered the attic.",
+      "Ella entered the attic.",
+      "The pumpkin is in the green container.",
+      "Mila hates the peas Ella exited the attic.",
+      "Ella dislikes the front yard Nathan moved the pumpkin to the red drawer."
+    ],
+    "agent": "Ella",
+    "obj": "pumpkin",
+    "question": "Where will Ella look for the pumpkin?",
+    "choices": [
+      "red drawer",
+      "green container"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ethan entered the garden. Ethan likes the pineapple Mila entered the garden. The banana is in the green bathtub. Ethan exited the garden. Mila moved the banana to the red drawer.",
+    "scenes": [
+      "Ethan entered the garden.",
+      "Ethan likes the pineapple Mila entered the garden.",
+      "The banana is in the green bathtub.",
+      "Ethan exited the garden.",
+      "Mila moved the banana to the red drawer."
+    ],
+    "agent": "Ethan",
+    "obj": "banana",
+    "question": "Where will Ethan look for the banana?",
+    "choices": [
+      "green bathtub",
+      "red drawer"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the den. Isla entered the den. The watermelon is in the red bottle. Abigail exited the den. Isla moved the watermelon to the green bucket. Isla exited the den. Abigail entered the hall.",
+    "scenes": [
+      "Abigail entered the den.",
+      "Isla entered the den.",
+      "The watermelon is in the red bottle.",
+      "Abigail exited the den.",
+      "Isla moved the watermelon to the green bucket.",
+      "Isla exited the den.",
+      "Abigail entered the hall."
+    ],
+    "agent": "Abigail",
+    "obj": "watermelon",
+    "question": "Where will Abigail look for the watermelon?",
+    "choices": [
+      "green bucket",
+      "red bottle"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "green bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Elizabeth entered the crawlspace. Olivia entered the crawlspace. The grapes is in the red bottle. Olivia exited the crawlspace. Elizabeth moved the grapes to the green drawer.",
+    "scenes": [
+      "Elizabeth entered the crawlspace.",
+      "Olivia entered the crawlspace.",
+      "The grapes is in the red bottle.",
+      "Olivia exited the crawlspace.",
+      "Elizabeth moved the grapes to the green drawer."
+    ],
+    "agent": "Olivia",
+    "obj": "grapes",
+    "question": "Where will Olivia look for the grapes?",
+    "choices": [
+      "red bottle",
+      "green drawer"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ethan entered the porch. Aiden entered the porch. Ethan likes the cucumber The watermelon is in the red suitcase. Ethan exited the porch. Aiden moved the watermelon to the blue bucket.",
+    "scenes": [
+      "Ethan entered the porch.",
+      "Aiden entered the porch.",
+      "Ethan likes the cucumber The watermelon is in the red suitcase.",
+      "Ethan exited the porch.",
+      "Aiden moved the watermelon to the blue bucket."
+    ],
+    "agent": "Ethan",
+    "obj": "watermelon",
+    "question": "Where will Ethan look for the watermelon?",
+    "choices": [
+      "blue bucket",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aria entered the bathroom. James entered the bathroom. The lime is in the red cupboard. Aria exited the bathroom. James moved the lime to the green box.",
+    "scenes": [
+      "Aria entered the bathroom.",
+      "James entered the bathroom.",
+      "The lime is in the red cupboard.",
+      "Aria exited the bathroom.",
+      "James moved the lime to the green box."
+    ],
+    "agent": "Aria",
+    "obj": "lime",
+    "question": "Where will Aria look for the lime?",
+    "choices": [
+      "red cupboard",
+      "green box"
+    ],
+    "answer_choice": "red cupboard",
+    "final_obj_loc": "green box",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aiden entered the workshop. Aiden hates the radish Noah entered the workshop. The lemon is in the blue bottle. Aiden exited the workshop. Oliver entered the workshop. Noah moved the lemon to the red drawer.",
+    "scenes": [
+      "Aiden entered the workshop.",
+      "Aiden hates the radish Noah entered the workshop.",
+      "The lemon is in the blue bottle.",
+      "Aiden exited the workshop.",
+      "Oliver entered the workshop.",
+      "Noah moved the lemon to the red drawer."
+    ],
+    "agent": "Aiden",
+    "obj": "lemon",
+    "question": "Where will Aiden look for the lemon?",
+    "choices": [
+      "red drawer",
+      "blue bottle"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Hunter entered the staircase. Hannah entered the staircase. The banana is in the blue bucket. Hannah exited the staircase. Hunter moved the banana to the red bathtub. Hunter exited the staircase. Hannah entered the hallway.",
+    "scenes": [
+      "Hunter entered the staircase.",
+      "Hannah entered the staircase.",
+      "The banana is in the blue bucket.",
+      "Hannah exited the staircase.",
+      "Hunter moved the banana to the red bathtub.",
+      "Hunter exited the staircase.",
+      "Hannah entered the hallway."
+    ],
+    "agent": "Hannah",
+    "obj": "banana",
+    "question": "Where will Hannah look for the banana?",
+    "choices": [
+      "blue bucket",
+      "red bathtub"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "red bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Sophia entered the sunroom. Oliver entered the sunroom. The apple is in the green bottle. Sophia exited the sunroom. Oliver moved the apple to the green suitcase.",
+    "scenes": [
+      "Sophia entered the sunroom.",
+      "Oliver entered the sunroom.",
+      "The apple is in the green bottle.",
+      "Sophia exited the sunroom.",
+      "Oliver moved the apple to the green suitcase."
+    ],
+    "agent": "Sophia",
+    "obj": "apple",
+    "question": "Where will Sophia look for the apple?",
+    "choices": [
+      "green suitcase",
+      "green bottle"
+    ],
+    "answer_choice": "green bottle",
+    "final_obj_loc": "green suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ella entered the den. Mason entered the den. Liam entered the den. Mason exited the den. The broccoli is in the red cupboard. Ella exited the den. Liam moved the broccoli to the green cupboard.",
+    "scenes": [
+      "Ella entered the den.",
+      "Mason entered the den.",
+      "Liam entered the den.",
+      "Mason exited the den.",
+      "The broccoli is in the red cupboard.",
+      "Ella exited the den.",
+      "Liam moved the broccoli to the green cupboard."
+    ],
+    "agent": "Ella",
+    "obj": "broccoli",
+    "question": "Where will Ella look for the broccoli?",
+    "choices": [
+      "red cupboard",
+      "green cupboard"
+    ],
+    "answer_choice": "red cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the garden. Olivia entered the garden. The grapes is in the red bucket. Elizabeth exited the garden. Olivia moved the grapes to the green bathtub. Olivia exited the garden. Olivia likes the grapefruit Elizabeth entered the kitchen.",
+    "scenes": [
+      "Elizabeth entered the garden.",
+      "Olivia entered the garden.",
+      "The grapes is in the red bucket.",
+      "Elizabeth exited the garden.",
+      "Olivia moved the grapes to the green bathtub.",
+      "Olivia exited the garden.",
+      "Olivia likes the grapefruit Elizabeth entered the kitchen."
+    ],
+    "agent": "Elizabeth",
+    "obj": "grapes",
+    "question": "Where will Elizabeth look for the grapes?",
+    "choices": [
+      "green bathtub",
+      "red bucket"
+    ],
+    "answer_choice": "red bucket",
+    "final_obj_loc": "green bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Amelia entered the sunroom. Aria entered the sunroom. The melon is in the red basket. Amelia exited the sunroom. Aria moved the melon to the green basket.",
+    "scenes": [
+      "Amelia entered the sunroom.",
+      "Aria entered the sunroom.",
+      "The melon is in the red basket.",
+      "Amelia exited the sunroom.",
+      "Aria moved the melon to the green basket."
+    ],
+    "agent": "Amelia",
+    "obj": "melon",
+    "question": "Where will Amelia look for the melon?",
+    "choices": [
+      "red basket",
+      "green basket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "green basket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Olivia entered the den. Carter entered the den. The plum is in the red crate. Amelia entered the den. Olivia exited the den. Carter moved the plum to the green drawer. Amelia dislikes the playroom",
+    "scenes": [
+      "Olivia entered the den.",
+      "Carter entered the den.",
+      "The plum is in the red crate.",
+      "Amelia entered the den.",
+      "Olivia exited the den.",
+      "Carter moved the plum to the green drawer.",
+      "Amelia dislikes the playroom."
+    ],
+    "agent": "Olivia",
+    "obj": "plum",
+    "question": "Where will Olivia look for the plum?",
+    "choices": [
+      "green drawer",
+      "red crate"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Chloe entered the closet. Chloe hates the radish Hannah loves the turnip Noah entered the closet. The pear is in the red basket. Chloe exited the closet. Noah moved the pear to the red crate.",
+    "scenes": [
+      "Chloe entered the closet.",
+      "Chloe hates the radish Hannah loves the turnip Noah entered the closet.",
+      "The pear is in the red basket.",
+      "Chloe exited the closet.",
+      "Noah moved the pear to the red crate."
+    ],
+    "agent": "Chloe",
+    "obj": "pear",
+    "question": "Where will Chloe look for the pear?",
+    "choices": [
+      "red basket",
+      "red crate"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red crate",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the den. Noah entered the den. Ethan entered the den. The lemon is in the blue bucket. Abigail exited the den. Noah moved the lemon to the red crate. Ethan exited the den. Noah exited the den. Abigail entered the patio.",
+    "scenes": [
+      "Abigail entered the den.",
+      "Noah entered the den.",
+      "Ethan entered the den.",
+      "The lemon is in the blue bucket.",
+      "Abigail exited the den.",
+      "Noah moved the lemon to the red crate.",
+      "Ethan exited the den.",
+      "Noah exited the den.",
+      "Abigail entered the patio."
+    ],
+    "agent": "Abigail",
+    "obj": "lemon",
+    "question": "Where will Abigail look for the lemon?",
+    "choices": [
+      "red crate",
+      "blue bucket"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "red crate",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Avery entered the office. Nathan entered the office. The plum is in the blue bucket. Avery exited the office. Nathan moved the plum to the green cupboard. Noah dislikes the lime",
+    "scenes": [
+      "Avery entered the office.",
+      "Nathan entered the office.",
+      "The plum is in the blue bucket.",
+      "Avery exited the office.",
+      "Nathan moved the plum to the green cupboard.",
+      "Noah dislikes the lime."
+    ],
+    "agent": "Avery",
+    "obj": "plum",
+    "question": "Where will Avery look for the plum?",
+    "choices": [
+      "blue bucket",
+      "green cupboard"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "James entered the pantry. William entered the pantry. Logan entered the pantry. The onion is in the red bottle. William exited the pantry. William likes the pineapple Logan moved the onion to the green drawer. William entered the front yard.",
+    "scenes": [
+      "James entered the pantry.",
+      "William entered the pantry.",
+      "Logan entered the pantry.",
+      "The onion is in the red bottle.",
+      "William exited the pantry.",
+      "William likes the pineapple Logan moved the onion to the green drawer.",
+      "William entered the front yard."
+    ],
+    "agent": "William",
+    "obj": "onion",
+    "question": "Where will William look for the onion?",
+    "choices": [
+      "green drawer",
+      "red bottle"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Olivia entered the den. Nathan entered the den. The tangerine is in the blue pantry. Nathan exited the den. Olivia moved the tangerine to the red cupboard.",
+    "scenes": [
+      "Olivia entered the den.",
+      "Nathan entered the den.",
+      "The tangerine is in the blue pantry.",
+      "Nathan exited the den.",
+      "Olivia moved the tangerine to the red cupboard."
+    ],
+    "agent": "Nathan",
+    "obj": "tangerine",
+    "question": "Where will Nathan look for the tangerine?",
+    "choices": [
+      "blue pantry",
+      "red cupboard"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "red cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Amelia entered the bedroom. Avery dislikes the peas Avery entered the bedroom. Avery dislikes the dining room The apple is in the blue bathtub. Avery exited the bedroom. Amelia moved the apple to the green bucket.",
+    "scenes": [
+      "Amelia entered the bedroom.",
+      "Avery dislikes the peas Avery entered the bedroom.",
+      "Avery dislikes the dining room The apple is in the blue bathtub.",
+      "Avery exited the bedroom.",
+      "Amelia moved the apple to the green bucket."
+    ],
+    "agent": "Avery",
+    "obj": "apple",
+    "question": "Where will Avery look for the apple?",
+    "choices": [
+      "green bucket",
+      "blue bathtub"
+    ],
+    "answer_choice": "blue bathtub",
+    "final_obj_loc": "green bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Noah likes the attic Abigail entered the sunroom. Ethan loves the plum Ethan entered the sunroom. The radish is in the green bottle. Ethan exited the sunroom. Noah entered the study. Abigail moved the radish to the green suitcase.",
+    "scenes": [
+      "Noah likes the attic Abigail entered the sunroom.",
+      "Ethan loves the plum Ethan entered the sunroom.",
+      "The radish is in the green bottle.",
+      "Ethan exited the sunroom.",
+      "Noah entered the study.",
+      "Abigail moved the radish to the green suitcase."
+    ],
+    "agent": "Ethan",
+    "obj": "radish",
+    "question": "Where will Ethan look for the radish?",
+    "choices": [
+      "green bottle",
+      "green suitcase"
+    ],
+    "answer_choice": "green bottle",
+    "final_obj_loc": "green suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mason entered the study. Chloe entered the study. The lettuce is in the red basket. Chloe exited the study. Mason moved the lettuce to the green envelope.",
+    "scenes": [
+      "Mason entered the study.",
+      "Chloe entered the study.",
+      "The lettuce is in the red basket.",
+      "Chloe exited the study.",
+      "Mason moved the lettuce to the green envelope."
+    ],
+    "agent": "Chloe",
+    "obj": "lettuce",
+    "question": "Where will Chloe look for the lettuce?",
+    "choices": [
+      "green envelope",
+      "red basket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "green envelope",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Owen entered the den. Carter entered the basement. Amelia entered the basement. The turnip is in the green basket. Carter exited the basement. Carter entered the den. Amelia moved the turnip to the red drawer.",
+    "scenes": [
+      "Owen entered the den.",
+      "Carter entered the basement.",
+      "Amelia entered the basement.",
+      "The turnip is in the green basket.",
+      "Carter exited the basement.",
+      "Carter entered the den.",
+      "Amelia moved the turnip to the red drawer."
+    ],
+    "agent": "Carter",
+    "obj": "turnip",
+    "question": "Where will Carter look for the turnip?",
+    "choices": [
+      "green basket",
+      "red drawer"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ella entered the kitchen. Chloe entered the kitchen. Jayden entered the kitchen. The spinach is in the red drawer. Ella exited the kitchen. Jayden exited the kitchen. Chloe moved the spinach to the green box. Jayden loves the kitchen",
+    "scenes": [
+      "Ella entered the kitchen.",
+      "Chloe entered the kitchen.",
+      "Jayden entered the kitchen.",
+      "The spinach is in the red drawer.",
+      "Ella exited the kitchen.",
+      "Jayden exited the kitchen.",
+      "Chloe moved the spinach to the green box.",
+      "Jayden loves the kitchen."
+    ],
+    "agent": "Jayden",
+    "obj": "spinach",
+    "question": "Where will Jayden look for the spinach?",
+    "choices": [
+      "green box",
+      "red drawer"
+    ],
+    "answer_choice": "red drawer",
+    "final_obj_loc": "green box",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Amelia entered the sunroom. Mia entered the sunroom. Elizabeth entered the sunroom. The cucumber is in the green crate. Elizabeth exited the sunroom. Amelia hates the cabbage Amelia exited the sunroom. Mia moved the cucumber to the red bucket.",
+    "scenes": [
+      "Amelia entered the sunroom.",
+      "Mia entered the sunroom.",
+      "Elizabeth entered the sunroom.",
+      "The cucumber is in the green crate.",
+      "Elizabeth exited the sunroom.",
+      "Amelia hates the cabbage Amelia exited the sunroom.",
+      "Mia moved the cucumber to the red bucket."
+    ],
+    "agent": "Amelia",
+    "obj": "cucumber",
+    "question": "Where will Amelia look for the cucumber?",
+    "choices": [
+      "green crate",
+      "red bucket"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "red bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aiden entered the hallway. Elizabeth entered the hallway. Olivia hates the persimmon The lime is in the red bottle. Aiden exited the hallway. Elizabeth moved the lime to the red suitcase. Olivia hates the lounge Olivia entered the garden.",
+    "scenes": [
+      "Aiden entered the hallway.",
+      "Elizabeth entered the hallway.",
+      "Olivia hates the persimmon The lime is in the red bottle.",
+      "Aiden exited the hallway.",
+      "Elizabeth moved the lime to the red suitcase.",
+      "Olivia hates the lounge Olivia entered the garden."
+    ],
+    "agent": "Aiden",
+    "obj": "lime",
+    "question": "Where will Aiden look for the lime?",
+    "choices": [
+      "red suitcase",
+      "red bottle"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Avery entered the study. Liam entered the study. The spinach is in the red basket. Avery exited the study. Liam moved the spinach to the blue drawer. Avery entered the garden. Noah entered the garden.",
+    "scenes": [
+      "Avery entered the study.",
+      "Liam entered the study.",
+      "The spinach is in the red basket.",
+      "Avery exited the study.",
+      "Liam moved the spinach to the blue drawer.",
+      "Avery entered the garden.",
+      "Noah entered the garden."
+    ],
+    "agent": "Avery",
+    "obj": "spinach",
+    "question": "Where will Avery look for the spinach?",
+    "choices": [
+      "red basket",
+      "blue drawer"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Chloe entered the office. Mila entered the office. Jack loves the broccoli The cucumber is in the green crate. Jack entered the office. Jack exited the office. Chloe exited the office. Mila moved the cucumber to the blue crate.",
+    "scenes": [
+      "Chloe entered the office.",
+      "Mila entered the office.",
+      "Jack loves the broccoli The cucumber is in the green crate.",
+      "Jack entered the office.",
+      "Jack exited the office.",
+      "Chloe exited the office.",
+      "Mila moved the cucumber to the blue crate."
+    ],
+    "agent": "Chloe",
+    "obj": "cucumber",
+    "question": "Where will Chloe look for the cucumber?",
+    "choices": [
+      "blue crate",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "blue crate",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ava entered the dining room. Noah dislikes the dining room Noah entered the dining room. The spinach is in the red basket. Ava exited the dining room. Noah moved the spinach to the red cupboard. Ava entered the closet.",
+    "scenes": [
+      "Ava entered the dining room.",
+      "Noah dislikes the dining room Noah entered the dining room.",
+      "The spinach is in the red basket.",
+      "Ava exited the dining room.",
+      "Noah moved the spinach to the red cupboard.",
+      "Ava entered the closet."
+    ],
+    "agent": "Ava",
+    "obj": "spinach",
+    "question": "Where will Ava look for the spinach?",
+    "choices": [
+      "red basket",
+      "red cupboard"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Logan dislikes the radish Logan loves the back yard James entered the sunroom. Nathan entered the sunroom. The plum is in the green crate. Nathan exited the sunroom. James moved the plum to the red suitcase.",
+    "scenes": [
+      "Logan dislikes the radish Logan loves the back yard James entered the sunroom.",
+      "Nathan entered the sunroom.",
+      "The plum is in the green crate.",
+      "Nathan exited the sunroom.",
+      "James moved the plum to the red suitcase."
+    ],
+    "agent": "Nathan",
+    "obj": "plum",
+    "question": "Where will Nathan look for the plum?",
+    "choices": [
+      "red suitcase",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Nathan entered the garage. Isla entered the garage. The lemon is in the blue container. Nathan exited the garage. Nathan entered the bedroom. Isla moved the lemon to the green bottle. Isla loves the playroom",
+    "scenes": [
+      "Nathan entered the garage.",
+      "Isla entered the garage.",
+      "The lemon is in the blue container.",
+      "Nathan exited the garage.",
+      "Nathan entered the bedroom.",
+      "Isla moved the lemon to the green bottle.",
+      "Isla loves the playroom."
+    ],
+    "agent": "Nathan",
+    "obj": "lemon",
+    "question": "Where will Nathan look for the lemon?",
+    "choices": [
+      "blue container",
+      "green bottle"
+    ],
+    "answer_choice": "blue container",
+    "final_obj_loc": "green bottle",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ethan entered the bedroom. Chloe entered the bedroom. Liam entered the bedroom. The cabbage is in the green crate. Chloe exited the bedroom. Liam loves the pear Chloe dislikes the asparagus Liam exited the bedroom. Ethan moved the cabbage to the green bathtub.",
+    "scenes": [
+      "Ethan entered the bedroom.",
+      "Chloe entered the bedroom.",
+      "Liam entered the bedroom.",
+      "The cabbage is in the green crate.",
+      "Chloe exited the bedroom.",
+      "Liam loves the pear Chloe dislikes the asparagus Liam exited the bedroom.",
+      "Ethan moved the cabbage to the green bathtub."
+    ],
+    "agent": "Chloe",
+    "obj": "cabbage",
+    "question": "Where will Chloe look for the cabbage?",
+    "choices": [
+      "green bathtub",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mia entered the playroom. Avery entered the playroom. The grapes is in the green container. Avery exited the playroom. Avery likes the spinach Mia moved the grapes to the green drawer. Amelia entered the playroom. Amelia likes the den Mia exited the playroom. Amelia exited the playroom. Avery entered the workshop.",
+    "scenes": [
+      "Mia entered the playroom.",
+      "Avery entered the playroom.",
+      "The grapes is in the green container.",
+      "Avery exited the playroom.",
+      "Avery likes the spinach Mia moved the grapes to the green drawer.",
+      "Amelia entered the playroom.",
+      "Amelia likes the den Mia exited the playroom.",
+      "Amelia exited the playroom.",
+      "Avery entered the workshop."
+    ],
+    "agent": "Avery",
+    "obj": "grapes",
+    "question": "Where will Avery look for the grapes?",
+    "choices": [
+      "green container",
+      "green drawer"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Oliver likes the potato Oliver entered the laundry. Jayden entered the laundry. The lemon is in the blue pantry. Oliver exited the laundry. Elizabeth hates the lettuce Jayden moved the lemon to the green envelope. Jayden exited the laundry. Oliver entered the staircase.",
+    "scenes": [
+      "Oliver likes the potato Oliver entered the laundry.",
+      "Jayden entered the laundry.",
+      "The lemon is in the blue pantry.",
+      "Oliver exited the laundry.",
+      "Elizabeth hates the lettuce Jayden moved the lemon to the green envelope.",
+      "Jayden exited the laundry.",
+      "Oliver entered the staircase."
+    ],
+    "agent": "Oliver",
+    "obj": "lemon",
+    "question": "Where will Oliver look for the lemon?",
+    "choices": [
+      "green envelope",
+      "blue pantry"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "green envelope",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "William entered the hall. Chloe entered the kitchen. Ava entered the kitchen. The potato is in the green container. Chloe exited the kitchen. Ava loves the grapes Ava moved the potato to the green drawer.",
+    "scenes": [
+      "William entered the hall.",
+      "Chloe entered the kitchen.",
+      "Ava entered the kitchen.",
+      "The potato is in the green container.",
+      "Chloe exited the kitchen.",
+      "Ava loves the grapes Ava moved the potato to the green drawer."
+    ],
+    "agent": "Chloe",
+    "obj": "potato",
+    "question": "Where will Chloe look for the potato?",
+    "choices": [
+      "green container",
+      "green drawer"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Owen dislikes the hallway Ethan entered the porch. Owen entered the porch. The pineapple is in the green box. Ethan exited the porch. Owen moved the pineapple to the blue suitcase.",
+    "scenes": [
+      "Owen dislikes the hallway Ethan entered the porch.",
+      "Owen entered the porch.",
+      "The pineapple is in the green box.",
+      "Ethan exited the porch.",
+      "Owen moved the pineapple to the blue suitcase."
+    ],
+    "agent": "Ethan",
+    "obj": "pineapple",
+    "question": "Where will Ethan look for the pineapple?",
+    "choices": [
+      "blue suitcase",
+      "green box"
+    ],
+    "answer_choice": "green box",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Logan entered the den. Amelia entered the den. Mia entered the staircase. Mia exited the staircase. The turnip is in the blue crate. Mia dislikes the pantry Logan exited the den. Amelia moved the turnip to the blue suitcase. Logan hates the potato",
+    "scenes": [
+      "Logan entered the den.",
+      "Amelia entered the den.",
+      "Mia entered the staircase.",
+      "Mia exited the staircase.",
+      "The turnip is in the blue crate.",
+      "Mia dislikes the pantry Logan exited the den.",
+      "Amelia moved the turnip to the blue suitcase.",
+      "Logan hates the potato."
+    ],
+    "agent": "Logan",
+    "obj": "turnip",
+    "question": "Where will Logan look for the turnip?",
+    "choices": [
+      "blue crate",
+      "blue suitcase"
+    ],
+    "answer_choice": "blue crate",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Jack entered the garage. Jack loves the banana Liam entered the garage. The plum is in the green bathtub. Liam exited the garage. Jack moved the plum to the blue bucket.",
+    "scenes": [
+      "Jack entered the garage.",
+      "Jack loves the banana Liam entered the garage.",
+      "The plum is in the green bathtub.",
+      "Liam exited the garage.",
+      "Jack moved the plum to the blue bucket."
+    ],
+    "agent": "Liam",
+    "obj": "plum",
+    "question": "Where will Liam look for the plum?",
+    "choices": [
+      "blue bucket",
+      "green bathtub"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Owen entered the garden. Ella dislikes the patio Ella entered the hall. Abigail entered the hall. Ella loves the patio The grapefruit is in the green suitcase. Ella exited the hall. Owen exited the garden. Abigail moved the grapefruit to the green cupboard.",
+    "scenes": [
+      "Owen entered the garden.",
+      "Ella dislikes the patio Ella entered the hall.",
+      "Abigail entered the hall.",
+      "Ella loves the patio The grapefruit is in the green suitcase.",
+      "Ella exited the hall.",
+      "Owen exited the garden.",
+      "Abigail moved the grapefruit to the green cupboard."
+    ],
+    "agent": "Ella",
+    "obj": "grapefruit",
+    "question": "Where will Ella look for the grapefruit?",
+    "choices": [
+      "green suitcase",
+      "green cupboard"
+    ],
+    "answer_choice": "green suitcase",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "James entered the hallway. Noah entered the hallway. Avery entered the dining room. Noah loves the orange The corn is in the green cupboard. Noah exited the hallway. Noah entered the dining room. Avery dislikes the crawlspace James moved the corn to the green suitcase.",
+    "scenes": [
+      "James entered the hallway.",
+      "Noah entered the hallway.",
+      "Avery entered the dining room.",
+      "Noah loves the orange The corn is in the green cupboard.",
+      "Noah exited the hallway.",
+      "Noah entered the dining room.",
+      "Avery dislikes the crawlspace James moved the corn to the green suitcase."
+    ],
+    "agent": "Noah",
+    "obj": "corn",
+    "question": "Where will Noah look for the corn?",
+    "choices": [
+      "green suitcase",
+      "green cupboard"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mason entered the bathroom. Mason likes the cellar Sophia entered the kitchen. James entered the bathroom. The grapes is in the red drawer. Mason exited the bathroom. Mason entered the kitchen. James hates the pear Sophia exited the kitchen. James moved the grapes to the green crate.",
+    "scenes": [
+      "Mason entered the bathroom.",
+      "Mason likes the cellar Sophia entered the kitchen.",
+      "James entered the bathroom.",
+      "The grapes is in the red drawer.",
+      "Mason exited the bathroom.",
+      "Mason entered the kitchen.",
+      "James hates the pear Sophia exited the kitchen.",
+      "James moved the grapes to the green crate."
+    ],
+    "agent": "Mason",
+    "obj": "grapes",
+    "question": "Where will Mason look for the grapes?",
+    "choices": [
+      "red drawer",
+      "green crate"
+    ],
+    "answer_choice": "red drawer",
+    "final_obj_loc": "green crate",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Amelia entered the basement. Owen entered the basement. The asparagus is in the red suitcase. Oliver entered the basement. Oliver loves the pear Owen exited the basement. Oliver exited the basement. Amelia moved the asparagus to the blue pantry.",
+    "scenes": [
+      "Amelia entered the basement.",
+      "Owen entered the basement.",
+      "The asparagus is in the red suitcase.",
+      "Oliver entered the basement.",
+      "Oliver loves the pear Owen exited the basement.",
+      "Oliver exited the basement.",
+      "Amelia moved the asparagus to the blue pantry."
+    ],
+    "agent": "Owen",
+    "obj": "asparagus",
+    "question": "Where will Owen look for the asparagus?",
+    "choices": [
+      "blue pantry",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "blue pantry",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mia entered the laundry. Ella entered the laundry. James entered the hall. The pear is in the green container. Ella exited the laundry. Mia moved the pear to the green drawer.",
+    "scenes": [
+      "Mia entered the laundry.",
+      "Ella entered the laundry.",
+      "James entered the hall.",
+      "The pear is in the green container.",
+      "Ella exited the laundry.",
+      "Mia moved the pear to the green drawer."
+    ],
+    "agent": "Ella",
+    "obj": "pear",
+    "question": "Where will Ella look for the pear?",
+    "choices": [
+      "green container",
+      "green drawer"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Owen entered the bedroom. Mila entered the bedroom. The corn is in the red cupboard. Owen exited the bedroom. Owen entered the workshop. Aria entered the workshop. Mila moved the corn to the blue drawer.",
+    "scenes": [
+      "Owen entered the bedroom.",
+      "Mila entered the bedroom.",
+      "The corn is in the red cupboard.",
+      "Owen exited the bedroom.",
+      "Owen entered the workshop.",
+      "Aria entered the workshop.",
+      "Mila moved the corn to the blue drawer."
+    ],
+    "agent": "Owen",
+    "obj": "corn",
+    "question": "Where will Owen look for the corn?",
+    "choices": [
+      "blue drawer",
+      "red cupboard"
+    ],
+    "answer_choice": "red cupboard",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "William loves the corn William entered the master bedroom. Chloe entered the master bedroom. William exited the master bedroom. Hunter entered the master bedroom. The apple is in the green bathtub. Chloe exited the master bedroom. Hunter moved the apple to the blue pantry.",
+    "scenes": [
+      "William loves the corn William entered the master bedroom.",
+      "Chloe entered the master bedroom.",
+      "William exited the master bedroom.",
+      "Hunter entered the master bedroom.",
+      "The apple is in the green bathtub.",
+      "Chloe exited the master bedroom.",
+      "Hunter moved the apple to the blue pantry."
+    ],
+    "agent": "Chloe",
+    "obj": "apple",
+    "question": "Where will Chloe look for the apple?",
+    "choices": [
+      "green bathtub",
+      "blue pantry"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "blue pantry",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Logan entered the closet. Aria loves the master bedroom Chloe entered the closet. The melon is in the green bottle. Aria entered the closet. Logan exited the closet. Chloe moved the melon to the red suitcase.",
+    "scenes": [
+      "Logan entered the closet.",
+      "Aria loves the master bedroom Chloe entered the closet.",
+      "The melon is in the green bottle.",
+      "Aria entered the closet.",
+      "Logan exited the closet.",
+      "Chloe moved the melon to the red suitcase."
+    ],
+    "agent": "Logan",
+    "obj": "melon",
+    "question": "Where will Logan look for the melon?",
+    "choices": [
+      "red suitcase",
+      "green bottle"
+    ],
+    "answer_choice": "green bottle",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "William dislikes the watermelon William entered the cellar. Isla entered the cellar. Isla dislikes the pear The cucumber is in the red crate. William exited the cellar. Isla moved the cucumber to the blue bathtub.",
+    "scenes": [
+      "William dislikes the watermelon William entered the cellar.",
+      "Isla entered the cellar.",
+      "Isla dislikes the pear The cucumber is in the red crate.",
+      "William exited the cellar.",
+      "Isla moved the cucumber to the blue bathtub."
+    ],
+    "agent": "William",
+    "obj": "cucumber",
+    "question": "Where will William look for the cucumber?",
+    "choices": [
+      "red crate",
+      "blue bathtub"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "blue bathtub",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "William entered the den. Hannah entered the den. Hannah dislikes the sunroom The melon is in the red bucket. Ella entered the den. Ella exited the den. Hannah loves the den William exited the den. Hannah moved the melon to the red basket.",
+    "scenes": [
+      "William entered the den.",
+      "Hannah entered the den.",
+      "Hannah dislikes the sunroom The melon is in the red bucket.",
+      "Ella entered the den.",
+      "Ella exited the den.",
+      "Hannah loves the den William exited the den.",
+      "Hannah moved the melon to the red basket."
+    ],
+    "agent": "William",
+    "obj": "melon",
+    "question": "Where will William look for the melon?",
+    "choices": [
+      "red basket",
+      "red bucket"
+    ],
+    "answer_choice": "red bucket",
+    "final_obj_loc": "red basket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ethan entered the hall. Logan entered the hall. Hannah entered the hall. The lettuce is in the blue crate. Logan exited the hall. Ethan moved the lettuce to the red drawer.",
+    "scenes": [
+      "Ethan entered the hall.",
+      "Logan entered the hall.",
+      "Hannah entered the hall.",
+      "The lettuce is in the blue crate.",
+      "Logan exited the hall.",
+      "Ethan moved the lettuce to the red drawer."
+    ],
+    "agent": "Logan",
+    "obj": "lettuce",
+    "question": "Where will Logan look for the lettuce?",
+    "choices": [
+      "blue crate",
+      "red drawer"
+    ],
+    "answer_choice": "blue crate",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ella entered the sunroom. Amelia entered the pantry. Mia dislikes the orange Mia entered the pantry. The spinach is in the blue drawer. Mia exited the pantry. Amelia moved the spinach to the blue bottle. Mia dislikes the cabbage",
+    "scenes": [
+      "Ella entered the sunroom.",
+      "Amelia entered the pantry.",
+      "Mia dislikes the orange Mia entered the pantry.",
+      "The spinach is in the blue drawer.",
+      "Mia exited the pantry.",
+      "Amelia moved the spinach to the blue bottle.",
+      "Mia dislikes the cabbage."
+    ],
+    "agent": "Mia",
+    "obj": "spinach",
+    "question": "Where will Mia look for the spinach?",
+    "choices": [
+      "blue bottle",
+      "blue drawer"
+    ],
+    "answer_choice": "blue drawer",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Amelia entered the patio. Abigail entered the patio. The persimmon is in the blue bottle. Abigail exited the patio. Amelia moved the persimmon to the green box.",
+    "scenes": [
+      "Amelia entered the patio.",
+      "Abigail entered the patio.",
+      "The persimmon is in the blue bottle.",
+      "Abigail exited the patio.",
+      "Amelia moved the persimmon to the green box."
+    ],
+    "agent": "Abigail",
+    "obj": "persimmon",
+    "question": "Where will Abigail look for the persimmon?",
+    "choices": [
+      "blue bottle",
+      "green box"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "green box",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aiden hates the back yard Aiden entered the TV room. Amelia entered the TV room. Elizabeth entered the TV room. Aiden loves the porch Aiden exited the TV room. The peas is in the green container. Amelia exited the TV room. Elizabeth moved the peas to the blue drawer.",
+    "scenes": [
+      "Aiden hates the back yard Aiden entered the TV room.",
+      "Amelia entered the TV room.",
+      "Elizabeth entered the TV room.",
+      "Aiden loves the porch Aiden exited the TV room.",
+      "The peas is in the green container.",
+      "Amelia exited the TV room.",
+      "Elizabeth moved the peas to the blue drawer."
+    ],
+    "agent": "Amelia",
+    "obj": "peas",
+    "question": "Where will Amelia look for the peas?",
+    "choices": [
+      "blue drawer",
+      "green container"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Owen entered the closet. Owen likes the peas Mia entered the closet. The banana is in the green suitcase. Owen exited the closet. William entered the closet. William exited the closet. Mia moved the banana to the red bucket.",
+    "scenes": [
+      "Owen entered the closet.",
+      "Owen likes the peas Mia entered the closet.",
+      "The banana is in the green suitcase.",
+      "Owen exited the closet.",
+      "William entered the closet.",
+      "William exited the closet.",
+      "Mia moved the banana to the red bucket."
+    ],
+    "agent": "Owen",
+    "obj": "banana",
+    "question": "Where will Owen look for the banana?",
+    "choices": [
+      "green suitcase",
+      "red bucket"
+    ],
+    "answer_choice": "green suitcase",
+    "final_obj_loc": "red bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Nathan loves the garden Abigail entered the garden. Aria entered the garden. The grapes is in the green basket. Aria exited the garden. Abigail moved the grapes to the green envelope.",
+    "scenes": [
+      "Nathan loves the garden Abigail entered the garden.",
+      "Aria entered the garden.",
+      "The grapes is in the green basket.",
+      "Aria exited the garden.",
+      "Abigail moved the grapes to the green envelope."
+    ],
+    "agent": "Aria",
+    "obj": "grapes",
+    "question": "Where will Aria look for the grapes?",
+    "choices": [
+      "green envelope",
+      "green basket"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "green envelope",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "James entered the hall. Isla entered the hall. The onion is in the blue bottle. James exited the hall. Isla moved the onion to the red drawer.",
+    "scenes": [
+      "James entered the hall.",
+      "Isla entered the hall.",
+      "The onion is in the blue bottle.",
+      "James exited the hall.",
+      "Isla moved the onion to the red drawer."
+    ],
+    "agent": "James",
+    "obj": "onion",
+    "question": "Where will James look for the onion?",
+    "choices": [
+      "blue bottle",
+      "red drawer"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "red drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the kitchen. Jayden entered the kitchen. The potato is in the blue drawer. Owen entered the kitchen. Elizabeth exited the kitchen. Jayden moved the potato to the green suitcase. Elizabeth entered the basement.",
+    "scenes": [
+      "Elizabeth entered the kitchen.",
+      "Jayden entered the kitchen.",
+      "The potato is in the blue drawer.",
+      "Owen entered the kitchen.",
+      "Elizabeth exited the kitchen.",
+      "Jayden moved the potato to the green suitcase.",
+      "Elizabeth entered the basement."
+    ],
+    "agent": "Elizabeth",
+    "obj": "potato",
+    "question": "Where will Elizabeth look for the potato?",
+    "choices": [
+      "green suitcase",
+      "blue drawer"
+    ],
+    "answer_choice": "blue drawer",
+    "final_obj_loc": "green suitcase",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Sophia entered the laundry. James entered the laundry. James loves the persimmon The turnip is in the red bottle. James exited the laundry. Sophia moved the turnip to the blue bottle.",
+    "scenes": [
+      "Sophia entered the laundry.",
+      "James entered the laundry.",
+      "James loves the persimmon The turnip is in the red bottle.",
+      "James exited the laundry.",
+      "Sophia moved the turnip to the blue bottle."
+    ],
+    "agent": "James",
+    "obj": "turnip",
+    "question": "Where will James look for the turnip?",
+    "choices": [
+      "red bottle",
+      "blue bottle"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "William entered the bathroom. Jayden entered the bathroom. Hannah entered the bathroom. Jayden loves the potato The watermelon is in the blue bucket. Jayden likes the den Hannah exited the bathroom. Jayden exited the bathroom. William moved the watermelon to the green basket.",
+    "scenes": [
+      "William entered the bathroom.",
+      "Jayden entered the bathroom.",
+      "Hannah entered the bathroom.",
+      "Jayden loves the potato The watermelon is in the blue bucket.",
+      "Jayden likes the den Hannah exited the bathroom.",
+      "Jayden exited the bathroom.",
+      "William moved the watermelon to the green basket."
+    ],
+    "agent": "Jayden",
+    "obj": "watermelon",
+    "question": "Where will Jayden look for the watermelon?",
+    "choices": [
+      "green basket",
+      "blue bucket"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "green basket",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Oliver entered the staircase. Ella hates the strawberry Aiden entered the staircase. Ella entered the staircase. Oliver loves the garage The banana is in the red bottle. Ella exited the staircase. Oliver moved the banana to the red bucket.",
+    "scenes": [
+      "Oliver entered the staircase.",
+      "Ella hates the strawberry Aiden entered the staircase.",
+      "Ella entered the staircase.",
+      "Oliver loves the garage The banana is in the red bottle.",
+      "Ella exited the staircase.",
+      "Oliver moved the banana to the red bucket."
+    ],
+    "agent": "Ella",
+    "obj": "banana",
+    "question": "Where will Ella look for the banana?",
+    "choices": [
+      "red bottle",
+      "red bucket"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "red bucket",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Nathan entered the sunroom. Nathan exited the sunroom. Nathan dislikes the attic Aria entered the sunroom. William entered the sunroom. The lemon is in the green suitcase. William likes the lettuce Aria exited the sunroom. William moved the lemon to the green cupboard.",
+    "scenes": [
+      "Nathan entered the sunroom.",
+      "Nathan exited the sunroom.",
+      "Nathan dislikes the attic Aria entered the sunroom.",
+      "William entered the sunroom.",
+      "The lemon is in the green suitcase.",
+      "William likes the lettuce Aria exited the sunroom.",
+      "William moved the lemon to the green cupboard."
+    ],
+    "agent": "Aria",
+    "obj": "lemon",
+    "question": "Where will Aria look for the lemon?",
+    "choices": [
+      "green cupboard",
+      "green suitcase"
+    ],
+    "answer_choice": "green suitcase",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Sophia dislikes the garden Liam entered the crawlspace. Sophia entered the crawlspace. The cucumber is in the green suitcase. Sophia exited the crawlspace. Sophia entered the attic. Liam moved the cucumber to the green envelope.",
+    "scenes": [
+      "Sophia dislikes the garden Liam entered the crawlspace.",
+      "Sophia entered the crawlspace.",
+      "The cucumber is in the green suitcase.",
+      "Sophia exited the crawlspace.",
+      "Sophia entered the attic.",
+      "Liam moved the cucumber to the green envelope."
+    ],
+    "agent": "Sophia",
+    "obj": "cucumber",
+    "question": "Where will Sophia look for the cucumber?",
+    "choices": [
+      "green suitcase",
+      "green envelope"
+    ],
+    "answer_choice": "green suitcase",
+    "final_obj_loc": "green envelope",
+    "belief_type": "false_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Logan entered the playroom. Jack entered the playroom. The pumpkin is in the green bathtub. Jack exited the playroom. Logan moved the pumpkin to the blue drawer.",
+    "scenes": [
+      "Logan entered the playroom.",
+      "Jack entered the playroom.",
+      "The pumpkin is in the green bathtub.",
+      "Jack exited the playroom.",
+      "Logan moved the pumpkin to the blue drawer."
+    ],
+    "agent": "Jack",
+    "obj": "pumpkin",
+    "question": "Where will Jack look for the pumpkin?",
+    "choices": [
+      "blue drawer",
+      "green bathtub"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "false_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Olivia entered the closet. Isla dislikes the hall Aria entered the closet. Isla entered the closet. The orange is in the green drawer. Aria exited the closet. Olivia moved the orange to the blue crate. Isla dislikes the cucumber Isla exited the closet. Isla entered the hall.",
+    "scenes": [
+      "Olivia entered the closet.",
+      "Isla dislikes the hall Aria entered the closet.",
+      "Isla entered the closet.",
+      "The orange is in the green drawer.",
+      "Aria exited the closet.",
+      "Olivia moved the orange to the blue crate.",
+      "Isla dislikes the cucumber Isla exited the closet.",
+      "Isla entered the hall."
+    ],
+    "agent": "Olivia",
+    "obj": "orange",
+    "question": "Where will Olivia look for the orange?",
+    "choices": [
+      "blue crate",
+      "green drawer"
+    ],
+    "answer_choice": "blue crate",
+    "final_obj_loc": "blue crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Carter entered the den. Ava entered the den. The corn is in the blue crate. Ava exited the den. Ava entered the den. Carter moved the corn to the red bucket.",
+    "scenes": [
+      "Carter entered the den.",
+      "Ava entered the den.",
+      "The corn is in the blue crate.",
+      "Ava exited the den.",
+      "Ava entered the den.",
+      "Carter moved the corn to the red bucket."
+    ],
+    "agent": "Carter",
+    "obj": "corn",
+    "question": "Where will Carter look for the corn?",
+    "choices": [
+      "blue crate",
+      "red bucket"
+    ],
+    "answer_choice": "red bucket",
+    "final_obj_loc": "red bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isabella entered the den. Olivia entered the den. Isabella dislikes the pumpkin The broccoli is in the blue pantry. Isabella exited the den. Olivia moved the broccoli to the red drawer. Abigail entered the garden. Isabella entered the garden.",
+    "scenes": [
+      "Isabella entered the den.",
+      "Olivia entered the den.",
+      "Isabella dislikes the pumpkin The broccoli is in the blue pantry.",
+      "Isabella exited the den.",
+      "Olivia moved the broccoli to the red drawer.",
+      "Abigail entered the garden.",
+      "Isabella entered the garden."
+    ],
+    "agent": "Olivia",
+    "obj": "broccoli",
+    "question": "Where will Olivia look for the broccoli?",
+    "choices": [
+      "red drawer",
+      "blue pantry"
+    ],
+    "answer_choice": "red drawer",
+    "final_obj_loc": "red drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Amelia entered the pantry. Ethan loves the pumpkin Liam entered the pantry. The turnip is in the red basket. Ethan entered the closet. Liam exited the pantry. Amelia moved the turnip to the blue pantry.",
+    "scenes": [
+      "Amelia entered the pantry.",
+      "Ethan loves the pumpkin Liam entered the pantry.",
+      "The turnip is in the red basket.",
+      "Ethan entered the closet.",
+      "Liam exited the pantry.",
+      "Amelia moved the turnip to the blue pantry."
+    ],
+    "agent": "Amelia",
+    "obj": "turnip",
+    "question": "Where will Amelia look for the turnip?",
+    "choices": [
+      "red basket",
+      "blue pantry"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "blue pantry",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ethan entered the closet. Amelia entered the closet. James entered the closet. James likes the banana The tomato is in the blue container. James exited the closet. James loves the orange Amelia moved the tomato to the green basket.",
+    "scenes": [
+      "Ethan entered the closet.",
+      "Amelia entered the closet.",
+      "James entered the closet.",
+      "James likes the banana The tomato is in the blue container.",
+      "James exited the closet.",
+      "James loves the orange Amelia moved the tomato to the green basket."
+    ],
+    "agent": "Amelia",
+    "obj": "tomato",
+    "question": "Where will Amelia look for the tomato?",
+    "choices": [
+      "green basket",
+      "blue container"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "green basket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aiden entered the porch. Ethan entered the porch. The peas is in the red cupboard. Owen entered the kitchen. Aiden dislikes the workshop Aiden moved the peas to the red suitcase. Ethan exited the porch.",
+    "scenes": [
+      "Aiden entered the porch.",
+      "Ethan entered the porch.",
+      "The peas is in the red cupboard.",
+      "Owen entered the kitchen.",
+      "Aiden dislikes the workshop Aiden moved the peas to the red suitcase.",
+      "Ethan exited the porch."
+    ],
+    "agent": "Aiden",
+    "obj": "peas",
+    "question": "Where will Aiden look for the peas?",
+    "choices": [
+      "red cupboard",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mila entered the crawlspace. Jayden entered the crawlspace. The radish is in the blue pantry. Logan entered the hall. Logan exited the hall. Mila moved the radish to the red crate. Jayden exited the crawlspace.",
+    "scenes": [
+      "Mila entered the crawlspace.",
+      "Jayden entered the crawlspace.",
+      "The radish is in the blue pantry.",
+      "Logan entered the hall.",
+      "Logan exited the hall.",
+      "Mila moved the radish to the red crate.",
+      "Jayden exited the crawlspace."
+    ],
+    "agent": "Mila",
+    "obj": "radish",
+    "question": "Where will Mila look for the radish?",
+    "choices": [
+      "red crate",
+      "blue pantry"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the staircase. Elizabeth likes the pantry Elizabeth entered the staircase. The lemon is in the blue pantry. Elizabeth exited the staircase. Abigail moved the lemon to the green crate.",
+    "scenes": [
+      "Abigail entered the staircase.",
+      "Elizabeth likes the pantry Elizabeth entered the staircase.",
+      "The lemon is in the blue pantry.",
+      "Elizabeth exited the staircase.",
+      "Abigail moved the lemon to the green crate."
+    ],
+    "agent": "Abigail",
+    "obj": "lemon",
+    "question": "Where will Abigail look for the lemon?",
+    "choices": [
+      "blue pantry",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Jack entered the kitchen. Jayden entered the kitchen. Elizabeth entered the kitchen. Elizabeth dislikes the den The tangerine is in the green bathtub. Elizabeth exited the kitchen. Jack exited the kitchen. Jayden moved the tangerine to the red drawer. Jayden exited the kitchen. Elizabeth entered the kitchen.",
+    "scenes": [
+      "Jack entered the kitchen.",
+      "Jayden entered the kitchen.",
+      "Elizabeth entered the kitchen.",
+      "Elizabeth dislikes the den The tangerine is in the green bathtub.",
+      "Elizabeth exited the kitchen.",
+      "Jack exited the kitchen.",
+      "Jayden moved the tangerine to the red drawer.",
+      "Jayden exited the kitchen.",
+      "Elizabeth entered the kitchen."
+    ],
+    "agent": "Jayden",
+    "obj": "tangerine",
+    "question": "Where will Jayden look for the tangerine?",
+    "choices": [
+      "red drawer",
+      "green bathtub"
+    ],
+    "answer_choice": "red drawer",
+    "final_obj_loc": "red drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Jayden entered the bathroom. Hunter entered the bathroom. The banana is in the red bathtub. Jayden moved the banana to the green bathtub. Hunter exited the bathroom.",
+    "scenes": [
+      "Jayden entered the bathroom.",
+      "Hunter entered the bathroom.",
+      "The banana is in the red bathtub.",
+      "Jayden moved the banana to the green bathtub.",
+      "Hunter exited the bathroom."
+    ],
+    "agent": "Jayden",
+    "obj": "banana",
+    "question": "Where will Jayden look for the banana?",
+    "choices": [
+      "red bathtub",
+      "green bathtub"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "green bathtub",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ethan entered the kitchen. Mila entered the kitchen. Aria entered the kitchen. Aria dislikes the pineapple The pineapple is in the blue bathtub. Ethan moved the pineapple to the red basket. Mila exited the kitchen. Mila entered the pantry.",
+    "scenes": [
+      "Ethan entered the kitchen.",
+      "Mila entered the kitchen.",
+      "Aria entered the kitchen.",
+      "Aria dislikes the pineapple The pineapple is in the blue bathtub.",
+      "Ethan moved the pineapple to the red basket.",
+      "Mila exited the kitchen.",
+      "Mila entered the pantry."
+    ],
+    "agent": "Ethan",
+    "obj": "pineapple",
+    "question": "Where will Ethan look for the pineapple?",
+    "choices": [
+      "red basket",
+      "blue bathtub"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the closet. Oliver entered the closet. The cucumber is in the blue bottle. Elizabeth exited the closet. Elizabeth entered the closet. Elizabeth dislikes the radish Oliver moved the cucumber to the green crate. Jayden entered the closet.",
+    "scenes": [
+      "Elizabeth entered the closet.",
+      "Oliver entered the closet.",
+      "The cucumber is in the blue bottle.",
+      "Elizabeth exited the closet.",
+      "Elizabeth entered the closet.",
+      "Elizabeth dislikes the radish Oliver moved the cucumber to the green crate.",
+      "Jayden entered the closet."
+    ],
+    "agent": "Oliver",
+    "obj": "cucumber",
+    "question": "Where will Oliver look for the cucumber?",
+    "choices": [
+      "blue bottle",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mason entered the garage. Owen entered the garage. The melon is in the green container. Ethan dislikes the melon Ethan entered the lounge. Mason exited the garage. Owen moved the melon to the red suitcase.",
+    "scenes": [
+      "Mason entered the garage.",
+      "Owen entered the garage.",
+      "The melon is in the green container.",
+      "Ethan dislikes the melon Ethan entered the lounge.",
+      "Mason exited the garage.",
+      "Owen moved the melon to the red suitcase."
+    ],
+    "agent": "Owen",
+    "obj": "melon",
+    "question": "Where will Owen look for the melon?",
+    "choices": [
+      "red suitcase",
+      "green container"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Ava entered the office. Chloe entered the office. The peas is in the red basket. Ava exited the office. Chloe moved the peas to the green container. Chloe exited the office. Ava entered the dining room.",
+    "scenes": [
+      "Ava entered the office.",
+      "Chloe entered the office.",
+      "The peas is in the red basket.",
+      "Ava exited the office.",
+      "Chloe moved the peas to the green container.",
+      "Chloe exited the office.",
+      "Ava entered the dining room."
+    ],
+    "agent": "Chloe",
+    "obj": "peas",
+    "question": "Where will Chloe look for the peas?",
+    "choices": [
+      "red basket",
+      "green container"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mila entered the cellar. Jayden entered the cellar. The potato is in the blue bottle. Jayden exited the cellar. Jayden loves the onion Mila moved the potato to the red crate.",
+    "scenes": [
+      "Mila entered the cellar.",
+      "Jayden entered the cellar.",
+      "The potato is in the blue bottle.",
+      "Jayden exited the cellar.",
+      "Jayden loves the onion Mila moved the potato to the red crate."
+    ],
+    "agent": "Mila",
+    "obj": "potato",
+    "question": "Where will Mila look for the potato?",
+    "choices": [
+      "red crate",
+      "blue bottle"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Avery entered the office. Olivia entered the office. Olivia hates the spinach The tomato is in the green bucket. Avery moved the tomato to the blue crate. Mason entered the office. Olivia exited the office. Olivia entered the office.",
+    "scenes": [
+      "Avery entered the office.",
+      "Olivia entered the office.",
+      "Olivia hates the spinach The tomato is in the green bucket.",
+      "Avery moved the tomato to the blue crate.",
+      "Mason entered the office.",
+      "Olivia exited the office.",
+      "Olivia entered the office."
+    ],
+    "agent": "Avery",
+    "obj": "tomato",
+    "question": "Where will Avery look for the tomato?",
+    "choices": [
+      "green bucket",
+      "blue crate"
+    ],
+    "answer_choice": "blue crate",
+    "final_obj_loc": "blue crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Owen entered the dining room. Abigail entered the dining room. Owen exited the dining room. Logan entered the dining room. The spinach is in the red cupboard. Abigail moved the spinach to the blue pantry. Logan exited the dining room.",
+    "scenes": [
+      "Owen entered the dining room.",
+      "Abigail entered the dining room.",
+      "Owen exited the dining room.",
+      "Logan entered the dining room.",
+      "The spinach is in the red cupboard.",
+      "Abigail moved the spinach to the blue pantry.",
+      "Logan exited the dining room."
+    ],
+    "agent": "Logan",
+    "obj": "spinach",
+    "question": "Where will Logan look for the spinach?",
+    "choices": [
+      "blue pantry",
+      "red cupboard"
+    ],
+    "answer_choice": "blue pantry",
+    "final_obj_loc": "blue pantry",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the workshop. Isla entered the workshop. The pear is in the green basket. Liam entered the workshop. Elizabeth exited the workshop. Isla likes the garden Liam exited the workshop. Liam likes the spinach Elizabeth entered the workshop. Isla moved the pear to the green bucket.",
+    "scenes": [
+      "Elizabeth entered the workshop.",
+      "Isla entered the workshop.",
+      "The pear is in the green basket.",
+      "Liam entered the workshop.",
+      "Elizabeth exited the workshop.",
+      "Isla likes the garden Liam exited the workshop.",
+      "Liam likes the spinach Elizabeth entered the workshop.",
+      "Isla moved the pear to the green bucket."
+    ],
+    "agent": "Elizabeth",
+    "obj": "pear",
+    "question": "Where will Elizabeth look for the pear?",
+    "choices": [
+      "green basket",
+      "green bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isabella entered the staircase. William entered the living room. Mia entered the living room. The lime is in the green basket. Mia exited the living room. William moved the lime to the green container. William exited the living room. Mia entered the living room.",
+    "scenes": [
+      "Isabella entered the staircase.",
+      "William entered the living room.",
+      "Mia entered the living room.",
+      "The lime is in the green basket.",
+      "Mia exited the living room.",
+      "William moved the lime to the green container.",
+      "William exited the living room.",
+      "Mia entered the living room."
+    ],
+    "agent": "William",
+    "obj": "lime",
+    "question": "Where will William look for the lime?",
+    "choices": [
+      "green container",
+      "green basket"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Liam entered the laundry. Mila hates the apple Avery entered the laundry. The pear is in the red bathtub. Liam loves the cabbage Mila entered the porch. Avery moved the pear to the green crate. Liam exited the laundry.",
+    "scenes": [
+      "Liam entered the laundry.",
+      "Mila hates the apple Avery entered the laundry.",
+      "The pear is in the red bathtub.",
+      "Liam loves the cabbage Mila entered the porch.",
+      "Avery moved the pear to the green crate.",
+      "Liam exited the laundry."
+    ],
+    "agent": "Avery",
+    "obj": "pear",
+    "question": "Where will Avery look for the pear?",
+    "choices": [
+      "red bathtub",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ethan entered the bathroom. Aria entered the bathroom. Logan entered the bathroom. The corn is in the red bucket. Aria moved the corn to the red basket. Ethan exited the bathroom. Aria hates the persimmon Aria dislikes the study Ethan entered the bathroom.",
+    "scenes": [
+      "Ethan entered the bathroom.",
+      "Aria entered the bathroom.",
+      "Logan entered the bathroom.",
+      "The corn is in the red bucket.",
+      "Aria moved the corn to the red basket.",
+      "Ethan exited the bathroom.",
+      "Aria hates the persimmon Aria dislikes the study Ethan entered the bathroom."
+    ],
+    "agent": "Aria",
+    "obj": "corn",
+    "question": "Where will Aria look for the corn?",
+    "choices": [
+      "red basket",
+      "red bucket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Hunter likes the tangerine Aria entered the staircase. Hunter entered the staircase. Amelia entered the front yard. The lemon is in the blue pantry. Aria moved the lemon to the green envelope. Hunter loves the plum Hunter exited the staircase.",
+    "scenes": [
+      "Hunter likes the tangerine Aria entered the staircase.",
+      "Hunter entered the staircase.",
+      "Amelia entered the front yard.",
+      "The lemon is in the blue pantry.",
+      "Aria moved the lemon to the green envelope.",
+      "Hunter loves the plum Hunter exited the staircase."
+    ],
+    "agent": "Aria",
+    "obj": "lemon",
+    "question": "Where will Aria look for the lemon?",
+    "choices": [
+      "blue pantry",
+      "green envelope"
+    ],
+    "answer_choice": "green envelope",
+    "final_obj_loc": "green envelope",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ava entered the office. Elizabeth entered the office. Ava dislikes the tangerine The radish is in the green crate. Ava likes the laundry Ava exited the office. Elizabeth moved the radish to the blue drawer. Mila entered the office.",
+    "scenes": [
+      "Ava entered the office.",
+      "Elizabeth entered the office.",
+      "Ava dislikes the tangerine The radish is in the green crate.",
+      "Ava likes the laundry Ava exited the office.",
+      "Elizabeth moved the radish to the blue drawer.",
+      "Mila entered the office."
+    ],
+    "agent": "Elizabeth",
+    "obj": "radish",
+    "question": "Where will Elizabeth look for the radish?",
+    "choices": [
+      "blue drawer",
+      "green crate"
+    ],
+    "answer_choice": "blue drawer",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Logan entered the hall. Ava entered the hall. The apple is in the blue drawer. Logan exited the hall. Ava moved the apple to the green basket.",
+    "scenes": [
+      "Logan entered the hall.",
+      "Ava entered the hall.",
+      "The apple is in the blue drawer.",
+      "Logan exited the hall.",
+      "Ava moved the apple to the green basket."
+    ],
+    "agent": "Ava",
+    "obj": "apple",
+    "question": "Where will Ava look for the apple?",
+    "choices": [
+      "blue drawer",
+      "green basket"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "green basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Avery entered the hall. Olivia entered the hall. Hunter entered the hall. The pear is in the green cupboard. Hunter exited the hall. Avery moved the pear to the blue suitcase.",
+    "scenes": [
+      "Avery entered the hall.",
+      "Olivia entered the hall.",
+      "Hunter entered the hall.",
+      "The pear is in the green cupboard.",
+      "Hunter exited the hall.",
+      "Avery moved the pear to the blue suitcase."
+    ],
+    "agent": "Avery",
+    "obj": "pear",
+    "question": "Where will Avery look for the pear?",
+    "choices": [
+      "blue suitcase",
+      "green cupboard"
+    ],
+    "answer_choice": "blue suitcase",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "James likes the grapes Liam entered the study. Owen entered the study. The strawberry is in the green cupboard. James entered the front yard. Liam exited the study. Owen moved the strawberry to the blue bottle.",
+    "scenes": [
+      "James likes the grapes Liam entered the study.",
+      "Owen entered the study.",
+      "The strawberry is in the green cupboard.",
+      "James entered the front yard.",
+      "Liam exited the study.",
+      "Owen moved the strawberry to the blue bottle."
+    ],
+    "agent": "Owen",
+    "obj": "strawberry",
+    "question": "Where will Owen look for the strawberry?",
+    "choices": [
+      "green cupboard",
+      "blue bottle"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Logan entered the kitchen. Ethan entered the kitchen. Isabella entered the kitchen. The apple is in the green drawer. Isabella exited the kitchen. Ethan moved the apple to the red basket.",
+    "scenes": [
+      "Logan entered the kitchen.",
+      "Ethan entered the kitchen.",
+      "Isabella entered the kitchen.",
+      "The apple is in the green drawer.",
+      "Isabella exited the kitchen.",
+      "Ethan moved the apple to the red basket."
+    ],
+    "agent": "Ethan",
+    "obj": "apple",
+    "question": "Where will Ethan look for the apple?",
+    "choices": [
+      "red basket",
+      "green drawer"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mason entered the office. Ella entered the office. The cabbage is in the blue suitcase. Ella moved the cabbage to the blue drawer. Mason exited the office.",
+    "scenes": [
+      "Mason entered the office.",
+      "Ella entered the office.",
+      "The cabbage is in the blue suitcase.",
+      "Ella moved the cabbage to the blue drawer.",
+      "Mason exited the office."
+    ],
+    "agent": "Ella",
+    "obj": "cabbage",
+    "question": "Where will Ella look for the cabbage?",
+    "choices": [
+      "blue suitcase",
+      "blue drawer"
+    ],
+    "answer_choice": "blue drawer",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ethan entered the hallway. Mila entered the hallway. The persimmon is in the green bucket. Ethan exited the hallway. Mila moved the persimmon to the red bucket.",
+    "scenes": [
+      "Ethan entered the hallway.",
+      "Mila entered the hallway.",
+      "The persimmon is in the green bucket.",
+      "Ethan exited the hallway.",
+      "Mila moved the persimmon to the red bucket."
+    ],
+    "agent": "Mila",
+    "obj": "persimmon",
+    "question": "Where will Mila look for the persimmon?",
+    "choices": [
+      "red bucket",
+      "green bucket"
+    ],
+    "answer_choice": "red bucket",
+    "final_obj_loc": "red bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the hall. Noah entered the hall. Avery entered the hall. The pumpkin is in the red bucket. Noah exited the hall. Noah entered the hall. Abigail exited the hall. Avery moved the pumpkin to the red crate.",
+    "scenes": [
+      "Abigail entered the hall.",
+      "Noah entered the hall.",
+      "Avery entered the hall.",
+      "The pumpkin is in the red bucket.",
+      "Noah exited the hall.",
+      "Noah entered the hall.",
+      "Abigail exited the hall.",
+      "Avery moved the pumpkin to the red crate."
+    ],
+    "agent": "Avery",
+    "obj": "pumpkin",
+    "question": "Where will Avery look for the pumpkin?",
+    "choices": [
+      "red bucket",
+      "red crate"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Jack entered the hall. Logan entered the hall. Amelia entered the hall. The corn is in the blue suitcase. Jack loves the sunroom Jack hates the green pepper Logan exited the hall. Jack exited the hall. Amelia moved the corn to the green basket. Amelia exited the hall. Logan entered the hall.",
+    "scenes": [
+      "Jack entered the hall.",
+      "Logan entered the hall.",
+      "Amelia entered the hall.",
+      "The corn is in the blue suitcase.",
+      "Jack loves the sunroom Jack hates the green pepper Logan exited the hall.",
+      "Jack exited the hall.",
+      "Amelia moved the corn to the green basket.",
+      "Amelia exited the hall.",
+      "Logan entered the hall."
+    ],
+    "agent": "Logan",
+    "obj": "corn",
+    "question": "Where will Logan look for the corn?",
+    "choices": [
+      "green basket",
+      "blue suitcase"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "green basket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Avery entered the sunroom. Nathan entered the sunroom. The onion is in the green bucket. Avery moved the onion to the green cupboard. Nathan exited the sunroom.",
+    "scenes": [
+      "Avery entered the sunroom.",
+      "Nathan entered the sunroom.",
+      "The onion is in the green bucket.",
+      "Avery moved the onion to the green cupboard.",
+      "Nathan exited the sunroom."
+    ],
+    "agent": "Avery",
+    "obj": "onion",
+    "question": "Where will Avery look for the onion?",
+    "choices": [
+      "green bucket",
+      "green cupboard"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Jayden entered the pantry. William entered the pantry. The strawberry is in the green envelope. William hates the watermelon William exited the pantry. Jayden moved the strawberry to the blue bottle.",
+    "scenes": [
+      "Jayden entered the pantry.",
+      "William entered the pantry.",
+      "The strawberry is in the green envelope.",
+      "William hates the watermelon William exited the pantry.",
+      "Jayden moved the strawberry to the blue bottle."
+    ],
+    "agent": "Jayden",
+    "obj": "strawberry",
+    "question": "Where will Jayden look for the strawberry?",
+    "choices": [
+      "blue bottle",
+      "green envelope"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mila entered the closet. Abigail hates the turnip Carter entered the closet. Abigail entered the hall. The broccoli is in the green bottle. Carter exited the closet. Carter entered the closet. Mila moved the broccoli to the red bottle.",
+    "scenes": [
+      "Mila entered the closet.",
+      "Abigail hates the turnip Carter entered the closet.",
+      "Abigail entered the hall.",
+      "The broccoli is in the green bottle.",
+      "Carter exited the closet.",
+      "Carter entered the closet.",
+      "Mila moved the broccoli to the red bottle."
+    ],
+    "agent": "Mila",
+    "obj": "broccoli",
+    "question": "Where will Mila look for the broccoli?",
+    "choices": [
+      "green bottle",
+      "red bottle"
+    ],
+    "answer_choice": "red bottle",
+    "final_obj_loc": "red bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aria entered the workshop. Oliver entered the workshop. The watermelon is in the green container. Amelia entered the sunroom. Aria exited the workshop. Oliver moved the watermelon to the blue bottle. Aria entered the workshop.",
+    "scenes": [
+      "Aria entered the workshop.",
+      "Oliver entered the workshop.",
+      "The watermelon is in the green container.",
+      "Amelia entered the sunroom.",
+      "Aria exited the workshop.",
+      "Oliver moved the watermelon to the blue bottle.",
+      "Aria entered the workshop."
+    ],
+    "agent": "Oliver",
+    "obj": "watermelon",
+    "question": "Where will Oliver look for the watermelon?",
+    "choices": [
+      "blue bottle",
+      "green container"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the playroom. Mila hates the workshop Mila entered the playroom. The onion is in the green bathtub. Logan entered the garden. Mila exited the playroom. Mila entered the playroom. Elizabeth moved the onion to the blue container.",
+    "scenes": [
+      "Elizabeth entered the playroom.",
+      "Mila hates the workshop Mila entered the playroom.",
+      "The onion is in the green bathtub.",
+      "Logan entered the garden.",
+      "Mila exited the playroom.",
+      "Mila entered the playroom.",
+      "Elizabeth moved the onion to the blue container."
+    ],
+    "agent": "Elizabeth",
+    "obj": "onion",
+    "question": "Where will Elizabeth look for the onion?",
+    "choices": [
+      "green bathtub",
+      "blue container"
+    ],
+    "answer_choice": "blue container",
+    "final_obj_loc": "blue container",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "James entered the dining room. Ethan entered the dining room. The cabbage is in the green drawer. Ethan moved the cabbage to the red basket. James exited the dining room.",
+    "scenes": [
+      "James entered the dining room.",
+      "Ethan entered the dining room.",
+      "The cabbage is in the green drawer.",
+      "Ethan moved the cabbage to the red basket.",
+      "James exited the dining room."
+    ],
+    "agent": "James",
+    "obj": "cabbage",
+    "question": "Where will James look for the cabbage?",
+    "choices": [
+      "red basket",
+      "green drawer"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aria entered the hall. Logan entered the hall. The lime is in the red cupboard. Hunter likes the spinach Hunter entered the hall. Hunter exited the hall. Aria moved the lime to the green container. Logan exited the hall. Aria exited the hall. Logan entered the hall.",
+    "scenes": [
+      "Aria entered the hall.",
+      "Logan entered the hall.",
+      "The lime is in the red cupboard.",
+      "Hunter likes the spinach Hunter entered the hall.",
+      "Hunter exited the hall.",
+      "Aria moved the lime to the green container.",
+      "Logan exited the hall.",
+      "Aria exited the hall.",
+      "Logan entered the hall."
+    ],
+    "agent": "Aria",
+    "obj": "lime",
+    "question": "Where will Aria look for the lime?",
+    "choices": [
+      "red cupboard",
+      "green container"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Hunter entered the sunroom. Carter entered the sunroom. Chloe entered the sunroom. The tomato is in the red suitcase. Chloe exited the sunroom. Hunter exited the sunroom. Chloe hates the apple Chloe loves the office Carter moved the tomato to the green cupboard.",
+    "scenes": [
+      "Hunter entered the sunroom.",
+      "Carter entered the sunroom.",
+      "Chloe entered the sunroom.",
+      "The tomato is in the red suitcase.",
+      "Chloe exited the sunroom.",
+      "Hunter exited the sunroom.",
+      "Chloe hates the apple Chloe loves the office Carter moved the tomato to the green cupboard."
+    ],
+    "agent": "Carter",
+    "obj": "tomato",
+    "question": "Where will Carter look for the tomato?",
+    "choices": [
+      "green cupboard",
+      "red suitcase"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail loves the lime Ava entered the closet. Abigail entered the staircase. Ava dislikes the radish Jayden entered the staircase. The radish is in the green box. Abigail exited the staircase. Jayden moved the radish to the red suitcase.",
+    "scenes": [
+      "Abigail loves the lime Ava entered the closet.",
+      "Abigail entered the staircase.",
+      "Ava dislikes the radish Jayden entered the staircase.",
+      "The radish is in the green box.",
+      "Abigail exited the staircase.",
+      "Jayden moved the radish to the red suitcase."
+    ],
+    "agent": "Jayden",
+    "obj": "radish",
+    "question": "Where will Jayden look for the radish?",
+    "choices": [
+      "green box",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aria entered the kitchen. Ella hates the garden Ella entered the kitchen. Ella loves the garden The tangerine is in the red suitcase. Mila entered the staircase. Ella exited the kitchen. Aria moved the tangerine to the green crate.",
+    "scenes": [
+      "Aria entered the kitchen.",
+      "Ella hates the garden Ella entered the kitchen.",
+      "Ella loves the garden The tangerine is in the red suitcase.",
+      "Mila entered the staircase.",
+      "Ella exited the kitchen.",
+      "Aria moved the tangerine to the green crate."
+    ],
+    "agent": "Aria",
+    "obj": "tangerine",
+    "question": "Where will Aria look for the tangerine?",
+    "choices": [
+      "green crate",
+      "red suitcase"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Avery entered the porch. Liam entered the porch. The melon is in the blue suitcase. Avery moved the melon to the green cupboard. Liam exited the porch. Avery exited the porch. Ava loves the study Liam entered the porch.",
+    "scenes": [
+      "Avery entered the porch.",
+      "Liam entered the porch.",
+      "The melon is in the blue suitcase.",
+      "Avery moved the melon to the green cupboard.",
+      "Liam exited the porch.",
+      "Avery exited the porch.",
+      "Ava loves the study Liam entered the porch."
+    ],
+    "agent": "Avery",
+    "obj": "melon",
+    "question": "Where will Avery look for the melon?",
+    "choices": [
+      "blue suitcase",
+      "green cupboard"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Amelia entered the pantry. Oliver entered the pantry. The spinach is in the red cupboard. Oliver moved the spinach to the green crate. Amelia exited the pantry. Amelia entered the pantry.",
+    "scenes": [
+      "Amelia entered the pantry.",
+      "Oliver entered the pantry.",
+      "The spinach is in the red cupboard.",
+      "Oliver moved the spinach to the green crate.",
+      "Amelia exited the pantry.",
+      "Amelia entered the pantry."
+    ],
+    "agent": "Oliver",
+    "obj": "spinach",
+    "question": "Where will Oliver look for the spinach?",
+    "choices": [
+      "green crate",
+      "red cupboard"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Sophia entered the cellar. Avery entered the cellar. The pumpkin is in the green basket. Avery exited the cellar. Sophia moved the pumpkin to the red crate. Sophia exited the cellar. Avery entered the cellar.",
+    "scenes": [
+      "Sophia entered the cellar.",
+      "Avery entered the cellar.",
+      "The pumpkin is in the green basket.",
+      "Avery exited the cellar.",
+      "Sophia moved the pumpkin to the red crate.",
+      "Sophia exited the cellar.",
+      "Avery entered the cellar."
+    ],
+    "agent": "Sophia",
+    "obj": "pumpkin",
+    "question": "Where will Sophia look for the pumpkin?",
+    "choices": [
+      "green basket",
+      "red crate"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isla entered the basement. Liam entered the basement. The lettuce is in the green envelope. Isla moved the lettuce to the green drawer. Liam exited the basement. Liam entered the basement. Chloe entered the basement.",
+    "scenes": [
+      "Isla entered the basement.",
+      "Liam entered the basement.",
+      "The lettuce is in the green envelope.",
+      "Isla moved the lettuce to the green drawer.",
+      "Liam exited the basement.",
+      "Liam entered the basement.",
+      "Chloe entered the basement."
+    ],
+    "agent": "Liam",
+    "obj": "lettuce",
+    "question": "Where will Liam look for the lettuce?",
+    "choices": [
+      "green drawer",
+      "green envelope"
+    ],
+    "answer_choice": "green drawer",
+    "final_obj_loc": "green drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Avery entered the pantry. Elizabeth entered the pantry. The asparagus is in the blue drawer. Avery exited the pantry. Oliver entered the pantry. Avery entered the garage. Elizabeth moved the asparagus to the red suitcase.",
+    "scenes": [
+      "Avery entered the pantry.",
+      "Elizabeth entered the pantry.",
+      "The asparagus is in the blue drawer.",
+      "Avery exited the pantry.",
+      "Oliver entered the pantry.",
+      "Avery entered the garage.",
+      "Elizabeth moved the asparagus to the red suitcase."
+    ],
+    "agent": "Elizabeth",
+    "obj": "asparagus",
+    "question": "Where will Elizabeth look for the asparagus?",
+    "choices": [
+      "blue drawer",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Hunter dislikes the grapes Hunter entered the hallway. Jayden entered the hallway. Nathan dislikes the staircase The cabbage is in the red basket. Jayden exited the hallway. Jayden entered the closet. Hunter moved the cabbage to the green suitcase.",
+    "scenes": [
+      "Hunter dislikes the grapes Hunter entered the hallway.",
+      "Jayden entered the hallway.",
+      "Nathan dislikes the staircase The cabbage is in the red basket.",
+      "Jayden exited the hallway.",
+      "Jayden entered the closet.",
+      "Hunter moved the cabbage to the green suitcase."
+    ],
+    "agent": "Hunter",
+    "obj": "cabbage",
+    "question": "Where will Hunter look for the cabbage?",
+    "choices": [
+      "green suitcase",
+      "red basket"
+    ],
+    "answer_choice": "green suitcase",
+    "final_obj_loc": "green suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Hannah likes the grapes Hannah entered the patio. James entered the patio. The apple is in the green cupboard. James likes the cucumber James moved the apple to the red suitcase. Hannah exited the patio.",
+    "scenes": [
+      "Hannah likes the grapes Hannah entered the patio.",
+      "James entered the patio.",
+      "The apple is in the green cupboard.",
+      "James likes the cucumber James moved the apple to the red suitcase.",
+      "Hannah exited the patio."
+    ],
+    "agent": "James",
+    "obj": "apple",
+    "question": "Where will James look for the apple?",
+    "choices": [
+      "green cupboard",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Chloe hates the green pepper James entered the bedroom. Chloe entered the bedroom. Chloe likes the lettuce The cucumber is in the blue bathtub. Chloe moved the cucumber to the red bathtub. James exited the bedroom. James entered the bedroom.",
+    "scenes": [
+      "Chloe hates the green pepper James entered the bedroom.",
+      "Chloe entered the bedroom.",
+      "Chloe likes the lettuce The cucumber is in the blue bathtub.",
+      "Chloe moved the cucumber to the red bathtub.",
+      "James exited the bedroom.",
+      "James entered the bedroom."
+    ],
+    "agent": "James",
+    "obj": "cucumber",
+    "question": "Where will James look for the cucumber?",
+    "choices": [
+      "red bathtub",
+      "blue bathtub"
+    ],
+    "answer_choice": "red bathtub",
+    "final_obj_loc": "red bathtub",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Liam entered the cellar. Noah entered the cellar. Amelia entered the patio. The corn is in the blue drawer. Liam moved the corn to the green bottle. Noah exited the cellar.",
+    "scenes": [
+      "Liam entered the cellar.",
+      "Noah entered the cellar.",
+      "Amelia entered the patio.",
+      "The corn is in the blue drawer.",
+      "Liam moved the corn to the green bottle.",
+      "Noah exited the cellar."
+    ],
+    "agent": "Liam",
+    "obj": "corn",
+    "question": "Where will Liam look for the corn?",
+    "choices": [
+      "blue drawer",
+      "green bottle"
+    ],
+    "answer_choice": "green bottle",
+    "final_obj_loc": "green bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Oliver entered the kitchen. Liam entered the kitchen. The plum is in the green container. Oliver moved the plum to the blue bathtub. Liam likes the pineapple Liam exited the kitchen. Oliver exited the kitchen. Liam entered the workshop.",
+    "scenes": [
+      "Oliver entered the kitchen.",
+      "Liam entered the kitchen.",
+      "The plum is in the green container.",
+      "Oliver moved the plum to the blue bathtub.",
+      "Liam likes the pineapple Liam exited the kitchen.",
+      "Oliver exited the kitchen.",
+      "Liam entered the workshop."
+    ],
+    "agent": "Oliver",
+    "obj": "plum",
+    "question": "Where will Oliver look for the plum?",
+    "choices": [
+      "blue bathtub",
+      "green container"
+    ],
+    "answer_choice": "blue bathtub",
+    "final_obj_loc": "blue bathtub",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Hannah hates the strawberry Olivia entered the attic. Hunter entered the attic. The melon is in the green box. Olivia moved the melon to the blue bucket. Hannah dislikes the pineapple Hunter exited the attic.",
+    "scenes": [
+      "Hannah hates the strawberry Olivia entered the attic.",
+      "Hunter entered the attic.",
+      "The melon is in the green box.",
+      "Olivia moved the melon to the blue bucket.",
+      "Hannah dislikes the pineapple Hunter exited the attic."
+    ],
+    "agent": "Olivia",
+    "obj": "melon",
+    "question": "Where will Olivia look for the melon?",
+    "choices": [
+      "green box",
+      "blue bucket"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Hannah entered the closet. Abigail entered the bedroom. Chloe entered the closet. Hannah hates the potato Abigail hates the cucumber The cucumber is in the red suitcase. Hannah moved the cucumber to the blue bottle. Chloe exited the closet.",
+    "scenes": [
+      "Hannah entered the closet.",
+      "Abigail entered the bedroom.",
+      "Chloe entered the closet.",
+      "Hannah hates the potato Abigail hates the cucumber The cucumber is in the red suitcase.",
+      "Hannah moved the cucumber to the blue bottle.",
+      "Chloe exited the closet."
+    ],
+    "agent": "Hannah",
+    "obj": "cucumber",
+    "question": "Where will Hannah look for the cucumber?",
+    "choices": [
+      "blue bottle",
+      "red suitcase"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mia entered the bathroom. Oliver entered the bathroom. Mia dislikes the sunroom The grapes is in the blue pantry. Mia exited the bathroom. Mia entered the hall. Oliver moved the grapes to the green bucket.",
+    "scenes": [
+      "Mia entered the bathroom.",
+      "Oliver entered the bathroom.",
+      "Mia dislikes the sunroom The grapes is in the blue pantry.",
+      "Mia exited the bathroom.",
+      "Mia entered the hall.",
+      "Oliver moved the grapes to the green bucket."
+    ],
+    "agent": "Oliver",
+    "obj": "grapes",
+    "question": "Where will Oliver look for the grapes?",
+    "choices": [
+      "blue pantry",
+      "green bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Elizabeth entered the study. Carter entered the study. Aria entered the study. The persimmon is in the blue crate. Aria exited the study. Carter exited the study. Carter loves the porch Elizabeth moved the persimmon to the blue suitcase. Aria entered the study.",
+    "scenes": [
+      "Elizabeth entered the study.",
+      "Carter entered the study.",
+      "Aria entered the study.",
+      "The persimmon is in the blue crate.",
+      "Aria exited the study.",
+      "Carter exited the study.",
+      "Carter loves the porch Elizabeth moved the persimmon to the blue suitcase.",
+      "Aria entered the study."
+    ],
+    "agent": "Elizabeth",
+    "obj": "persimmon",
+    "question": "Where will Elizabeth look for the persimmon?",
+    "choices": [
+      "blue suitcase",
+      "blue crate"
+    ],
+    "answer_choice": "blue suitcase",
+    "final_obj_loc": "blue suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "James dislikes the tangerine Jack entered the porch. Ella entered the porch. The pear is in the green drawer. Ella exited the porch. James entered the porch. James loves the banana Jack moved the pear to the red suitcase.",
+    "scenes": [
+      "James dislikes the tangerine Jack entered the porch.",
+      "Ella entered the porch.",
+      "The pear is in the green drawer.",
+      "Ella exited the porch.",
+      "James entered the porch.",
+      "James loves the banana Jack moved the pear to the red suitcase."
+    ],
+    "agent": "Jack",
+    "obj": "pear",
+    "question": "Where will Jack look for the pear?",
+    "choices": [
+      "green drawer",
+      "red suitcase"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ava entered the closet. Carter entered the closet. Liam entered the closet. Carter loves the onion Carter exited the closet. The strawberry is in the green envelope. Ava moved the strawberry to the green drawer. Liam exited the closet.",
+    "scenes": [
+      "Ava entered the closet.",
+      "Carter entered the closet.",
+      "Liam entered the closet.",
+      "Carter loves the onion Carter exited the closet.",
+      "The strawberry is in the green envelope.",
+      "Ava moved the strawberry to the green drawer.",
+      "Liam exited the closet."
+    ],
+    "agent": "Ava",
+    "obj": "strawberry",
+    "question": "Where will Ava look for the strawberry?",
+    "choices": [
+      "green drawer",
+      "green envelope"
+    ],
+    "answer_choice": "green drawer",
+    "final_obj_loc": "green drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Carter entered the patio. Ethan entered the patio. Mila entered the patio. Ethan exited the patio. The onion is in the red crate. Carter moved the onion to the green box. Mila exited the patio. Mila loves the study Carter exited the patio. Mila entered the patio.",
+    "scenes": [
+      "Carter entered the patio.",
+      "Ethan entered the patio.",
+      "Mila entered the patio.",
+      "Ethan exited the patio.",
+      "The onion is in the red crate.",
+      "Carter moved the onion to the green box.",
+      "Mila exited the patio.",
+      "Mila loves the study Carter exited the patio.",
+      "Mila entered the patio."
+    ],
+    "agent": "Carter",
+    "obj": "onion",
+    "question": "Where will Carter look for the onion?",
+    "choices": [
+      "red crate",
+      "green box"
+    ],
+    "answer_choice": "green box",
+    "final_obj_loc": "green box",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aiden entered the hallway. Jayden entered the hallway. The pear is in the green cupboard. Aiden exited the hallway. Jayden likes the plum Ava entered the den. Aiden entered the den. Ava exited the den. Jayden dislikes the radish Jayden moved the pear to the green container.",
+    "scenes": [
+      "Aiden entered the hallway.",
+      "Jayden entered the hallway.",
+      "The pear is in the green cupboard.",
+      "Aiden exited the hallway.",
+      "Jayden likes the plum Ava entered the den.",
+      "Aiden entered the den.",
+      "Ava exited the den.",
+      "Jayden dislikes the radish Jayden moved the pear to the green container."
+    ],
+    "agent": "Jayden",
+    "obj": "pear",
+    "question": "Where will Jayden look for the pear?",
+    "choices": [
+      "green container",
+      "green cupboard"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Carter entered the bathroom. Chloe entered the bathroom. Carter loves the lettuce Jayden entered the bathroom. The strawberry is in the green crate. Carter exited the bathroom. Jayden exited the bathroom. Chloe moved the strawberry to the red bucket. Chloe exited the bathroom. Jayden entered the bathroom.",
+    "scenes": [
+      "Carter entered the bathroom.",
+      "Chloe entered the bathroom.",
+      "Carter loves the lettuce Jayden entered the bathroom.",
+      "The strawberry is in the green crate.",
+      "Carter exited the bathroom.",
+      "Jayden exited the bathroom.",
+      "Chloe moved the strawberry to the red bucket.",
+      "Chloe exited the bathroom.",
+      "Jayden entered the bathroom."
+    ],
+    "agent": "Chloe",
+    "obj": "strawberry",
+    "question": "Where will Chloe look for the strawberry?",
+    "choices": [
+      "green crate",
+      "red bucket"
+    ],
+    "answer_choice": "red bucket",
+    "final_obj_loc": "red bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Oliver entered the bedroom. William entered the bedroom. The plum is in the red bucket. William exited the bedroom. Oliver hates the front yard William entered the bedroom. Oliver moved the plum to the green cupboard.",
+    "scenes": [
+      "Oliver entered the bedroom.",
+      "William entered the bedroom.",
+      "The plum is in the red bucket.",
+      "William exited the bedroom.",
+      "Oliver hates the front yard William entered the bedroom.",
+      "Oliver moved the plum to the green cupboard."
+    ],
+    "agent": "Oliver",
+    "obj": "plum",
+    "question": "Where will Oliver look for the plum?",
+    "choices": [
+      "green cupboard",
+      "red bucket"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Noah entered the front yard. Nathan entered the basement. James entered the basement. The melon is in the green envelope. Nathan moved the melon to the green basket. James exited the basement. Noah likes the potato Nathan exited the basement. Noah exited the front yard. James entered the front yard.",
+    "scenes": [
+      "Noah entered the front yard.",
+      "Nathan entered the basement.",
+      "James entered the basement.",
+      "The melon is in the green envelope.",
+      "Nathan moved the melon to the green basket.",
+      "James exited the basement.",
+      "Noah likes the potato Nathan exited the basement.",
+      "Noah exited the front yard.",
+      "James entered the front yard."
+    ],
+    "agent": "Nathan",
+    "obj": "melon",
+    "question": "Where will Nathan look for the melon?",
+    "choices": [
+      "green envelope",
+      "green basket"
+    ],
+    "answer_choice": "green basket",
+    "final_obj_loc": "green basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ella entered the front yard. Hannah entered the front yard. The turnip is in the red bathtub. Ella moved the turnip to the red crate. Hannah exited the front yard. Ella hates the pineapple Hannah entered the front yard. Mason entered the front yard.",
+    "scenes": [
+      "Ella entered the front yard.",
+      "Hannah entered the front yard.",
+      "The turnip is in the red bathtub.",
+      "Ella moved the turnip to the red crate.",
+      "Hannah exited the front yard.",
+      "Ella hates the pineapple Hannah entered the front yard.",
+      "Mason entered the front yard."
+    ],
+    "agent": "Hannah",
+    "obj": "turnip",
+    "question": "Where will Hannah look for the turnip?",
+    "choices": [
+      "red crate",
+      "red bathtub"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aria entered the office. Logan entered the office. Logan likes the lounge The watermelon is in the red bottle. Isabella entered the front yard. Aria moved the watermelon to the green crate. Isabella loves the plum Isabella exited the front yard. Logan exited the office.",
+    "scenes": [
+      "Aria entered the office.",
+      "Logan entered the office.",
+      "Logan likes the lounge The watermelon is in the red bottle.",
+      "Isabella entered the front yard.",
+      "Aria moved the watermelon to the green crate.",
+      "Isabella loves the plum Isabella exited the front yard.",
+      "Logan exited the office."
+    ],
+    "agent": "Logan",
+    "obj": "watermelon",
+    "question": "Where will Logan look for the watermelon?",
+    "choices": [
+      "red bottle",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ava dislikes the plum Aiden entered the pantry. Carter entered the pantry. Ava entered the pantry. The onion is in the blue bottle. Aiden exited the pantry. Aiden loves the orange Ava moved the onion to the blue crate. Carter exited the pantry.",
+    "scenes": [
+      "Ava dislikes the plum Aiden entered the pantry.",
+      "Carter entered the pantry.",
+      "Ava entered the pantry.",
+      "The onion is in the blue bottle.",
+      "Aiden exited the pantry.",
+      "Aiden loves the orange Ava moved the onion to the blue crate.",
+      "Carter exited the pantry."
+    ],
+    "agent": "Ava",
+    "obj": "onion",
+    "question": "Where will Ava look for the onion?",
+    "choices": [
+      "blue crate",
+      "blue bottle"
+    ],
+    "answer_choice": "blue crate",
+    "final_obj_loc": "blue crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mia entered the closet. Mason entered the closet. Ella entered the closet. Mason exited the closet. The watermelon is in the blue container. Ella moved the watermelon to the green crate. Mia exited the closet.",
+    "scenes": [
+      "Mia entered the closet.",
+      "Mason entered the closet.",
+      "Ella entered the closet.",
+      "Mason exited the closet.",
+      "The watermelon is in the blue container.",
+      "Ella moved the watermelon to the green crate.",
+      "Mia exited the closet."
+    ],
+    "agent": "Ella",
+    "obj": "watermelon",
+    "question": "Where will Ella look for the watermelon?",
+    "choices": [
+      "blue container",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Avery entered the laundry. Avery loves the plum Aiden entered the laundry. Jayden entered the laundry. Aiden exited the laundry. The grapes is in the red drawer. Avery exited the laundry. Jayden moved the grapes to the blue bucket. Aiden dislikes the orange Avery entered the laundry.",
+    "scenes": [
+      "Avery entered the laundry.",
+      "Avery loves the plum Aiden entered the laundry.",
+      "Jayden entered the laundry.",
+      "Aiden exited the laundry.",
+      "The grapes is in the red drawer.",
+      "Avery exited the laundry.",
+      "Jayden moved the grapes to the blue bucket.",
+      "Aiden dislikes the orange Avery entered the laundry."
+    ],
+    "agent": "Jayden",
+    "obj": "grapes",
+    "question": "Where will Jayden look for the grapes?",
+    "choices": [
+      "blue bucket",
+      "red drawer"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Elizabeth entered the sunroom. Owen entered the sunroom. The pumpkin is in the red bathtub. Elizabeth exited the sunroom. Owen moved the pumpkin to the green cupboard.",
+    "scenes": [
+      "Elizabeth entered the sunroom.",
+      "Owen entered the sunroom.",
+      "The pumpkin is in the red bathtub.",
+      "Elizabeth exited the sunroom.",
+      "Owen moved the pumpkin to the green cupboard."
+    ],
+    "agent": "Owen",
+    "obj": "pumpkin",
+    "question": "Where will Owen look for the pumpkin?",
+    "choices": [
+      "red bathtub",
+      "green cupboard"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Noah entered the garage. Elizabeth entered the garage. William entered the garage. The cabbage is in the green bathtub. William moved the cabbage to the green envelope. Noah exited the garage.",
+    "scenes": [
+      "Noah entered the garage.",
+      "Elizabeth entered the garage.",
+      "William entered the garage.",
+      "The cabbage is in the green bathtub.",
+      "William moved the cabbage to the green envelope.",
+      "Noah exited the garage."
+    ],
+    "agent": "William",
+    "obj": "cabbage",
+    "question": "Where will William look for the cabbage?",
+    "choices": [
+      "green envelope",
+      "green bathtub"
+    ],
+    "answer_choice": "green envelope",
+    "final_obj_loc": "green envelope",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Aria entered the staircase. Chloe entered the patio. Logan entered the patio. The broccoli is in the green bathtub. Logan exited the patio. Chloe moved the broccoli to the red basket. Aria exited the staircase. Chloe exited the patio. Logan entered the patio.",
+    "scenes": [
+      "Aria entered the staircase.",
+      "Chloe entered the patio.",
+      "Logan entered the patio.",
+      "The broccoli is in the green bathtub.",
+      "Logan exited the patio.",
+      "Chloe moved the broccoli to the red basket.",
+      "Aria exited the staircase.",
+      "Chloe exited the patio.",
+      "Logan entered the patio."
+    ],
+    "agent": "Chloe",
+    "obj": "broccoli",
+    "question": "Where will Chloe look for the broccoli?",
+    "choices": [
+      "green bathtub",
+      "red basket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aria hates the TV room Ethan entered the porch. Aria entered the porch. The melon is in the red bucket. Aria exited the porch. Ethan moved the melon to the green bucket. Chloe entered the porch. Ethan exited the porch. Aria entered the porch.",
+    "scenes": [
+      "Aria hates the TV room Ethan entered the porch.",
+      "Aria entered the porch.",
+      "The melon is in the red bucket.",
+      "Aria exited the porch.",
+      "Ethan moved the melon to the green bucket.",
+      "Chloe entered the porch.",
+      "Ethan exited the porch.",
+      "Aria entered the porch."
+    ],
+    "agent": "Ethan",
+    "obj": "melon",
+    "question": "Where will Ethan look for the melon?",
+    "choices": [
+      "green bucket",
+      "red bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mason entered the crawlspace. Hannah entered the crawlspace. The melon is in the red cupboard. Mason moved the melon to the green crate. Hannah loves the apple Hannah exited the crawlspace. Mason exited the crawlspace. Hannah entered the office.",
+    "scenes": [
+      "Mason entered the crawlspace.",
+      "Hannah entered the crawlspace.",
+      "The melon is in the red cupboard.",
+      "Mason moved the melon to the green crate.",
+      "Hannah loves the apple Hannah exited the crawlspace.",
+      "Mason exited the crawlspace.",
+      "Hannah entered the office."
+    ],
+    "agent": "Mason",
+    "obj": "melon",
+    "question": "Where will Mason look for the melon?",
+    "choices": [
+      "red cupboard",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Ella entered the garage. Hannah likes the patio Hannah entered the garage. The pumpkin is in the blue pantry. James entered the basement. Ella exited the garage. Hannah loves the bedroom Hannah moved the pumpkin to the blue bottle. Hannah exited the garage. Ella entered the garage.",
+    "scenes": [
+      "Ella entered the garage.",
+      "Hannah likes the patio Hannah entered the garage.",
+      "The pumpkin is in the blue pantry.",
+      "James entered the basement.",
+      "Ella exited the garage.",
+      "Hannah loves the bedroom Hannah moved the pumpkin to the blue bottle.",
+      "Hannah exited the garage.",
+      "Ella entered the garage."
+    ],
+    "agent": "Hannah",
+    "obj": "pumpkin",
+    "question": "Where will Hannah look for the pumpkin?",
+    "choices": [
+      "blue bottle",
+      "blue pantry"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "William entered the TV room. Noah entered the TV room. Noah loves the strawberry The plum is in the blue container. William hates the cellar Noah exited the TV room. William moved the plum to the green crate.",
+    "scenes": [
+      "William entered the TV room.",
+      "Noah entered the TV room.",
+      "Noah loves the strawberry The plum is in the blue container.",
+      "William hates the cellar Noah exited the TV room.",
+      "William moved the plum to the green crate."
+    ],
+    "agent": "William",
+    "obj": "plum",
+    "question": "Where will William look for the plum?",
+    "choices": [
+      "blue container",
+      "green crate"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aiden entered the hall. Isabella entered the hall. William entered the office. William dislikes the basement The onion is in the blue bucket. William exited the office. Isabella exited the hall. Isabella entered the office. Aiden moved the onion to the green bottle.",
+    "scenes": [
+      "Aiden entered the hall.",
+      "Isabella entered the hall.",
+      "William entered the office.",
+      "William dislikes the basement The onion is in the blue bucket.",
+      "William exited the office.",
+      "Isabella exited the hall.",
+      "Isabella entered the office.",
+      "Aiden moved the onion to the green bottle."
+    ],
+    "agent": "Aiden",
+    "obj": "onion",
+    "question": "Where will Aiden look for the onion?",
+    "choices": [
+      "green bottle",
+      "blue bucket"
+    ],
+    "answer_choice": "green bottle",
+    "final_obj_loc": "green bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Isla entered the staircase. Noah entered the staircase. The spinach is in the green box. Isla moved the spinach to the red basket. Noah exited the staircase.",
+    "scenes": [
+      "Isla entered the staircase.",
+      "Noah entered the staircase.",
+      "The spinach is in the green box.",
+      "Isla moved the spinach to the red basket.",
+      "Noah exited the staircase."
+    ],
+    "agent": "Noah",
+    "obj": "spinach",
+    "question": "Where will Noah look for the spinach?",
+    "choices": [
+      "green box",
+      "red basket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Owen likes the pineapple Hannah entered the sunroom. Owen loves the potato Hunter entered the sunroom. The cucumber is in the blue drawer. Hunter exited the sunroom. Hannah moved the cucumber to the green cupboard. Owen entered the back yard.",
+    "scenes": [
+      "Owen likes the pineapple Hannah entered the sunroom.",
+      "Owen loves the potato Hunter entered the sunroom.",
+      "The cucumber is in the blue drawer.",
+      "Hunter exited the sunroom.",
+      "Hannah moved the cucumber to the green cupboard.",
+      "Owen entered the back yard."
+    ],
+    "agent": "Hannah",
+    "obj": "cucumber",
+    "question": "Where will Hannah look for the cucumber?",
+    "choices": [
+      "green cupboard",
+      "blue drawer"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Hunter entered the office. Elizabeth entered the office. The apple is in the green suitcase. Liam entered the office. Hunter exited the office. Elizabeth moved the apple to the green drawer. Liam exited the office. Hunter entered the office.",
+    "scenes": [
+      "Hunter entered the office.",
+      "Elizabeth entered the office.",
+      "The apple is in the green suitcase.",
+      "Liam entered the office.",
+      "Hunter exited the office.",
+      "Elizabeth moved the apple to the green drawer.",
+      "Liam exited the office.",
+      "Hunter entered the office."
+    ],
+    "agent": "Elizabeth",
+    "obj": "apple",
+    "question": "Where will Elizabeth look for the apple?",
+    "choices": [
+      "green suitcase",
+      "green drawer"
+    ],
+    "answer_choice": "green drawer",
+    "final_obj_loc": "green drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Noah entered the sunroom. Jack entered the sunroom. Jack hates the lettuce Avery entered the sunroom. The tomato is in the red suitcase. Noah moved the tomato to the red crate. Jack dislikes the tomato Avery exited the sunroom.",
+    "scenes": [
+      "Noah entered the sunroom.",
+      "Jack entered the sunroom.",
+      "Jack hates the lettuce Avery entered the sunroom.",
+      "The tomato is in the red suitcase.",
+      "Noah moved the tomato to the red crate.",
+      "Jack dislikes the tomato Avery exited the sunroom."
+    ],
+    "agent": "Noah",
+    "obj": "tomato",
+    "question": "Where will Noah look for the tomato?",
+    "choices": [
+      "red crate",
+      "red suitcase"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Hannah entered the bathroom. Mason entered the bathroom. Sophia entered the bathroom. The plum is in the red cupboard. Sophia exited the bathroom. Hannah moved the plum to the red crate. Mason exited the bathroom. Mason entered the sunroom.",
+    "scenes": [
+      "Hannah entered the bathroom.",
+      "Mason entered the bathroom.",
+      "Sophia entered the bathroom.",
+      "The plum is in the red cupboard.",
+      "Sophia exited the bathroom.",
+      "Hannah moved the plum to the red crate.",
+      "Mason exited the bathroom.",
+      "Mason entered the sunroom."
+    ],
+    "agent": "Hannah",
+    "obj": "plum",
+    "question": "Where will Hannah look for the plum?",
+    "choices": [
+      "red cupboard",
+      "red crate"
+    ],
+    "answer_choice": "red crate",
+    "final_obj_loc": "red crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Noah likes the living room Liam loves the melon Liam entered the pantry. Mia entered the pantry. The melon is in the green envelope. Mia moved the melon to the blue container. Liam exited the pantry.",
+    "scenes": [
+      "Noah likes the living room Liam loves the melon Liam entered the pantry.",
+      "Mia entered the pantry.",
+      "The melon is in the green envelope.",
+      "Mia moved the melon to the blue container.",
+      "Liam exited the pantry."
+    ],
+    "agent": "Mia",
+    "obj": "melon",
+    "question": "Where will Mia look for the melon?",
+    "choices": [
+      "blue container",
+      "green envelope"
+    ],
+    "answer_choice": "blue container",
+    "final_obj_loc": "blue container",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the den. Mila entered the den. Mila hates the peas The pumpkin is in the green suitcase. Mila exited the den. Abigail moved the pumpkin to the blue bottle.",
+    "scenes": [
+      "Abigail entered the den.",
+      "Mila entered the den.",
+      "Mila hates the peas The pumpkin is in the green suitcase.",
+      "Mila exited the den.",
+      "Abigail moved the pumpkin to the blue bottle."
+    ],
+    "agent": "Abigail",
+    "obj": "pumpkin",
+    "question": "Where will Abigail look for the pumpkin?",
+    "choices": [
+      "green suitcase",
+      "blue bottle"
+    ],
+    "answer_choice": "blue bottle",
+    "final_obj_loc": "blue bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Avery entered the basement. Avery likes the broccoli Aria entered the basement. The corn is in the blue container. Avery exited the basement. Aria moved the corn to the green drawer. Aria exited the basement. Avery entered the basement.",
+    "scenes": [
+      "Avery entered the basement.",
+      "Avery likes the broccoli Aria entered the basement.",
+      "The corn is in the blue container.",
+      "Avery exited the basement.",
+      "Aria moved the corn to the green drawer.",
+      "Aria exited the basement.",
+      "Avery entered the basement."
+    ],
+    "agent": "Aria",
+    "obj": "corn",
+    "question": "Where will Aria look for the corn?",
+    "choices": [
+      "green drawer",
+      "blue container"
+    ],
+    "answer_choice": "green drawer",
+    "final_obj_loc": "green drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Mia entered the sunroom. Amelia entered the sunroom. Amelia exited the sunroom. Jayden entered the sunroom. The tangerine is in the red basket. Jayden moved the tangerine to the blue drawer. Mia exited the sunroom.",
+    "scenes": [
+      "Mia entered the sunroom.",
+      "Amelia entered the sunroom.",
+      "Amelia exited the sunroom.",
+      "Jayden entered the sunroom.",
+      "The tangerine is in the red basket.",
+      "Jayden moved the tangerine to the blue drawer.",
+      "Mia exited the sunroom."
+    ],
+    "agent": "Jayden",
+    "obj": "tangerine",
+    "question": "Where will Jayden look for the tangerine?",
+    "choices": [
+      "red basket",
+      "blue drawer"
+    ],
+    "answer_choice": "blue drawer",
+    "final_obj_loc": "blue drawer",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Isla entered the den. Mason entered the den. The watermelon is in the red drawer. Isla exited the den. Isla entered the attic. Mason moved the watermelon to the green container.",
+    "scenes": [
+      "Isla entered the den.",
+      "Mason entered the den.",
+      "The watermelon is in the red drawer.",
+      "Isla exited the den.",
+      "Isla entered the attic.",
+      "Mason moved the watermelon to the green container."
+    ],
+    "agent": "Mason",
+    "obj": "watermelon",
+    "question": "Where will Mason look for the watermelon?",
+    "choices": [
+      "green container",
+      "red drawer"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Chloe entered the laundry. James entered the laundry. Aria entered the laundry. The strawberry is in the blue drawer. James exited the laundry. Aria exited the laundry. Aria entered the kitchen. Chloe moved the strawberry to the green envelope.",
+    "scenes": [
+      "Chloe entered the laundry.",
+      "James entered the laundry.",
+      "Aria entered the laundry.",
+      "The strawberry is in the blue drawer.",
+      "James exited the laundry.",
+      "Aria exited the laundry.",
+      "Aria entered the kitchen.",
+      "Chloe moved the strawberry to the green envelope."
+    ],
+    "agent": "Chloe",
+    "obj": "strawberry",
+    "question": "Where will Chloe look for the strawberry?",
+    "choices": [
+      "blue drawer",
+      "green envelope"
+    ],
+    "answer_choice": "green envelope",
+    "final_obj_loc": "green envelope",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Aria entered the workshop. Carter entered the workshop. The broccoli is in the blue crate. Aria dislikes the pear Carter exited the workshop. Carter entered the workshop. Aria moved the broccoli to the green bottle. Aria dislikes the tangerine Amelia entered the crawlspace.",
+    "scenes": [
+      "Aria entered the workshop.",
+      "Carter entered the workshop.",
+      "The broccoli is in the blue crate.",
+      "Aria dislikes the pear Carter exited the workshop.",
+      "Carter entered the workshop.",
+      "Aria moved the broccoli to the green bottle.",
+      "Aria dislikes the tangerine Amelia entered the crawlspace."
+    ],
+    "agent": "Aria",
+    "obj": "broccoli",
+    "question": "Where will Aria look for the broccoli?",
+    "choices": [
+      "green bottle",
+      "blue crate"
+    ],
+    "answer_choice": "green bottle",
+    "final_obj_loc": "green bottle",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Olivia hates the lettuce Olivia entered the study. James entered the study. The broccoli is in the red basket. Aiden entered the garage. James exited the study. Aiden exited the garage. James entered the garage. Olivia moved the broccoli to the red bathtub. James hates the onion",
+    "scenes": [
+      "Olivia hates the lettuce Olivia entered the study.",
+      "James entered the study.",
+      "The broccoli is in the red basket.",
+      "Aiden entered the garage.",
+      "James exited the study.",
+      "Aiden exited the garage.",
+      "James entered the garage.",
+      "Olivia moved the broccoli to the red bathtub.",
+      "James hates the onion."
+    ],
+    "agent": "Olivia",
+    "obj": "broccoli",
+    "question": "Where will Olivia look for the broccoli?",
+    "choices": [
+      "red basket",
+      "red bathtub"
+    ],
+    "answer_choice": "red bathtub",
+    "final_obj_loc": "red bathtub",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Carter likes the tomato Hunter entered the patio. Carter entered the patio. The asparagus is in the blue bathtub. Hunter moved the asparagus to the green bucket. Carter exited the patio. Carter likes the patio Jack entered the patio. Carter entered the patio.",
+    "scenes": [
+      "Carter likes the tomato Hunter entered the patio.",
+      "Carter entered the patio.",
+      "The asparagus is in the blue bathtub.",
+      "Hunter moved the asparagus to the green bucket.",
+      "Carter exited the patio.",
+      "Carter likes the patio Jack entered the patio.",
+      "Carter entered the patio."
+    ],
+    "agent": "Hunter",
+    "obj": "asparagus",
+    "question": "Where will Hunter look for the asparagus?",
+    "choices": [
+      "green bucket",
+      "blue bathtub"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Liam dislikes the cucumber Liam entered the bathroom. Hannah entered the bathroom. Ava entered the bathroom. The asparagus is in the red crate. Ava dislikes the asparagus Ava moved the asparagus to the green cupboard. Liam exited the bathroom. Ava exited the bathroom. Liam entered the bathroom.",
+    "scenes": [
+      "Liam dislikes the cucumber Liam entered the bathroom.",
+      "Hannah entered the bathroom.",
+      "Ava entered the bathroom.",
+      "The asparagus is in the red crate.",
+      "Ava dislikes the asparagus Ava moved the asparagus to the green cupboard.",
+      "Liam exited the bathroom.",
+      "Ava exited the bathroom.",
+      "Liam entered the bathroom."
+    ],
+    "agent": "Ava",
+    "obj": "asparagus",
+    "question": "Where will Ava look for the asparagus?",
+    "choices": [
+      "red crate",
+      "green cupboard"
+    ],
+    "answer_choice": "green cupboard",
+    "final_obj_loc": "green cupboard",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Noah loves the cabbage Olivia entered the garage. Noah hates the radish Avery entered the garage. The asparagus is in the blue bottle. Olivia moved the asparagus to the red suitcase. Noah entered the garage. Noah exited the garage. Avery exited the garage.",
+    "scenes": [
+      "Noah loves the cabbage Olivia entered the garage.",
+      "Noah hates the radish Avery entered the garage.",
+      "The asparagus is in the blue bottle.",
+      "Olivia moved the asparagus to the red suitcase.",
+      "Noah entered the garage.",
+      "Noah exited the garage.",
+      "Avery exited the garage."
+    ],
+    "agent": "Olivia",
+    "obj": "asparagus",
+    "question": "Where will Olivia look for the asparagus?",
+    "choices": [
+      "red suitcase",
+      "blue bottle"
+    ],
+    "answer_choice": "red suitcase",
+    "final_obj_loc": "red suitcase",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the hallway. Jack entered the hallway. Hunter entered the hallway. The watermelon is in the red crate. Hunter moved the watermelon to the green bucket. Jack exited the hallway.",
+    "scenes": [
+      "Abigail entered the hallway.",
+      "Jack entered the hallway.",
+      "Hunter entered the hallway.",
+      "The watermelon is in the red crate.",
+      "Hunter moved the watermelon to the green bucket.",
+      "Jack exited the hallway."
+    ],
+    "agent": "Hunter",
+    "obj": "watermelon",
+    "question": "Where will Hunter look for the watermelon?",
+    "choices": [
+      "red crate",
+      "green bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Jack entered the front yard. Sophia entered the front yard. The plum is in the green bucket. Jack exited the front yard. Jack entered the laundry. Sophia moved the plum to the red basket.",
+    "scenes": [
+      "Jack entered the front yard.",
+      "Sophia entered the front yard.",
+      "The plum is in the green bucket.",
+      "Jack exited the front yard.",
+      "Jack entered the laundry.",
+      "Sophia moved the plum to the red basket."
+    ],
+    "agent": "Sophia",
+    "obj": "plum",
+    "question": "Where will Sophia look for the plum?",
+    "choices": [
+      "red basket",
+      "green bucket"
+    ],
+    "answer_choice": "red basket",
+    "final_obj_loc": "red basket",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Abigail entered the closet. Jack entered the closet. The lemon is in the blue bathtub. Hunter likes the cabbage Hunter entered the closet. Jack exited the closet. Abigail moved the lemon to the green container.",
+    "scenes": [
+      "Abigail entered the closet.",
+      "Jack entered the closet.",
+      "The lemon is in the blue bathtub.",
+      "Hunter likes the cabbage Hunter entered the closet.",
+      "Jack exited the closet.",
+      "Abigail moved the lemon to the green container."
+    ],
+    "agent": "Abigail",
+    "obj": "lemon",
+    "question": "Where will Abigail look for the lemon?",
+    "choices": [
+      "blue bathtub",
+      "green container"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Mason entered the laundry. Noah entered the laundry. The tangerine is in the blue bathtub. Mason exited the laundry. Mason entered the garage. Mason hates the laundry Noah moved the tangerine to the green crate.",
+    "scenes": [
+      "Mason entered the laundry.",
+      "Noah entered the laundry.",
+      "The tangerine is in the blue bathtub.",
+      "Mason exited the laundry.",
+      "Mason entered the garage.",
+      "Mason hates the laundry Noah moved the tangerine to the green crate."
+    ],
+    "agent": "Noah",
+    "obj": "tangerine",
+    "question": "Where will Noah look for the tangerine?",
+    "choices": [
+      "green crate",
+      "blue bathtub"
+    ],
+    "answer_choice": "green crate",
+    "final_obj_loc": "green crate",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Jayden likes the tangerine Hunter entered the kitchen. Jayden entered the kitchen. The broccoli is in the blue bathtub. Hunter dislikes the onion Hannah entered the kitchen. Jayden moved the broccoli to the green bucket. Hunter exited the kitchen.",
+    "scenes": [
+      "Jayden likes the tangerine Hunter entered the kitchen.",
+      "Jayden entered the kitchen.",
+      "The broccoli is in the blue bathtub.",
+      "Hunter dislikes the onion Hannah entered the kitchen.",
+      "Jayden moved the broccoli to the green bucket.",
+      "Hunter exited the kitchen."
+    ],
+    "agent": "Jayden",
+    "obj": "broccoli",
+    "question": "Where will Jayden look for the broccoli?",
+    "choices": [
+      "blue bathtub",
+      "green bucket"
+    ],
+    "answer_choice": "green bucket",
+    "final_obj_loc": "green bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Carter entered the hall. Mason loves the strawberry Mason entered the hall. Logan entered the hall. Carter exited the hall. The tangerine is in the green crate. Logan moved the tangerine to the green bathtub. Mason exited the hall.",
+    "scenes": [
+      "Carter entered the hall.",
+      "Mason loves the strawberry Mason entered the hall.",
+      "Logan entered the hall.",
+      "Carter exited the hall.",
+      "The tangerine is in the green crate.",
+      "Logan moved the tangerine to the green bathtub.",
+      "Mason exited the hall."
+    ],
+    "agent": "Logan",
+    "obj": "tangerine",
+    "question": "Where will Logan look for the tangerine?",
+    "choices": [
+      "green bathtub",
+      "green crate"
+    ],
+    "answer_choice": "green bathtub",
+    "final_obj_loc": "green bathtub",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Nathan entered the master bedroom. Owen dislikes the plum Mia entered the master bedroom. The pineapple is in the red bathtub. Nathan exited the master bedroom. Nathan entered the master bedroom. Mia moved the pineapple to the green box. Owen likes the cucumber",
+    "scenes": [
+      "Nathan entered the master bedroom.",
+      "Owen dislikes the plum Mia entered the master bedroom.",
+      "The pineapple is in the red bathtub.",
+      "Nathan exited the master bedroom.",
+      "Nathan entered the master bedroom.",
+      "Mia moved the pineapple to the green box.",
+      "Owen likes the cucumber."
+    ],
+    "agent": "Mia",
+    "obj": "pineapple",
+    "question": "Where will Mia look for the pineapple?",
+    "choices": [
+      "red bathtub",
+      "green box"
+    ],
+    "answer_choice": "green box",
+    "final_obj_loc": "green box",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 1
+  },
+  {
+    "premise": "Carter entered the hallway. Noah entered the hallway. Mason entered the hallway. The corn is in the blue bathtub. Carter moved the corn to the green container. Noah likes the corn Noah exited the hallway. Mason exited the hallway. Carter exited the hallway. Mason entered the lounge.",
+    "scenes": [
+      "Carter entered the hallway.",
+      "Noah entered the hallway.",
+      "Mason entered the hallway.",
+      "The corn is in the blue bathtub.",
+      "Carter moved the corn to the green container.",
+      "Noah likes the corn Noah exited the hallway.",
+      "Mason exited the hallway.",
+      "Carter exited the hallway.",
+      "Mason entered the lounge."
+    ],
+    "agent": "Carter",
+    "obj": "corn",
+    "question": "Where will Carter look for the corn?",
+    "choices": [
+      "green container",
+      "blue bathtub"
+    ],
+    "answer_choice": "green container",
+    "final_obj_loc": "green container",
+    "belief_type": "true_belief",
+    "tomi_label": "not_entailment",
+    "answer_index": 0
+  },
+  {
+    "premise": "Amelia entered the laundry. Owen entered the laundry. The pineapple is in the red cupboard. Owen moved the pineapple to the blue bucket. Amelia exited the laundry. Owen exited the laundry. Amelia entered the garage.",
+    "scenes": [
+      "Amelia entered the laundry.",
+      "Owen entered the laundry.",
+      "The pineapple is in the red cupboard.",
+      "Owen moved the pineapple to the blue bucket.",
+      "Amelia exited the laundry.",
+      "Owen exited the laundry.",
+      "Amelia entered the garage."
+    ],
+    "agent": "Owen",
+    "obj": "pineapple",
+    "question": "Where will Owen look for the pineapple?",
+    "choices": [
+      "red cupboard",
+      "blue bucket"
+    ],
+    "answer_choice": "blue bucket",
+    "final_obj_loc": "blue bucket",
+    "belief_type": "true_belief",
+    "tomi_label": "entailment",
+    "answer_index": 1
+  }
+]

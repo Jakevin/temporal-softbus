@@ -1,0 +1,692 @@
+{
+  "deception_stress_test": {
+    "n_suspects": 4,
+    "n_trials_per_level": 500,
+    "seed": 42,
+    "obj_flip_eta": 0.1,
+    "curve": [
+      {
+        "p_lie": 0.0,
+        "n_trials": 500,
+        "hard_sat_acc": 0.99,
+        "hard_unsat_rate": 0.0,
+        "hard_tie_rate": 0.0,
+        "softbus_no_lie_acc": 0.97,
+        "softbus_with_rs_acc": 0.932,
+        "delta_rs_vs_nolie_pp": -3.8,
+        "delta_rs_vs_hard_pp": -5.8
+      },
+      {
+        "p_lie": 0.2,
+        "n_trials": 500,
+        "hard_sat_acc": 0.954,
+        "hard_unsat_rate": 0.0,
+        "hard_tie_rate": 0.0,
+        "softbus_no_lie_acc": 0.926,
+        "softbus_with_rs_acc": 0.916,
+        "delta_rs_vs_nolie_pp": -1.0,
+        "delta_rs_vs_hard_pp": -3.8
+      },
+      {
+        "p_lie": 0.4,
+        "n_trials": 500,
+        "hard_sat_acc": 0.91,
+        "hard_unsat_rate": 0.0,
+        "hard_tie_rate": 0.0,
+        "softbus_no_lie_acc": 0.906,
+        "softbus_with_rs_acc": 0.942,
+        "delta_rs_vs_nolie_pp": 3.6,
+        "delta_rs_vs_hard_pp": 3.2
+      },
+      {
+        "p_lie": 0.6,
+        "n_trials": 500,
+        "hard_sat_acc": 0.846,
+        "hard_unsat_rate": 0.0,
+        "hard_tie_rate": 0.0,
+        "softbus_no_lie_acc": 0.834,
+        "softbus_with_rs_acc": 0.89,
+        "delta_rs_vs_nolie_pp": 5.6,
+        "delta_rs_vs_hard_pp": 4.4
+      },
+      {
+        "p_lie": 0.8,
+        "n_trials": 500,
+        "hard_sat_acc": 0.758,
+        "hard_unsat_rate": 0.0,
+        "hard_tie_rate": 0.0,
+        "softbus_no_lie_acc": 0.768,
+        "softbus_with_rs_acc": 0.866,
+        "delta_rs_vs_nolie_pp": 9.8,
+        "delta_rs_vs_hard_pp": 10.8
+      },
+      {
+        "p_lie": 1.0,
+        "n_trials": 500,
+        "hard_sat_acc": 0.69,
+        "hard_unsat_rate": 0.0,
+        "hard_tie_rate": 0.0,
+        "softbus_no_lie_acc": 0.704,
+        "softbus_with_rs_acc": 0.838,
+        "delta_rs_vs_nolie_pp": 13.4,
+        "delta_rs_vs_hard_pp": 14.8
+      }
+    ]
+  },
+  "multiseed_cartridges": {
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "op_singlepass_size_mb": 1.008,
+    "object_placements": {
+      "n": 256,
+      "n_clusters": 64,
+      "zs_def_acc": 0.6133,
+      "multiseed": {
+        "NoGraph_MLP": {
+          "per_seed": [
+            0.2656,
+            0.3047,
+            0.2539
+          ],
+          "mean": 0.2747,
+          "std": 0.0266
+        },
+        "SinglePass_Cartridge": {
+          "per_seed": [
+            0.2773,
+            0.2383,
+            0.25
+          ],
+          "mean": 0.2552,
+          "std": 0.02
+        },
+        "Hybrid_Cartridge": {
+          "per_seed": [
+            0.6719,
+            0.6758,
+            0.6758
+          ],
+          "mean": 0.6745,
+          "std": 0.0023
+        }
+      },
+      "seed2026_cluster_ci95": {
+        "ZS_SoftBus_Def": [
+          0.543,
+          0.6836
+        ],
+        "NoGraph_MLP": [
+          0.2109,
+          0.3242
+        ],
+        "SinglePass_Cartridge": [
+          0.2188,
+          0.3398
+        ],
+        "Hybrid_Cartridge": [
+          0.6055,
+          0.7344
+        ]
+      },
+      "seed2026_cluster_p_vs_hybrid": {
+        "ZS_SoftBus_Def": 0.0004,
+        "NoGraph_MLP": 0.0,
+        "SinglePass_Cartridge": 0.0
+      }
+    },
+    "murder_mysteries": {
+      "n": 250,
+      "n_clusters": 115,
+      "zs_def_acc": 0.5,
+      "multiseed": {
+        "NoGraph_MLP": {
+          "per_seed": [
+            0.612,
+            0.596,
+            0.624
+          ],
+          "mean": 0.6107,
+          "std": 0.014
+        },
+        "SinglePass_Cartridge": {
+          "per_seed": [
+            0.54,
+            0.52,
+            0.496
+          ],
+          "mean": 0.5187,
+          "std": 0.022
+        },
+        "Hybrid_Cartridge": {
+          "per_seed": [
+            0.572,
+            0.592,
+            0.58
+          ],
+          "mean": 0.5813,
+          "std": 0.0101
+        }
+      },
+      "seed2026_cluster_ci95": {
+        "ZS_SoftBus_Def": [
+          0.4431,
+          0.5569
+        ],
+        "NoGraph_MLP": [
+          0.5569,
+          0.6653
+        ],
+        "SinglePass_Cartridge": [
+          0.4879,
+          0.5938
+        ],
+        "Hybrid_Cartridge": [
+          0.5229,
+          0.6229
+        ]
+      },
+      "seed2026_cluster_p_vs_hybrid": {
+        "ZS_SoftBus_Def": 0.0182,
+        "NoGraph_MLP": 0.2998,
+        "SinglePass_Cartridge": 0.4632
+      }
+    },
+    "team_allocation": {
+      "n": 250,
+      "n_clusters": 250,
+      "zs_def_acc": 0.676,
+      "multiseed": {
+        "NoGraph_MLP": {
+          "per_seed": [
+            0.388,
+            0.364,
+            0.312
+          ],
+          "mean": 0.3547,
+          "std": 0.0389
+        },
+        "SinglePass_Cartridge": {
+          "per_seed": [
+            0.62,
+            0.624,
+            0.632
+          ],
+          "mean": 0.6253,
+          "std": 0.0061
+        },
+        "Hybrid_Cartridge": {
+          "per_seed": [
+            0.68,
+            0.672,
+            0.672
+          ],
+          "mean": 0.6747,
+          "std": 0.0046
+        }
+      },
+      "seed2026_cluster_ci95": {
+        "ZS_SoftBus_Def": [
+          0.616,
+          0.732
+        ],
+        "NoGraph_MLP": [
+          0.328,
+          0.448
+        ],
+        "SinglePass_Cartridge": [
+          0.56,
+          0.68
+        ],
+        "Hybrid_Cartridge": [
+          0.62,
+          0.736
+        ]
+      },
+      "seed2026_cluster_p_vs_hybrid": {
+        "ZS_SoftBus_Def": 0.904,
+        "NoGraph_MLP": 0.0,
+        "SinglePass_Cartridge": 0.1408
+      }
+    }
+  },
+  "novel_baselines": {
+    "styles": {
+      "n_suspects": 7,
+      "suspects": [
+        "Alfred Inglethorp",
+        "John Cavendish",
+        "Mary Cavendish",
+        "Lawrence Cavendish",
+        "Evelyn Howard",
+        "Cynthia Murdoch",
+        "Dr. Bauerstein"
+      ],
+      "ground_truth": "Alfred Inglethorp",
+      "n_chapters": 13,
+      "summary": {
+        "softbus_rank": {
+          "final_rank": 1,
+          "mrr_all": 0.6564,
+          "mrr_second_half": 0.9286,
+          "chapters_at_rank1": 6
+        },
+        "no_recency_rank": {
+          "final_rank": 1,
+          "mrr_all": 0.6051,
+          "mrr_second_half": 0.8571,
+          "chapters_at_rank1": 5
+        },
+        "no_lie_rank": {
+          "final_rank": 1,
+          "mrr_all": 0.6308,
+          "mrr_second_half": 0.8571,
+          "chapters_at_rank1": 5
+        },
+        "mention_freq_rank": {
+          "final_rank": 2,
+          "mrr_all": 0.443,
+          "mrr_second_half": 0.5714,
+          "chapters_at_rank1": 1
+        },
+        "hard_sat_rank_by_contrad": {
+          "final_rank": 4,
+          "mrr_all": 0.5885,
+          "mrr_second_half": 0.2357,
+          "chapters_at_rank1": 6
+        },
+        "hard_sat_unsat_chapters": 0,
+        "hard_sat_tie_chapters": 0
+      },
+      "trajectory": [
+        {
+          "chapter": 1,
+          "cum_claims": 37,
+          "ref_summary_rank": 4,
+          "softbus_rank": 4,
+          "no_recency_rank": 4,
+          "no_lie_rank": 4,
+          "mention_freq_rank": 5,
+          "hard_sat_rank_by_contrad": 1,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 2,
+          "cum_claims": 64,
+          "ref_summary_rank": 4,
+          "softbus_rank": 4,
+          "no_recency_rank": 4,
+          "no_lie_rank": 4,
+          "mention_freq_rank": 7,
+          "hard_sat_rank_by_contrad": 1,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 3,
+          "cum_claims": 86,
+          "ref_summary_rank": 5,
+          "softbus_rank": 5,
+          "no_recency_rank": 5,
+          "no_lie_rank": 5,
+          "mention_freq_rank": 6,
+          "hard_sat_rank_by_contrad": 1,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": true
+        },
+        {
+          "chapter": 4,
+          "cum_claims": 101,
+          "ref_summary_rank": 3,
+          "softbus_rank": 3,
+          "no_recency_rank": 3,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 4,
+          "hard_sat_rank_by_contrad": 1,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": true
+        },
+        {
+          "chapter": 5,
+          "cum_claims": 145,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 3,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 1,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": true
+        },
+        {
+          "chapter": 6,
+          "cum_claims": 161,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 1,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": true
+        },
+        {
+          "chapter": 7,
+          "cum_claims": 179,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 8,
+          "cum_claims": 214,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 1,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 9,
+          "cum_claims": 251,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 1,
+          "no_lie_rank": 1,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 4,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 10,
+          "cum_claims": 280,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 1,
+          "no_lie_rank": 1,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 4,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 11,
+          "cum_claims": 317,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 1,
+          "no_lie_rank": 1,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 4,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 12,
+          "cum_claims": 340,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 1,
+          "no_lie_rank": 1,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 4,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 13,
+          "cum_claims": 373,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 1,
+          "no_lie_rank": 1,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 4,
+          "hard_sat_status": "unsat",
+          "hard_sat_top1_correct": false
+        }
+      ]
+    },
+    "hound_excl_victim": {
+      "n_suspects": 6,
+      "suspects": [
+        "Jack Stapleton",
+        "John Barrymore",
+        "Selden",
+        "Dr. James Mortimer",
+        "Laura Lyons",
+        "Mr. Frankland"
+      ],
+      "ground_truth": "Jack Stapleton",
+      "n_chapters": 15,
+      "summary": {
+        "softbus_rank": {
+          "final_rank": 1,
+          "mrr_all": 0.5056,
+          "mrr_second_half": 0.625,
+          "chapters_at_rank1": 2
+        },
+        "no_recency_rank": {
+          "final_rank": 2,
+          "mrr_all": 0.4389,
+          "mrr_second_half": 0.5,
+          "chapters_at_rank1": 0
+        },
+        "no_lie_rank": {
+          "final_rank": 1,
+          "mrr_all": 0.4722,
+          "mrr_second_half": 0.5625,
+          "chapters_at_rank1": 1
+        },
+        "mention_freq_rank": {
+          "final_rank": 1,
+          "mrr_all": 0.4667,
+          "mrr_second_half": 0.5,
+          "chapters_at_rank1": 1
+        },
+        "hard_sat_rank_by_contrad": {
+          "final_rank": 5,
+          "mrr_all": 0.3,
+          "mrr_second_half": 0.2,
+          "chapters_at_rank1": 0
+        },
+        "hard_sat_unsat_chapters": 0,
+        "hard_sat_tie_chapters": 0
+      },
+      "trajectory": [
+        {
+          "chapter": 1,
+          "cum_claims": 5,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 2,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 2,
+          "cum_claims": 17,
+          "ref_summary_rank": 3,
+          "softbus_rank": 3,
+          "no_recency_rank": 3,
+          "no_lie_rank": 3,
+          "mention_freq_rank": 3,
+          "hard_sat_rank_by_contrad": 2,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 3,
+          "cum_claims": 26,
+          "ref_summary_rank": 3,
+          "softbus_rank": 3,
+          "no_recency_rank": 3,
+          "no_lie_rank": 3,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 2,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 4,
+          "cum_claims": 36,
+          "ref_summary_rank": 3,
+          "softbus_rank": 3,
+          "no_recency_rank": 3,
+          "no_lie_rank": 3,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 2,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 5,
+          "cum_claims": 43,
+          "ref_summary_rank": 3,
+          "softbus_rank": 3,
+          "no_recency_rank": 3,
+          "no_lie_rank": 3,
+          "mention_freq_rank": 3,
+          "hard_sat_rank_by_contrad": 2,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 6,
+          "cum_claims": 55,
+          "ref_summary_rank": 4,
+          "softbus_rank": 4,
+          "no_recency_rank": 4,
+          "no_lie_rank": 4,
+          "mention_freq_rank": 3,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 7,
+          "cum_claims": 73,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 8,
+          "cum_claims": 85,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 9,
+          "cum_claims": 103,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 3,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 10,
+          "cum_claims": 126,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 3,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_tie",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 11,
+          "cum_claims": 140,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 3,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 12,
+          "cum_claims": 155,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 13,
+          "cum_claims": 167,
+          "ref_summary_rank": 2,
+          "softbus_rank": 2,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 14,
+          "cum_claims": 175,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 2,
+          "no_lie_rank": 2,
+          "mention_freq_rank": 2,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": false
+        },
+        {
+          "chapter": 15,
+          "cum_claims": 195,
+          "ref_summary_rank": 1,
+          "softbus_rank": 1,
+          "no_recency_rank": 2,
+          "no_lie_rank": 1,
+          "mention_freq_rank": 1,
+          "hard_sat_rank_by_contrad": 5,
+          "hard_sat_status": "sat_unique",
+          "hard_sat_top1_correct": false
+        }
+      ]
+    }
+  }
+}
