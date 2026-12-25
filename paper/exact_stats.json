@@ -9514,5 +9514,595 @@
       }
     },
     "total_elapsed_s": 1920.1
+  },
+  "gate8_styles_local_fact_audit": {
+    "model": "Qwen3-1.7B",
+    "residual_original_leaks": {
+      "Inglethorp": 0,
+      "Cavendish": 0,
+      "Poirot": 0,
+      "Hastings": 0,
+      "Bauerstein": 0,
+      "Styles": 0,
+      "Agatha Christie": 0
+    },
+    "local_fact_null_shifts": {
+      "means": -5.375,
+      "motive": -6.125,
+      "opp": -0.875
+    },
+    "name_prior_excess_global": {
+      "orig": {
+        "Alfred Inglethorp": {
+          "means": -1.75,
+          "motive": -0.625,
+          "opp": 3.625
+        },
+        "John Cavendish": {
+          "means": -2.125,
+          "motive": 0.25,
+          "opp": 1.375
+        },
+        "Mary Cavendish": {
+          "means": -3.25,
+          "motive": 0.125,
+          "opp": 0.0
+        },
+        "Lawrence Cavendish": {
+          "means": -0.875,
+          "motive": -0.75,
+          "opp": 1.625
+        },
+        "Evelyn Howard": {
+          "means": 0.125,
+          "motive": 0.375,
+          "opp": 0.0
+        },
+        "Cynthia Murdoch": {
+          "means": -2.875,
+          "motive": -0.125,
+          "opp": -0.375
+        },
+        "Dr. Bauerstein": {
+          "means": -2.0,
+          "motive": -0.625,
+          "opp": 0.5
+        }
+      },
+      "anon": {
+        "Martin Halvorsen": {
+          "means": -4.375,
+          "motive": -0.75,
+          "opp": 2.0
+        },
+        "Arthur Bell": {
+          "means": 0.75,
+          "motive": 0.125,
+          "opp": 0.5
+        },
+        "Clara Bell": {
+          "means": -1.625,
+          "motive": -0.125,
+          "opp": -0.375
+        },
+        "Philip Bell": {
+          "means": -3.75,
+          "motive": -0.625,
+          "opp": -0.375
+        },
+        "Beatrice Shaw": {
+          "means": -2.875,
+          "motive": -0.125,
+          "opp": -0.75
+        },
+        "Nora Grant": {
+          "means": -3.625,
+          "motive": -0.625,
+          "opp": -0.75
+        },
+        "Dr. Lindholm": {
+          "means": -1.0,
+          "motive": -0.5,
+          "opp": 1.375
+        }
+      }
+    },
+    "name_prior_excess_local": {
+      "anon": {
+        "Martin Halvorsen": {
+          "means": 1.125,
+          "motive": 1.75,
+          "opp": -3.0
+        },
+        "Arthur Bell": {
+          "means": 0.75,
+          "motive": 0.3125,
+          "opp": -2.875
+        },
+        "Clara Bell": {
+          "means": 0.8125,
+          "motive": 0.0625,
+          "opp": -2.375
+        },
+        "Philip Bell": {
+          "means": 0.5,
+          "motive": 0.3125,
+          "opp": -3.375
+        },
+        "Beatrice Shaw": {
+          "means": 0.5,
+          "motive": -0.25,
+          "opp": -2.375
+        },
+        "Nora Grant": {
+          "means": 0.5,
+          "motive": -0.0625,
+          "opp": -2.25
+        },
+        "Dr. Lindholm": {
+          "means": 0.4375,
+          "motive": 1.625,
+          "opp": -3.875
+        }
+      }
+    },
+    "styles_orig_global": {
+      "softbus_rank": {
+        "final_rank": 1,
+        "mrr_all": 0.6564,
+        "mrr_second_half": 0.9286,
+        "chapters_at_rank1": 6
+      },
+      "no_recency_rank": {
+        "final_rank": 1,
+        "mrr_all": 0.6051,
+        "mrr_second_half": 0.8571,
+        "chapters_at_rank1": 5
+      },
+      "no_lie_rank": {
+        "final_rank": 1,
+        "mrr_all": 0.6308,
+        "mrr_second_half": 0.8571,
+        "chapters_at_rank1": 5
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 4,
+        "mrr_all": 0.5885,
+        "mrr_second_half": 0.2357,
+        "chapters_at_rank1": 6
+      },
+      "hard_sat_unsat_chapters": 9,
+      "n_claims": 373,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.7628,
+        "innocent_means": 0.7013,
+        "culprit_motive": 0.9998,
+        "innocent_motive": 0.9606,
+        "culprit_opp": 0.8448,
+        "innocent_opp": 0.7548
+      },
+      "softbus_rank_curve": [
+        4,
+        4,
+        5,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "styles_orig_name_centered": {
+      "softbus_rank": {
+        "final_rank": 3,
+        "mrr_all": 0.3551,
+        "mrr_second_half": 0.381,
+        "chapters_at_rank1": 0
+      },
+      "no_recency_rank": {
+        "final_rank": 4,
+        "mrr_all": 0.3269,
+        "mrr_second_half": 0.3452,
+        "chapters_at_rank1": 0
+      },
+      "no_lie_rank": {
+        "final_rank": 4,
+        "mrr_all": 0.359,
+        "mrr_second_half": 0.381,
+        "chapters_at_rank1": 0
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 6,
+        "mrr_all": 0.4474,
+        "mrr_second_half": 0.1881,
+        "chapters_at_rank1": 4
+      },
+      "hard_sat_unsat_chapters": 5,
+      "n_claims": 373,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.8361,
+        "innocent_means": 0.7901,
+        "culprit_motive": 0.9999,
+        "innocent_motive": 0.9617,
+        "culprit_opp": 0.7677,
+        "innocent_opp": 0.7402
+      },
+      "softbus_rank_curve": [
+        4,
+        4,
+        5,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        4,
+        3
+      ]
+    },
+    "styles_anon_global": {
+      "softbus_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1641,
+        "mrr_second_half": 0.1592,
+        "chapters_at_rank1": 0
+      },
+      "no_recency_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1597,
+        "mrr_second_half": 0.1544,
+        "chapters_at_rank1": 0
+      },
+      "no_lie_rank": {
+        "final_rank": 6,
+        "mrr_all": 0.1837,
+        "mrr_second_half": 0.1694,
+        "chapters_at_rank1": 0
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.152,
+        "mrr_second_half": 0.1429,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 12,
+      "n_claims": 370,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.5621,
+        "innocent_means": 0.6896,
+        "culprit_motive": 0.9769,
+        "innocent_motive": 0.9147,
+        "culprit_opp": 0.8045,
+        "innocent_opp": 0.7159
+      },
+      "softbus_rank_curve": [
+        6,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        7,
+        5,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    "styles_anon_name_centered": {
+      "softbus_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.6372,
+        "mrr_second_half": 0.7143,
+        "chapters_at_rank1": 5
+      },
+      "no_recency_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.5474,
+        "mrr_second_half": 0.6429,
+        "chapters_at_rank1": 3
+      },
+      "no_lie_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.7179,
+        "mrr_second_half": 0.8571,
+        "chapters_at_rank1": 7
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 6,
+        "mrr_all": 0.2526,
+        "mrr_second_half": 0.1714,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 5,
+      "n_claims": 370,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.8291,
+        "innocent_means": 0.775,
+        "culprit_motive": 0.9838,
+        "innocent_motive": 0.9182,
+        "culprit_opp": 0.7618,
+        "innocent_opp": 0.7156
+      },
+      "softbus_rank_curve": [
+        4,
+        3,
+        5,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "styles_anon_global_no_edges": {
+      "softbus_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1641,
+        "mrr_second_half": 0.1592,
+        "chapters_at_rank1": 0
+      },
+      "no_recency_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1597,
+        "mrr_second_half": 0.1544,
+        "chapters_at_rank1": 0
+      },
+      "no_lie_rank": {
+        "final_rank": 6,
+        "mrr_all": 0.1837,
+        "mrr_second_half": 0.1694,
+        "chapters_at_rank1": 0
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.152,
+        "mrr_second_half": 0.1429,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 12,
+      "n_claims": 370,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.5621,
+        "innocent_means": 0.6896,
+        "culprit_motive": 0.9769,
+        "innocent_motive": 0.9147,
+        "culprit_opp": 0.8045,
+        "innocent_opp": 0.7159
+      },
+      "softbus_rank_curve": [
+        6,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        7,
+        5,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    "styles_anon_local_fact": {
+      "softbus_rank": {
+        "final_rank": 3,
+        "mrr_all": 0.5705,
+        "mrr_second_half": 0.6905,
+        "chapters_at_rank1": 4
+      },
+      "no_recency_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.5833,
+        "mrr_second_half": 0.7143,
+        "chapters_at_rank1": 4
+      },
+      "no_lie_rank": {
+        "final_rank": 3,
+        "mrr_all": 0.6218,
+        "mrr_second_half": 0.6905,
+        "chapters_at_rank1": 5
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1604,
+        "mrr_second_half": 0.1429,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 0,
+      "n_claims": 370,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.3624,
+        "innocent_means": 0.2224,
+        "culprit_motive": 0.2743,
+        "innocent_motive": 0.2086,
+        "culprit_opp": 0.2581,
+        "innocent_opp": 0.3484
+      },
+      "softbus_rank_curve": [
+        4,
+        3,
+        6,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "styles_anon_local_fact_name_centered": {
+      "softbus_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.8333,
+        "mrr_second_half": 0.8571,
+        "chapters_at_rank1": 9
+      },
+      "no_recency_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.8718,
+        "mrr_second_half": 0.8571,
+        "chapters_at_rank1": 10
+      },
+      "no_lie_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.8333,
+        "mrr_second_half": 0.8571,
+        "chapters_at_rank1": 9
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1692,
+        "mrr_second_half": 0.1429,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 0,
+      "n_claims": 370,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.3184,
+        "innocent_means": 0.2093,
+        "culprit_motive": 0.2458,
+        "innocent_motive": 0.205,
+        "culprit_opp": 0.4556,
+        "innocent_opp": 0.4482
+      },
+      "softbus_rank_curve": [
+        3,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "styles_anon_local_fact_with_edges": {
+      "softbus_rank": {
+        "final_rank": 3,
+        "mrr_all": 0.5705,
+        "mrr_second_half": 0.6905,
+        "chapters_at_rank1": 4
+      },
+      "no_recency_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.5833,
+        "mrr_second_half": 0.7143,
+        "chapters_at_rank1": 4
+      },
+      "no_lie_rank": {
+        "final_rank": 3,
+        "mrr_all": 0.6218,
+        "mrr_second_half": 0.6905,
+        "chapters_at_rank1": 5
+      },
+      "mention_freq_rank": {
+        "final_rank": 2,
+        "mrr_all": 0.443,
+        "mrr_second_half": 0.5714,
+        "chapters_at_rank1": 1
+      },
+      "hard_sat_rank": {
+        "final_rank": 7,
+        "mrr_all": 0.1604,
+        "mrr_second_half": 0.1429,
+        "chapters_at_rank1": 0
+      },
+      "hard_sat_unsat_chapters": 0,
+      "n_claims": 370,
+      "mean_posteriors_pT": {
+        "culprit_means": 0.3624,
+        "innocent_means": 0.2224,
+        "culprit_motive": 0.2743,
+        "innocent_motive": 0.2086,
+        "culprit_opp": 0.2581,
+        "innocent_opp": 0.3484
+      },
+      "softbus_rank_curve": [
+        4,
+        3,
+        6,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "extract_elapsed_s": 239.7,
+    "total_elapsed_s": 254.1
   }
 }

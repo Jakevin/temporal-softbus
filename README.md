@@ -17,7 +17,7 @@
 
 - **Zero-Server Live Demo (English default, `?lang=zh` Traditional Chinese):** https://temporal-softbus-demo.pages.dev/
 - **Free Google Colab T4 Notebook (custom multi-scene stories, novel hot-swap, team allocation):** [notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb](https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb)
-- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_5_preprint.pdf`](paper/TemporalSoftBus_v6_5_preprint.pdf) · latest v6.5; v5 draft DOI reserved)
+- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_6_preprint.pdf`](paper/TemporalSoftBus_v6_6_preprint.pdf) · latest v6.6; v5 draft DOI reserved)
 - **All 5 Exported FP16 Cartridges (`5.031 MiB`):** [`cartridges/`](cartridges/manifest.json) &nbsp;|&nbsp; **Real Bit-Packed 2-Bit Cartridges (`753.16 KiB`, `6.84×` lossless):** [`cartridges_q2/`](cartridges_q2/manifest.json)
 - **Contamination-Free Benchmarks:** [`data/clean_whodunit_8x12.json`](data/clean_whodunit_8x12.json) &nbsp;|&nbsp; [`data/auto_logic_60.json`](data/auto_logic_60.json) (`AutoLogic-Noisy-60`)
 - **Unified Soft-Factor Graph DSL (`Auto-SoftBus`):** [`temporal_softbus/auto_graph.py`](temporal_softbus/auto_graph.py) (stdlib-only universal min-plus solver, zero task-specific code)
@@ -49,6 +49,9 @@
   - **Exact Shared-Prefix KV-Cache compile speedup (`Qwen3-1.7B`):** **`2.12×` `OP`** (`2,043 → 965 ms`), **`2.13×` `MM`** (`5,457 → 2,566 ms`), **`5.39×` `TA`** (`3,905 → 725 ms`), `median Δp <= 4e-5`, `98.4–99.1%` argmax parity.
   - **Structural prior boundary:** At `n_train = 16`, 2-bit `OP Hybrid` leads No-Graph+Soft-IR **`66.7% vs. 42.2% (+24.5 pp)`** and role-conditioned `TA` leads **`66.7% vs. 44.1% (+22.6 pp)`**; on variable-scale OOD, factor graphs lead fixed-arity ceilings by **`+35.4 pp`** (`TA P=6, H=6`: `87.5% vs. 52.1%`) and **`+29.2 pp`** (`MM S=6`: `60.5% vs. 31.3%`).
 
+- **Gate 8 (`v6.6`) — *Styles* Pretraining Memorization, Name-Prior Centering & Strict Local-Fact Prompt Audit (Appendix C, Table 10):**
+  - Subtracting zero-story per-suspect name-only priors drops **Original *Styles*** from `MRR₂ = 0.929 (#1)` to **`0.381 (#3)`** (removing a `+3.63` nat `Opportunity` prior on *Alfred*) while rescuing **Anonymized *Styles*** from `0.159 (#7)` to **`0.714 (#2)`** (removing a `−4.38` nat `Means` skew against *Martin*).
+  - **Strict literal-fact prompting** (zero oracle coreference, zero rolling context) collapses innocent false-positive saturation (`Means` `0.690 → 0.222`, `Motive` `0.915 → 0.209`, `Hard-SAT` UNSAT `12 → 0`) and recovers **`MRR₂ = 0.691 (#3)`** — and **`0.857 (#2, 9/13 ch. at #1)`** with name-prior centering (plateauing at `#2–#3` without cross-scene coreference).
 - **Gate 7 (`v6.5`) — Auto-Compiled Soft-Factor Graphs (`Auto-SoftBus`), Official BBH-250 & Uniform `CoT-512`:**
   - Replaces per-task solver code beyond selecting one of **5 reusable IR families** (`temporal_epistemic`, `whodunit_mmo`, `auto_dsl`/`auto_requires`, `kleene3_conjunction`, `permutation_order`) inside one stdlib-only universal min-plus solver (`temporal_softbus/auto_graph.py`, `< 1e-12` parity with all legacy solvers).
   - **Official External `BBH logical_deduction_five_objects` (`n=250`, zero subsampling, SHA-256 `d2df3139...fa8f`):** `Qwen3-1.7B` **`54.0%`** vs. Direct `38.8%` (`p=0.0006`), HardSAT `45.6%` (`40%U`, `p=0.0008`), CoT-512 `52.8%` (`p=0.8482`, `2.42×` faster); `Llama-3.2-3B` **`58.0%`** vs. Direct `40.4%` (`p<10⁻⁴`), HardSAT `50.8%` (`18%U`, `19–1`, `p<10⁻⁴`), **CoT-512 `45.2%` (`p=0.0027`)**.
@@ -113,7 +116,7 @@ temporal-softbus/
 ├── tests/                # 22 pytest checks (11 solver, 5 quant2bit incl. Q2 manifest, 5 auto_graph, 1 shape/load)
 ├── repro/                # Portable MLX reproduction scripts (v2–v7) + build_demo_bundle.py + plot_v6_5_figures.py
 ├── data/                 # ToMi (200), BBH-250 (official), FOLIO (204), CleanWhodunit-8x12, AutoLogic-Noisy-60, gate0–gate7 JSONs
-└── paper/                # TemporalSoftBus_v6_5_preprint.pdf, exact_stats.json, figures/ (fig1–fig7)
+└── paper/                # TemporalSoftBus_v6_6_preprint.pdf, exact_stats.json, figures/ (fig1–fig7)
 ```
 
 *Note: Live MLX ↔ PyTorch parity (`tests/test_torch_mlx_parity.py --dump-mlx` / `--compare-mlx`) requires an Apple Silicon MLX environment and runs via CLI; default `pytest -q tests/` verifies pure-PyTorch shapes, committed `cartridges_q2/` SHA-256 integrity, exact `auto_graph` parity, and all solvers with zero MLX dependency.*

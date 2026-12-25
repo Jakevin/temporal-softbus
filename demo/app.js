@@ -883,11 +883,11 @@
     // Honest limitations
     const lims = LANG === "zh" ? [
       ["卡匣增益範圍（M3）", "學得 ~1.0 MB 卡匣相對特徵對齊的 No-Graph+Soft-IR 對照組，優勢明確集中於時序 OP（+22.4 pp）；MM 為打平，TA 則由 ChoiceMLP+Soft-IR 領先。"],
-      ["古典小說記憶污染", "將 Styles 全部人名與地名匿名化後，SoftBus MRR₂ 由 0.929 崩跌至 0.159（#1→#7），直接揭露預訓練語料對經典偵探文本之記憶。"],
+      ["古典小說記憶污染與局部事實審計", "將 Styles 全部人名地名匿名化後，MRR₂ 由 0.929 崩跌至 0.159（#1→#7）。附錄 Table 10 進一步證實：扣除 Name-Only 先驗使原版降至 0.381（#3）、匿名版救回 0.714（#2）；改用嚴格局部事實 Prompt（零共指）可恢復至 0.691（#3），再加先驗扣除達 0.857（#2，9/13 章 #1）。"],
       ["MM 與 CoT-1024 打平", "在 MuSR Murder Mysteries 上，SoftBus-Cal（60.3%）與 CoT-1024（56.8%）並無統計顯著差異（p_cl=0.383），核心貢獻在速度與結構唯一性。"],
     ] : [
       ["Cartridge Gain Scope (M3)", "Against feature-matched No-Graph+Soft-IR controls, learned ~1.0 MB cartridges excel specifically on temporal OP (+22.4 pp), while remaining at parity on MM and behind ChoiceMLP+Soft-IR on TA."],
-      ["Novel Memorization Audit", "100% entity-anonymizing Styles collapses culprit MRR₂ from 0.929 to 0.159 (#1→#7), directly exposing pretraining memorization in classic detective texts."],
+      ["Novel Memorization & Local-Fact Audit", "Entity-anonymizing Styles collapses culprit MRR₂ from 0.929 (#1) to 0.159 (#7). Appendix Table 10 further shows zero-story name-prior centering drops Original to 0.381 (#3) and lifts Anonymized to 0.714 (#2); strict literal-fact prompting (zero coref.) recovers 0.691 (#3), and 0.857 (#2, 9/13 ch. at #1) with name-prior centering."],
       ["MM Parity vs. CoT-1024", "On MuSR Murder Mysteries, SoftBus-Cal (60.3%) matches CoT-1024 (56.8%, p_cl=0.383) without claiming statistical dominance; the main win is exact uniqueness and sub-ms online solve."],
     ];
     document.getElementById("limitationsGrid").innerHTML = lims.map((x) => `
