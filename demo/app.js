@@ -810,12 +810,17 @@
       const ag = bm.gate7.auto_graph;
       const ext = bm.gate7.auto_graph_external;
       const v63 = bm.gate7.ta234_and_bbh150;
+      const b250 = bm.gate7.bbh250_official;
       const c512 = bm.gate7.cot512_al_folio;
       const rows = [];
+      if (b250) {
+        rows.push(
+          ["Ext. BBH LD-5 n=250 / Qwen3-1.7B", b250.gate7f_ext_bbh_ld5_n250.qwen17b, "v63", b250.gate7f_ext_bbh_ld5_n250.qwen17b.cot_512],
+          ["Ext. BBH LD-5 n=250 / Llama-3.2-3B", b250.gate7f_ext_bbh_ld5_n250.llama3b, "v63", b250.gate7f_ext_bbh_ld5_n250.llama3b.cot_512],
+        );
+      }
       if (v63) {
         rows.push(
-          ["Ext. BBH LD-5 n=150 / Qwen3-1.7B", v63.gate7f_ext_bbh_ld5_n150.qwen17b, "v63", v63.gate7f_ext_bbh_ld5_n150.qwen17b.cot_512],
-          ["Ext. BBH LD-5 n=150 / Llama-3.2-3B", v63.gate7f_ext_bbh_ld5_n150.llama3b, "v63", v63.gate7f_ext_bbh_ld5_n150.llama3b.cot_512],
           ["Held-Out MuSR TA n=234 / Qwen3-1.7B", v63.gate7d_full_musr_ta_n234.qwen17b, "v63", v63.gate7d_full_musr_ta_n234.qwen17b.cot_512],
           ["Held-Out MuSR TA n=234 / Llama-3.2-3B", v63.gate7d_full_musr_ta_n234.llama3b, "v63", v63.gate7d_full_musr_ta_n234.llama3b.cot_512],
         );
@@ -838,25 +843,26 @@
           ? r.auto_softbus.mcnemar_vs_auto_hardsat_unanimity.p_two_sided
           : r.auto_softbus.mcnemar_vs_auto_hardsat.p_two_sided;
         const pStr = pmc < 0.0001 ? "<10⁻⁴" : pmc.toFixed(4);
-        const cotStr = cotObj ? `${(100 * cotObj.accuracy).toFixed(1)}%` : "—";
-        const hardAcc = isFolio ? r.auto_hardsat_unanimity.accuracy : r.auto_hardsat.accuracy;
+        const fmtAcc = (e) => `${(100 * e.correct / r.n).toFixed(1)}%`;
+        const cotStr = cotObj ? fmtAcc(cotObj) : "—";
+        const hardObj = isFolio ? r.auto_hardsat_unanimity : r.auto_hardsat;
         const cl = kind === "v63"
           ? r.mean_clauses.toFixed(1)
           : (isFolio ? r.mean_checks_per_item.toFixed(1) : r.mean_factors_per_item.toFixed(1));
         return `<tr>
           <td><strong>${esc(lbl)}</strong></td>
-          <td class="mono">${(100 * r.strict_json_rate).toFixed(0)}/${(100 * r.json_valid_rate).toFixed(0)}%</td>
+          <td class="mono">${(100 * r.strict_json_count / r.n).toFixed(0)}/${(100 * r.json_valid_count / r.n).toFixed(0)}%</td>
           <td class="mono">${cl}</td>
-          <td class="mono">${(100 * r.direct.accuracy).toFixed(1)}%</td>
+          <td class="mono">${fmtAcc(r.direct)}</td>
           <td class="mono">${cotStr}</td>
-          <td class="mono">${(100 * hardAcc).toFixed(1)}% (${(100 * r.auto_hard_unsat_rate).toFixed(0)}%U)</td>
-          <td class="mono"><strong>${(100 * r.auto_softbus.accuracy).toFixed(1)}%</strong></td>
+          <td class="mono">${fmtAcc(hardObj)} (${(100 * r.auto_hard_unsat_count / r.n).toFixed(0)}%U)</td>
+          <td class="mono"><strong>${fmtAcc(r.auto_softbus)}</strong></td>
           <td class="mono">${pStr}</td>
         </tr>`;
       }).join("");
       document.getElementById("g7DiagNote").textContent = LANG === "zh"
-        ? "全部基準統一採用 CoT-512（截斷率：BBH 0.7%/0.0%、TA 0.0%/0.0%、FOLIO 0.0%/8.8%、AL 0.0%/0.0%）。外部 BBH（固定間距 3i 抽 150/500 題）顯著勝過 Direct 與 Auto-HardSAT（p<10⁻⁴），對 CoT-512 無統計顯著差異（p=0.4500/0.0559）。同切片對照：3B TA 自動圖 63.3% vs. 手工圖 75.0%（n=60，−11.7 pp；全量 n=234 為 61.5%）。*FOLIO 3B 因 δ_AB=−2.32 出現 95.6% True 塌縮。"
-        : "Uniform CoT-512 across all tasks (trunc. 1.7B/3B: BBH 0.7%/0.0%, TA 0.0%/0.0%, FOLIO 0.0%/8.8%, AL 0.0%/0.0%). On external BBH (stride 3i, 150/500), Auto-SoftBus significantly beats Direct and HardSAT (p<10⁻⁴; non-sig vs. CoT-512, p=0.4500/0.0559). Matched n=60 slice: 3B TA Auto 63.3% vs. Hand-Crafted 75.0% (−11.7 pp; full n=234 Auto = 61.5%). *FOLIO 3B: 95.6% True collapse (δ_AB=−2.32 nats).";
+        ? "全部基準統一採用 CoT-512（截斷率：BBH-250 0.0%/1.6%、TA 0.0%/0.0%、FOLIO 0.0%/8.8%、AL 0.0%/0.0%）；所有百分比皆由整數正確題數單次四捨五入（100×correct/n）。官方完整 BBH-250 上，3B 同時顯著勝過 Direct、Auto-HardSAT（p<10⁻⁴）與 CoT-512（p=0.0027）；1.7B 顯著勝過 Direct 與 HardSAT（p≤0.0008），並以 2.42× 速度打平 CoT-512。同切片對照（16..75）：3B TA 63.3% vs 75.0%、1.7B MM 50.0% vs 63.3%、3B MM 56.7% vs 53.3%。*FOLIO 3B 因 δ_AB=−2.32 出現 95.6% True 塌縮。"
+        : "Uniform CoT-512 across all tasks (trunc. 1.7B/3B: BBH-250 0.0%/1.6%, TA 0.0%/0.0%, FOLIO 0.0%/8.8%, AL 0.0%/0.0%); all percentages are single-rounded from exact counts (100×correct/n). On official full BBH-250, 3B significantly beats Direct, HardSAT (p<10⁻⁴), and CoT-512 (p=0.0027); 1.7B beats Direct and HardSAT (p≤0.0008) while matching CoT-512 2.42× faster. Matched n=60 slices (16..75): 3B TA 63.3% vs 75.0%, 1.7B MM 50.0% vs 63.3%, 3B MM 56.7% vs 53.3%. *FOLIO 3B: 95.6% True collapse (δ_AB=−2.32 nats).";
     }
 
     // Manifest & Parity
