@@ -17,7 +17,7 @@
 
 - **Zero-Server Live Demo (English default, `?lang=zh` Traditional Chinese):** https://temporal-softbus-demo.pages.dev/
 - **Free Google Colab T4 Notebook (custom multi-scene stories, novel hot-swap, team allocation):** [notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb](https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb)
-- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_6_preprint.pdf`](paper/TemporalSoftBus_v6_6_preprint.pdf) · latest v6.6; v5 draft DOI reserved)
+- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_7_preprint.pdf`](paper/TemporalSoftBus_v6_7_preprint.pdf) · latest v6.7; v5 draft DOI reserved)
 - **All 5 Exported FP16 Cartridges (`5.031 MiB`):** [`cartridges/`](cartridges/manifest.json) &nbsp;|&nbsp; **Real Bit-Packed 2-Bit Cartridges (`753.16 KiB`, `6.84×` lossless):** [`cartridges_q2/`](cartridges_q2/manifest.json)
 - **Contamination-Free Benchmarks:** [`data/clean_whodunit_8x12.json`](data/clean_whodunit_8x12.json) &nbsp;|&nbsp; [`data/auto_logic_60.json`](data/auto_logic_60.json) (`AutoLogic-Noisy-60`)
 - **Unified Soft-Factor Graph DSL (`Auto-SoftBus`):** [`temporal_softbus/auto_graph.py`](temporal_softbus/auto_graph.py) (stdlib-only universal min-plus solver, zero task-specific code)
@@ -39,7 +39,7 @@
 - **Cross-Backbone Scaling (`OP n=120`, 30 story clusters):**
   - Zero-tuning `Llama-3.2-3B-4bit + SoftBus-Def`: **`68.3%`** (`82/120`), outperforming `Qwen3.8-27B-8bit Direct` (**`55.8%`**, `67/120`, `+12.5 pp`, `p_cl = 0.0156`).
 - **3-Seed Differentiable `~1.0 MB` FP16 Cartridges vs. Feature-Matched `No-Graph + Soft-IR` Controls:**
-  - Gains concentrate specifically on temporal **`OP`** (`67.6%` Hybrid vs. `45.2%` `SeqConv+Soft-IR` and `52.1%` `SoftIR-Only`, `p_cl < 0.0002`); candidly at parity on **`MM`** (`57.9%` vs. `56.4%`) and below on **`TA`** (`67.2%` vs. `73.6%` `ChoiceMLP+Soft-IR`).
+  - Gains concentrate specifically on temporal **`OP`** (`67.7%` Hybrid vs. `45.6%` `SeqConv+Soft-IR` and `52.7%` `SoftIR-Only`, `p_cl < 0.0002`); candidly at parity on **`MM`** (`58.0%` vs. `56.9%`) and below on **`TA`** (`68.0%` vs. `73.3%` `ChoiceMLP+Soft-IR`).
 - **Full-Length Novel Hot-Swap, Anonymization Decomposition & `CleanWhodunit-8×12`:**
   - Compresses 56K–59K words into `275–385 KB` causal chapter cartridges (*Styles* Orig `MRR₂ = 0.929`, *Hound* `MRR₂ = 0.625`).
   - **100% Entity-Anonymizing *Styles*** drops `MRR₂` `0.929 → 0.159` (`#1 → #7`), while adding deterministic coreference + 2-sentence rolling context rescues **`MRR₂ = 0.786` (`#2`)** — decomposing `~81%` window truncation vs. `~19%` residual memorization.
@@ -116,7 +116,7 @@ temporal-softbus/
 ├── tests/                # 22 pytest checks (11 solver, 5 quant2bit incl. Q2 manifest, 5 auto_graph, 1 shape/load)
 ├── repro/                # Portable MLX reproduction scripts (v2–v7) + build_demo_bundle.py + plot_v6_5_figures.py
 ├── data/                 # ToMi (200), BBH-250 (official), FOLIO (204), CleanWhodunit-8x12, AutoLogic-Noisy-60, gate0–gate7 JSONs
-└── paper/                # TemporalSoftBus_v6_6_preprint.pdf, exact_stats.json, figures/ (fig1–fig7)
+└── paper/                # TemporalSoftBus_v6_7_preprint.pdf, exact_stats.json, figures/ (fig1–fig7)
 ```
 
 *Note: Live MLX ↔ PyTorch parity (`tests/test_torch_mlx_parity.py --dump-mlx` / `--compare-mlx`) requires an Apple Silicon MLX environment and runs via CLI; default `pytest -q tests/` verifies pure-PyTorch shapes, committed `cartridges_q2/` SHA-256 integrity, exact `auto_graph` parity, and all solvers with zero MLX dependency.*
