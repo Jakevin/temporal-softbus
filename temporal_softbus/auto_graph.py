@@ -185,6 +185,11 @@ def _unary_cost(f: UnaryEvidenceFactor, val: str, r_val: Optional[str], *, hard_
             if arg == 1 and is_match:
                 return INF
             return 0.0
+        if f.mode == "requires":
+            # Logical requirement H == target => statement holds
+            if arg == 0 and is_match:
+                return INF
+            return 0.0
         # Standard binary (c_0 if val != target, c_1 if val == target)
         if arg == 1:  # T -> target must be True
             return 0.0 if is_match else INF
@@ -196,6 +201,8 @@ def _unary_cost(f: UnaryEvidenceFactor, val: str, r_val: Optional[str], *, hard_
         return w * c1 if val == f.target_value else 0.0
     if f.mode == "refutes_only":
         return w * c0 if val == f.target_value else 0.0
+    if f.mode == "requires":
+        return w * (c1 - c0) if val == f.target_value else 0.0
     return w * (c1 if val == f.target_value else c0)
 
 
@@ -513,6 +520,100 @@ def _solve_general_target_factor_graph(
     )
 
 
+def _solve_kleene3_conjunction(
+    spec: FactorGraphSpec,
+    *,
+    hard_limit: bool,
+    eps: float,
+    tau: float,
+) -> FactorGraphResult:
+    """Tropical Kleene-3 (K3) soft conjunction over decomposed requirement checks.
+
+    Domain is fixed to `["True", "False", "Uncertain"]`.
+      - Soft (`hard_limit=False`):
+          E("True")      = sum_i -log(p_T,i + eps)
+          E("False")     = min_i -log(p_F,i + eps)
+          E("Uncertain") = min_i -log(p_U,i + eps) + sum_i -log(max(1 - p_F,i, 0) + eps)
+      - Hard (`hard_limit=True`):
+          * `hard_mode == "unanimity"` (default, Logic-LM style): each check's argmax
+            forces all other verdicts to INF; disagreement yields status="unsat".
+          * `hard_mode == "kleene3"`: exact hard one-hot K3 truth table (True iff all T,
+            False iff any F, else Uncertain; zero UNSAT).
+    """
+    domain = ["True", "False", "Uncertain"]
+    checks = list(spec.metadata.get("checks", []))
+    hard_mode = str(spec.metadata.get("hard_mode", "unanimity"))
+
+    if not checks:
+        energies = {v: 0.0 for v in domain}
+        return FactorGraphResult(
+            pred_value="Uncertain",
+            pred_idx=2,
+            energies=energies,
+            probs=_softmin_probs(energies, domain, tau),
+            best_assignment={spec.target_var: "Uncertain"},
+            status="ok",
+        )
+
+    if not hard_limit:
+        e_true = sum(-math.log(max(float(c["p_T"]), 0.0) + eps) for c in checks)
+        e_false = min(-math.log(max(float(c["p_F"]), 0.0) + eps) for c in checks)
+        e_unc = min(-math.log(max(float(c["p_U"]), 0.0) + eps) for c in checks) + sum(
+            -math.log(max(1.0 - float(c["p_F"]), 0.0) + eps) for c in checks
+        )
+        energies = {"True": float(e_true), "False": float(e_false), "Uncertain": float(e_unc)}
+        pred_idx = min(range(len(domain)), key=lambda i: energies[domain[i]])
+        winner = domain[pred_idx]
+        return FactorGraphResult(
+            pred_value=winner,
+            pred_idx=pred_idx,
+            energies=energies,
+            probs=_softmin_probs(energies, domain, tau),
+            best_assignment={spec.target_var: winner},
+            status="ok",
+        )
+
+    # Hard mode
+    args = [_hard_argmax_triple(c["p_F"], c["p_T"], c["p_U"]) for c in checks]  # 0=F, 1=T, 2=U
+    if hard_mode == "kleene3":
+        if any(a == 0 for a in args):
+            winner = "False"
+        elif all(a == 1 for a in args):
+            winner = "True"
+        else:
+            winner = "Uncertain"
+        energies = {v: (0.0 if v == winner else INF) for v in domain}
+        pred_idx = domain.index(winner)
+        return FactorGraphResult(
+            pred_value=winner,
+            pred_idx=pred_idx,
+            energies=energies,
+            probs=_softmin_probs(energies, domain, tau),
+            best_assignment={spec.target_var: winner},
+            status="ok",
+        )
+
+    # Logic-LM unanimity hard intersection
+    arg_to_verdict = {1: "True", 0: "False", 2: "Uncertain"}
+    energies = {v: 0.0 for v in domain}
+    for a in args:
+        req_v = arg_to_verdict[a]
+        for v in domain:
+            if v != req_v:
+                energies[v] = INF
+    pred_idx = min(range(len(domain)), key=lambda i: energies[domain[i]])
+    winner = domain[pred_idx]
+    status = "unsat" if all(energies[v] >= INF / 2 for v in domain) else "ok"
+    return FactorGraphResult(
+        pred_value=winner,
+        pred_idx=pred_idx,
+        energies=energies,
+        probs=_softmin_probs(energies, domain, tau),
+        best_assignment={spec.target_var: winner},
+        status=status,
+    )
+
+
 def solve_factor_graph(
     spec: FactorGraphSpec,
     *,
@@ -525,12 +626,15 @@ def solve_factor_graph(
     Automatically dispatches:
       - Exact O(T L^2) Viterbi DP when `transition_factors` are present.
       - Exact factorized reliability-gated minimization for `"whodunit_mmo"` IR.
+      - Tropical Kleene-3 (K3) conjunction for `"kleene3_conjunction"` IR.
       - Exact general target/auxiliary discrete factor-graph solver otherwise.
     """
     if spec.transition_factors:
         return _solve_temporal_chain(spec, hard_limit=hard_limit, eps=eps, tau=tau)
     if spec.metadata.get("ir_family") == "whodunit_mmo":
         return _solve_whodunit_factorized(spec, hard_limit=hard_limit, eps=eps, tau=tau)
+    if spec.metadata.get("ir_family") == "kleene3_conjunction":
+        return _solve_kleene3_conjunction(spec, hard_limit=hard_limit, eps=eps, tau=tau)
     return _solve_general_target_factor_graph(spec, hard_limit=hard_limit, eps=eps, tau=tau)
 
 
@@ -929,4 +1033,69 @@ def build_auto_factor_graph_from_clauses(
         target_var="H_target",
         unary_factors=unary_factors,
         metadata={"ir_family": "auto_dsl", "num_clauses": len(unary_factors)},
+    )
+
+
+def build_requirement_factor_graph(
+    candidates: Sequence[str],
+    grounded_by_cand: Dict[str, Sequence[Dict[str, Any]]],
+) -> FactorGraphSpec:
+    """Compile per-candidate atomic requirements (`H == c => req`) into one `FactorGraphSpec`.
+
+    Uses `mode="requires"`: signed log-odds `c_1 - c_0` in soft mode, and hard `INF`
+    disqualification when any requirement's argmax is `F` (`hard_limit=True`).
+    """
+    cands = list(candidates)
+    unary_factors: List[UnaryEvidenceFactor] = []
+    for cand in cands:
+        for i, req in enumerate(grounded_by_cand.get(cand, [])):
+            unary_factors.append(
+                UnaryEvidenceFactor(
+                    var="H_target",
+                    target_value=cand,
+                    p_F=float(req["p_F"]),
+                    p_T=float(req["p_T"]),
+                    p_U=float(req["p_U"]),
+                    weight=float(req.get("weight", 1.0)),
+                    mode="requires",
+                    polarity="support",
+                    label=str(req.get("statement", f"req_{cand}_{i}"))[:60],
+                )
+            )
+    return FactorGraphSpec(
+        variables=[FactorVar(name="H_target", domain=cands)],
+        target_var="H_target",
+        unary_factors=unary_factors,
+        metadata={"ir_family": "auto_requires", "num_clauses": len(unary_factors)},
+    )
+
+
+def build_kleene3_factor_graph(
+    grounded_checks: Sequence[Dict[str, Any]],
+    *,
+    hard_mode: str = "unanimity",
+) -> FactorGraphSpec:
+    """Compile decomposed sub-claims into a Tropical Kleene-3 (K3) `FactorGraphSpec`.
+
+    Each entry of `grounded_checks` must contain calibrated `(p_F, p_T, p_U)`.
+    `hard_mode` selects `"unanimity"` (Logic-LM-style clause intersection) or
+    `"kleene3"` (exact hard K3 truth table) when `solve_factor_graph(..., hard_limit=True)`.
+    """
+    checks = [
+        {
+            "p_F": float(c["p_F"]),
+            "p_T": float(c["p_T"]),
+            "p_U": float(c["p_U"]),
+            "label": str(c.get("statement", f"chk_{i}"))[:60],
+        }
+        for i, c in enumerate(grounded_checks)
+    ]
+    return FactorGraphSpec(
+        variables=[FactorVar(name="H_verdict", domain=["True", "False", "Uncertain"])],
+        target_var="H_verdict",
+        metadata={
+            "ir_family": "kleene3_conjunction",
+            "checks": checks,
+            "hard_mode": hard_mode,
+        },
     )

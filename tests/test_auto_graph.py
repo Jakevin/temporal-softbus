@@ -15,6 +15,8 @@ from temporal_softbus import (
     SuspectSceneClaim,
     TeamAllocationPotential,
     build_auto_factor_graph_from_clauses,
+    build_kleene3_factor_graph,
+    build_requirement_factor_graph,
     compile_epistemic_to_ir,
     compile_team_allocation_to_ir,
     compile_whodunit_to_ir,
@@ -145,3 +147,76 @@ def test_parse_llm_factor_graph_json_and_rejection() -> None:
     rec, rec_ok = parse_llm_factor_graph_json(trunc, cands)
     assert rec_ok and len(rec) == 2
     assert rec[0]["candidate"] == "Marcus Holt" and rec[1]["candidate"] == "Elena Vance"
+
+
+def test_parse_option_and_folio_candidates() -> None:
+    ta_cands = ["Option A", "Option B", "Option C"]
+    ta_json = json.dumps({"factors": [
+        {"factor_type": "constraint_match", "candidate": "A", "polarity": "support", "statement": "Leo fits acting well."},
+        {"factor_type": "constraint_violation", "candidate": "Option B", "polarity": "exclude", "statement": "Emily dislikes crew."},
+        {"factor_type": "constraint_match", "candidate": "Option C: Acting: Rachel, Crew: Leo and Emily", "polarity": "support", "statement": "Rachel matches acting."},
+    ]})
+    ta_parsed, ta_ok = parse_llm_factor_graph_json(ta_json, ta_cands)
+    assert ta_ok and [x["candidate"] for x in ta_parsed] == ["Option A", "Option B", "Option C"]
+
+    folio_cands = ["True", "False", "Uncertain"]
+    folio_json = json.dumps({"factors": [
+        {"factor_type": "evidence_support", "candidate": "true", "polarity": "support", "statement": "Premises entail conclusion."},
+        {"factor_type": "evidence_exclude", "candidate": "False", "polarity": "exclude", "statement": "No direct contradiction."},
+        {"factor_type": "evidence_support", "candidate": "Uncertain", "polarity": "support", "statement": "Missing link for Bonnie."},
+    ]})
+    f_parsed, f_ok = parse_llm_factor_graph_json(folio_json, folio_cands)
+    assert f_ok and [x["candidate"] for x in f_parsed] == ["True", "False", "Uncertain"]
+
+
+def test_requirement_factor_graph_soft_recovery() -> None:
+    cands = ["Option A", "Option B", "Option C"]
+    grounded = {
+        "Option A": [
+            {"p_F": 0.05, "p_T": 0.90, "p_U": 0.05, "statement": "r1"},
+            {"p_F": 0.05, "p_T": 0.90, "p_U": 0.05, "statement": "r2"},
+            {"p_F": 0.52, "p_T": 0.43, "p_U": 0.05, "statement": "noisy_r3"},
+        ],
+        "Option B": [
+            {"p_F": 0.80, "p_T": 0.10, "p_U": 0.10, "statement": "r1"},
+            {"p_F": 0.10, "p_T": 0.80, "p_U": 0.10, "statement": "r2"},
+            {"p_F": 0.70, "p_T": 0.20, "p_U": 0.10, "statement": "r3"},
+        ],
+        "Option C": [
+            {"p_F": 0.75, "p_T": 0.15, "p_U": 0.10, "statement": "r1"},
+            {"p_F": 0.60, "p_T": 0.25, "p_U": 0.15, "statement": "r2"},
+            {"p_F": 0.10, "p_T": 0.75, "p_U": 0.15, "statement": "r3"},
+        ],
+    }
+    spec = build_requirement_factor_graph(cands, grounded)
+    rs = solve_factor_graph(spec, hard_limit=False)
+    rh = solve_factor_graph(spec, hard_limit=True)
+    assert rs.pred_value == "Option A" and rs.status == "ok"
+    assert rh.status == "unsat"
+
+
+def test_kleene3_truth_table_and_unanimity_unsat() -> None:
+    T = {"p_F": 0.02, "p_T": 0.96, "p_U": 0.02}
+    F = {"p_F": 0.96, "p_T": 0.02, "p_U": 0.02}
+    U = {"p_F": 0.02, "p_T": 0.02, "p_U": 0.96}
+    cases = [
+        ([T, T], "True"),
+        ([T, F], "False"),
+        ([T, U], "Uncertain"),
+        ([F, U], "False"),
+        ([U, U], "Uncertain"),
+    ]
+    for checks, expected in cases:
+        spec_k3 = build_kleene3_factor_graph(checks, hard_mode="kleene3")
+        rh_k3 = solve_factor_graph(spec_k3, hard_limit=True)
+        assert rh_k3.pred_value == expected and rh_k3.status == "ok"
+        rs = solve_factor_graph(spec_k3, hard_limit=False)
+        assert rs.pred_value == expected and rs.status == "ok"
+
+    # Disagreement causes hard unanimity UNSAT while soft K3 remains ok
+    spec_u = build_kleene3_factor_graph([T, F], hard_mode="unanimity")
+    assert solve_factor_graph(spec_u, hard_limit=True).status == "unsat"
+    assert solve_factor_graph(spec_u, hard_limit=False).status == "ok"
+    assert solve_factor_graph(spec_u, hard_limit=False).pred_value == "False"
+
+

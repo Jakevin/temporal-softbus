@@ -9,6 +9,8 @@ from .auto_graph import (
     StateTransitionFactor,
     UnaryEvidenceFactor,
     build_auto_factor_graph_from_clauses,
+    build_kleene3_factor_graph,
+    build_requirement_factor_graph,
     compile_epistemic_to_ir,
     compile_team_allocation_to_ir,
     compile_whodunit_to_ir,
@@ -58,4 +60,6 @@ __all__ = [
     "compile_team_allocation_to_ir",
     "parse_llm_factor_graph_json",
     "build_auto_factor_graph_from_clauses",
+    "build_requirement_factor_graph",
+    "build_kleene3_factor_graph",
 ]

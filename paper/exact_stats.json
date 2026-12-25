@@ -8659,5 +8659,353 @@
       }
     },
     "total_elapsed_s": 1505.3
+  },
+  "gate7_auto_graph_external": {
+    "pilot_n": 0,
+    "folio_source_url": "https://raw.githubusercontent.com/Yale-LILY/FOLIO/main/data/v0.0/folio-validation.jsonl",
+    "folio_sha256": "6922c988ef10987bd6545568ee8e63e897af80994591fa20539767da58f8e3d1",
+    "null_shifts": {
+      "qwen17b": {
+        "ta": [
+          -0.25,
+          0.25,
+          0.0
+        ],
+        "folio": [
+          2.0,
+          -2.0,
+          0.0
+        ]
+      },
+      "llama3b": {
+        "ta": [
+          -1.4922,
+          1.4922,
+          0.0
+        ],
+        "folio": [
+          -2.3203,
+          2.3203,
+          0.0
+        ]
+      }
+    },
+    "gate7d_musr_ta_auto_graph_n60": {
+      "qwen17b": {
+        "n": 60,
+        "json_valid_count": 60,
+        "json_valid_rate": 1.0,
+        "strict_json_count": 60,
+        "strict_json_rate": 1.0,
+        "mean_unique_statements": 10.08,
+        "auto_hard_unsat_count": 13,
+        "auto_hard_unsat_rate": 0.2167,
+        "auto_hard_tie_count": 36,
+        "mean_compile_ms": 2104.6,
+        "mean_total_ms": 3252.1,
+        "direct": {
+          "correct": 24,
+          "accuracy": 0.4,
+          "ci95": [
+            0.2756,
+            0.5346
+          ],
+          "mean_ms": 483.1
+        },
+        "cot": {
+          "correct": 27,
+          "accuracy": 0.45,
+          "ci95": [
+            0.3212,
+            0.5839
+          ],
+          "mean_ms": 1781.4
+        },
+        "auto_hardsat": {
+          "correct": 17,
+          "accuracy": 0.2833,
+          "ci95": [
+            0.1745,
+            0.4144
+          ]
+        },
+        "auto_softbus": {
+          "correct": 29,
+          "accuracy": 0.4833,
+          "ci95": [
+            0.3523,
+            0.6161
+          ],
+          "mcnemar_vs_auto_hardsat": {
+            "b_a_win": 20,
+            "c_b_win": 8,
+            "p_two_sided": 0.03569813817739487
+          },
+          "mcnemar_vs_direct": {
+            "b_a_win": 14,
+            "c_b_win": 9,
+            "p_two_sided": 0.4048728942871094
+          },
+          "mcnemar_vs_cot": {
+            "b_a_win": 16,
+            "c_b_win": 14,
+            "p_two_sided": 0.855535551905632
+          }
+        },
+        "pred_dist_softbus": {
+          "Option A": 18,
+          "Option B": 28,
+          "Option C": 14
+        },
+        "gold_dist": {
+          "Option A": 19,
+          "Option B": 18,
+          "Option C": 23
+        }
+      },
+      "llama3b": {
+        "n": 60,
+        "json_valid_count": 60,
+        "json_valid_rate": 1.0,
+        "strict_json_count": 58,
+        "strict_json_rate": 0.9667,
+        "mean_unique_statements": 13.02,
+        "auto_hard_unsat_count": 14,
+        "auto_hard_unsat_rate": 0.2333,
+        "auto_hard_tie_count": 38,
+        "mean_compile_ms": 1987.5,
+        "mean_total_ms": 3966.6,
+        "direct": {
+          "correct": 24,
+          "accuracy": 0.4,
+          "ci95": [
+            0.2756,
+            0.5346
+          ],
+          "mean_ms": 971.9
+        },
+        "cot": {
+          "correct": 17,
+          "accuracy": 0.2833,
+          "ci95": [
+            0.1745,
+            0.4144
+          ],
+          "mean_ms": 2556.3
+        },
+        "auto_hardsat": {
+          "correct": 18,
+          "accuracy": 0.3,
+          "ci95": [
+            0.1885,
+            0.4321
+          ]
+        },
+        "auto_softbus": {
+          "correct": 38,
+          "accuracy": 0.6333,
+          "ci95": [
+            0.499,
+            0.7541
+          ],
+          "mcnemar_vs_auto_hardsat": {
+            "b_a_win": 24,
+            "c_b_win": 4,
+            "p_two_sided": 0.00017999112606048584
+          },
+          "mcnemar_vs_direct": {
+            "b_a_win": 24,
+            "c_b_win": 10,
+            "p_two_sided": 0.024306510109454393
+          },
+          "mcnemar_vs_cot": {
+            "b_a_win": 27,
+            "c_b_win": 6,
+            "p_two_sided": 0.0003240634687244892
+          }
+        },
+        "pred_dist_softbus": {
+          "Option A": 21,
+          "Option B": 22,
+          "Option C": 17
+        },
+        "gold_dist": {
+          "Option A": 19,
+          "Option B": 18,
+          "Option C": 23
+        }
+      }
+    },
+    "gate7e_folio_val_n204": {
+      "qwen17b": {
+        "n": 204,
+        "json_valid_count": 204,
+        "json_valid_rate": 1.0,
+        "strict_json_count": 202,
+        "strict_json_rate": 0.9902,
+        "mean_checks_per_item": 2.96,
+        "auto_hard_unsat_count": 77,
+        "auto_hard_unsat_rate": 0.3775,
+        "mean_compile_ms": 561.2,
+        "mean_total_ms": 878.6,
+        "direct": {
+          "correct": 86,
+          "accuracy": 0.4216,
+          "ci95": [
+            0.3529,
+            0.4925
+          ],
+          "mean_ms": 137.7
+        },
+        "cot": {
+          "correct": 118,
+          "accuracy": 0.5784,
+          "ci95": [
+            0.5075,
+            0.6471
+          ],
+          "mean_ms": 2436.3
+        },
+        "auto_hardsat_unanimity": {
+          "correct": 88,
+          "accuracy": 0.4314,
+          "ci95": [
+            0.3624,
+            0.5024
+          ]
+        },
+        "auto_hard_k3": {
+          "correct": 79,
+          "accuracy": 0.3873,
+          "ci95": [
+            0.32,
+            0.4578
+          ]
+        },
+        "auto_softbus": {
+          "correct": 77,
+          "accuracy": 0.3775,
+          "ci95": [
+            0.3107,
+            0.4478
+          ],
+          "mcnemar_vs_auto_hardsat_unanimity": {
+            "b_a_win": 24,
+            "c_b_win": 35,
+            "p_two_sided": 0.19252645776146274
+          },
+          "mcnemar_vs_auto_hard_k3": {
+            "b_a_win": 7,
+            "c_b_win": 9,
+            "p_two_sided": 0.803619384765625
+          },
+          "mcnemar_vs_direct": {
+            "b_a_win": 50,
+            "c_b_win": 59,
+            "p_two_sided": 0.4436695012023485
+          },
+          "mcnemar_vs_cot": {
+            "b_a_win": 27,
+            "c_b_win": 68,
+            "p_two_sided": 3.1140616591069675e-05
+          }
+        },
+        "pred_dist_softbus": {
+          "True": 84,
+          "False": 39,
+          "Uncertain": 81
+        },
+        "gold_dist": {
+          "True": 72,
+          "False": 63,
+          "Uncertain": 69
+        }
+      },
+      "llama3b": {
+        "n": 204,
+        "json_valid_count": 204,
+        "json_valid_rate": 1.0,
+        "strict_json_count": 192,
+        "strict_json_rate": 0.9412,
+        "mean_checks_per_item": 3.0,
+        "auto_hard_unsat_count": 2,
+        "auto_hard_unsat_rate": 0.0098,
+        "mean_compile_ms": 441.8,
+        "mean_total_ms": 990.2,
+        "direct": {
+          "correct": 93,
+          "accuracy": 0.4559,
+          "ci95": [
+            0.3862,
+            0.5269
+          ],
+          "mean_ms": 270.2
+        },
+        "cot": {
+          "correct": 89,
+          "accuracy": 0.4363,
+          "ci95": [
+            0.3671,
+            0.5073
+          ],
+          "mean_ms": 1744.5
+        },
+        "auto_hardsat_unanimity": {
+          "correct": 72,
+          "accuracy": 0.3529,
+          "ci95": [
+            0.2875,
+            0.4227
+          ]
+        },
+        "auto_hard_k3": {
+          "correct": 74,
+          "accuracy": 0.3627,
+          "ci95": [
+            0.2968,
+            0.4328
+          ]
+        },
+        "auto_softbus": {
+          "correct": 78,
+          "accuracy": 0.3824,
+          "ci95": [
+            0.3154,
+            0.4528
+          ],
+          "mcnemar_vs_auto_hardsat_unanimity": {
+            "b_a_win": 7,
+            "c_b_win": 1,
+            "p_two_sided": 0.0703125
+          },
+          "mcnemar_vs_auto_hard_k3": {
+            "b_a_win": 5,
+            "c_b_win": 1,
+            "p_two_sided": 0.21875
+          },
+          "mcnemar_vs_direct": {
+            "b_a_win": 22,
+            "c_b_win": 37,
+            "p_two_sided": 0.06744461190078899
+          },
+          "mcnemar_vs_cot": {
+            "b_a_win": 14,
+            "c_b_win": 25,
+            "p_two_sided": 0.10812902140605729
+          }
+        },
+        "pred_dist_softbus": {
+          "True": 195,
+          "False": 0,
+          "Uncertain": 9
+        },
+        "gold_dist": {
+          "True": 72,
+          "False": 63,
+          "Uncertain": 69
+        }
+      }
+    },
+    "total_elapsed_s": 2100.0
   }
 }

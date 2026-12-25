@@ -80,7 +80,7 @@
       thSize: "FP16 MB",
       g6Title: "Gate 6: Lossless 2-Bit Cartridges (<code>753.2 KB</code>, 6.84×) & Shortcomings Closure",
       g7Title: "Gate 7: Auto-Compiled Soft-Factor Graphs (Auto-SoftBus) & Diagnostics",
-      g7Desc: "Zero hand-crafted task solvers: frozen SLMs emit JSON factor clauses grounded with calibrated Soft-IR and solved by one universal min-plus engine.",
+      g7Desc: "When compact frozen SLMs auto-compile noisy graphs without task-specific solvers, soft energy prevents Logic-LM-style UNSAT collapse—beating Direct, CoT, and HardSAT on external MuSR TA (3B: 63.3%) while mapping the multi-hop FOLIO boundary.",
       thBenchModel: "Benchmark / Model",
       g6Desc: "Real bit-packed uint8 weights (148–152 KB each), exact shared-prefix KV compile speedup, and few-shot / variable-scale OOD boundary.",
       limTitle: "Honest Scope & Limitations",
@@ -168,7 +168,7 @@
       thSize: "FP16 MB",
       g6Title: "Gate 6：無損 2-Bit 真實打包卡匣（<code>753.2 KB</code>，6.84×）與短板補強",
       g7Title: "Gate 7：自動編譯軟因子圖（Auto-SoftBus）與瓶頸診斷",
-      g7Desc: "零任務手寫求解器：凍結小模型輸出 JSON 因子子句，經校準 Soft-IR 接地後由單一通用 min-plus 引擎求解。",
+      g7Desc: "無任務專用求解器時，軟能量可避免 Logic-LM 式 UNSAT 崩潰：外部 MuSR TA（3B）以 63.3% 同時顯著擊敗 Direct、CoT 與 Auto-HardSAT，並誠實揭露多跳 FOLIO 邊界。",
       thBenchModel: "基準 / 模型",
       g6Desc: "真實 4 codes/byte uint8 權重（單顆 148–152 KB）、Exact Shared-Prefix KV 編譯加速與少樣本／變動規模邊界。",
       limTitle: "研究邊界與誠實限制",
@@ -808,31 +808,48 @@
     // Gate 7: Auto-Compiled Soft-Factor Graphs (Auto-SoftBus) & Bottleneck Diagnostics
     if (bm.gate7 && bm.gate7.auto_graph) {
       const ag = bm.gate7.auto_graph;
-      const rows = [
-        ["MM n=60 / Qwen3-1.7B", ag.gate7b_musr_mm_auto_graph_n60.qwen17b],
-        ["MM n=60 / Llama-3.2-3B", ag.gate7b_musr_mm_auto_graph_n60.llama3b],
-        ["AutoLogic-Noisy-60 / Qwen3-1.7B", ag.gate7c_autologic_60.qwen17b],
-        ["AutoLogic-Noisy-60 / Llama-3.2-3B", ag.gate7c_autologic_60.llama3b],
-      ];
-      document.querySelector("#g7AutoTable tbody").innerHTML = rows.map(([lbl, r]) => {
-        const pmc = r.auto_softbus.mcnemar_vs_auto_hardsat.p_two_sided;
-        const pStr = pmc < 0.0002 ? pmc.toExponential(1) : pmc.toFixed(4);
+      const ext = bm.gate7.auto_graph_external;
+      const rows = [];
+      if (ext) {
+        rows.push(
+          ["Ext. MuSR TA n=60 / Qwen3-1.7B", ext.gate7d_musr_ta_auto_graph_n60.qwen17b, "ta"],
+          ["Ext. MuSR TA n=60 / Llama-3.2-3B", ext.gate7d_musr_ta_auto_graph_n60.llama3b, "ta"],
+          ["Ext. FOLIO Val n=204 / Qwen3-1.7B", ext.gate7e_folio_val_n204.qwen17b, "folio"],
+          ["Ext. FOLIO Val n=204 / Llama-3.2-3B*", ext.gate7e_folio_val_n204.llama3b, "folio"],
+        );
+      }
+      rows.push(
+        ["MM n=60 / Qwen3-1.7B", ag.gate7b_musr_mm_auto_graph_n60.qwen17b, "std"],
+        ["MM n=60 / Llama-3.2-3B", ag.gate7b_musr_mm_auto_graph_n60.llama3b, "std"],
+        ["AutoLogic-Noisy-60 / Qwen3-1.7B", ag.gate7c_autologic_60.qwen17b, "std"],
+        ["AutoLogic-Noisy-60 / Llama-3.2-3B", ag.gate7c_autologic_60.llama3b, "std"],
+      );
+      document.querySelector("#g7AutoTable tbody").innerHTML = rows.map(([lbl, r, kind]) => {
+        const isFolio = kind === "folio";
+        const pmc = isFolio
+          ? r.auto_softbus.mcnemar_vs_auto_hardsat_unanimity.p_two_sided
+          : r.auto_softbus.mcnemar_vs_auto_hardsat.p_two_sided;
+        const pStr = pmc < 0.0001 ? "<10⁻⁴" : pmc.toFixed(4);
         const cotStr = r.cot ? `${(100 * r.cot.accuracy).toFixed(1)}%` : "—";
+        const hardAcc = isFolio ? r.auto_hardsat_unanimity.accuracy : r.auto_hardsat.accuracy;
+        const cl = kind === "ta"
+          ? r.mean_unique_statements.toFixed(1)
+          : (isFolio ? r.mean_checks_per_item.toFixed(1) : r.mean_factors_per_item.toFixed(1));
         return `<tr>
           <td><strong>${esc(lbl)}</strong></td>
           <td class="mono">${(100 * r.strict_json_rate).toFixed(0)}/${(100 * r.json_valid_rate).toFixed(0)}%</td>
-          <td class="mono">${r.mean_factors_per_item.toFixed(1)}</td>
+          <td class="mono">${cl}</td>
           <td class="mono">${(100 * r.direct.accuracy).toFixed(1)}%</td>
           <td class="mono">${cotStr}</td>
-          <td class="mono">${(100 * r.auto_hardsat.accuracy).toFixed(1)}% (${(100 * r.auto_hard_unsat_rate).toFixed(0)}%U)</td>
+          <td class="mono">${(100 * hardAcc).toFixed(1)}% (${(100 * r.auto_hard_unsat_rate).toFixed(0)}%U)</td>
           <td class="mono"><strong>${(100 * r.auto_softbus.accuracy).toFixed(1)}%</strong></td>
           <td class="mono">${pStr}</td>
         </tr>`;
       }).join("");
       const diag = bm.gate7.provenance_audit.gate7a_bottleneck_diagnostics;
       document.getElementById("g7DiagNote").textContent = LANG === "zh"
-        ? `瓶頸診斷（1.7B → 3B 固定圖）：OP ${diag.op.llama3b_delta_pp > 0 ? "+" : ""}${diag.op.llama3b_delta_pp.toFixed(1)} pp（抽取瓶頸，ToMi 87.5%）；TA ${diag.ta.llama3b_delta_pp > 0 ? "+" : ""}${diag.ta.llama3b_delta_pp.toFixed(1)} pp（混合）；MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp（固定 M/M/O 表達力瓶頸）。改用 Auto-SoftBus 後於 AutoLogic-Noisy-60 較 Auto-HardSAT 暴衝 +25.0 pp（1.7B）與 +36.7 pp（3B）。`
-        : `Bottleneck diagnostics (1.7B → 3B fixed graph): OP +${diag.op.llama3b_delta_pp.toFixed(1)} pp (extraction, ToMi 87.5%); TA +${diag.ta.llama3b_delta_pp.toFixed(1)} pp (mixed); MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp (fixed M/M/O expressivity). Auto-SoftBus beats Auto-HardSAT by +25.0 pp (1.7B) and +36.7 pp (3B) on identical noisy graphs.`;
+        ? `瓶頸診斷（1.7B → 3B 固定圖）：OP +${diag.op.llama3b_delta_pp.toFixed(1)} pp（抽取，ToMi 87.5%）；TA +${diag.ta.llama3b_delta_pp.toFixed(1)} pp（混合）；MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp（固定 M/M/O 表達力）。外部 MuSR TA（3B）Auto-SoftBus 達 63.3%，同時顯著贏過 Direct（p=0.0243）、CoT（p=0.0003）與 Auto-HardSAT（p=0.0002）；*FOLIO 3B 因 δ_AB=−2.32 過度校正出現 95.6% True 塌縮，界定出多跳 FOL 邊界。`
+        : `Bottleneck diagnostics (1.7B → 3B fixed graph): OP +${diag.op.llama3b_delta_pp.toFixed(1)} pp (extraction, ToMi 87.5%); TA +${diag.ta.llama3b_delta_pp.toFixed(1)} pp (mixed); MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp (fixed M/M/O expressivity). External MuSR TA (3B) Auto-SoftBus hits 63.3%, beating Direct (p=0.0243), CoT (p=0.0003), and Auto-HardSAT (p=0.0002). *FOLIO 3B collapsed to 95.6% True (δ_AB=−2.32 nats), marking the multi-hop FOL boundary.`;
     }
 
     // Manifest & Parity
