@@ -1,5 +1,20 @@
 """Temporal SoftBus: Unified Soft-Energy Factor Graphs & Pluggable Cartridges."""
 
+from .auto_graph import (
+    CardinalityFactor,
+    FactorGraphResult,
+    FactorGraphSpec,
+    FactorVar,
+    PairwiseCompatFactor,
+    StateTransitionFactor,
+    UnaryEvidenceFactor,
+    build_auto_factor_graph_from_clauses,
+    compile_epistemic_to_ir,
+    compile_team_allocation_to_ir,
+    compile_whodunit_to_ir,
+    parse_llm_factor_graph_json,
+    solve_factor_graph,
+)
 from .cartridge import (
     ChapterCartridge,
     CharacterEdge,
@@ -30,4 +45,17 @@ __all__ = [
     "solve_team_allocation_soft_energy",
     "hard_sat_team_allocation",
     "hard_sat_whodunit",
+    "FactorVar",
+    "UnaryEvidenceFactor",
+    "StateTransitionFactor",
+    "CardinalityFactor",
+    "PairwiseCompatFactor",
+    "FactorGraphSpec",
+    "FactorGraphResult",
+    "solve_factor_graph",
+    "compile_epistemic_to_ir",
+    "compile_whodunit_to_ir",
+    "compile_team_allocation_to_ir",
+    "parse_llm_factor_graph_json",
+    "build_auto_factor_graph_from_clauses",
 ]

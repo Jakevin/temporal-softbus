@@ -42,7 +42,7 @@ from repro.v2_musr_gate0 import (
     save_json,
 )
 from repro.v2_musr_team_gate1 import extract_ta_item
-from softbus.temporal import (
+from temporal_softbus import (
     SuspectSceneClaim,
     TeamAllocationPotential,
     solve_team_allocation_soft_energy,

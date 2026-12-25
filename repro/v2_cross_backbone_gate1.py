@@ -49,7 +49,7 @@ from repro.v2_musr_gate0 import (
 )
 from repro.v2_musr_gate1 import extract_op_item_dedup
 from repro.v2_musr_team_gate1 import compute_ta_null_shifts, extract_ta_item
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     TeamAllocationPotential,
@@ -59,10 +59,12 @@ from softbus.temporal import (
     solve_team_allocation_soft_energy,
 )
 
-LLAMA3B_PATH = "/Volumes/1Tb/models/mlx-community/Llama-3.2-3B-Instruct-4bit"
-PHI4_PATH = "/Volumes/1Tb/models/mlx-community/Unsloth-Phi-4-4bit"
-LLAMA8B_PATH = "/Volumes/1Tb/models/mlx-community/Hermes-3-Llama-3.1-8B-3bit"
-QWEN27B_PATH = "/Volumes/1Tb/models/mlx-community/Qwen3.8-27B-8bit"
+import os
+_MDL_DIR = os.environ.get("TEMPORAL_SOFTBUS_MODEL_DIR", "")
+LLAMA3B_PATH = os.environ.get("LLAMA3B_MODEL", f"{_MDL_DIR}/mlx-community/Llama-3.2-3B-Instruct-4bit" if _MDL_DIR else "mlx-community/Llama-3.2-3B-Instruct-4bit")
+PHI4_PATH = os.environ.get("PHI4_MODEL", f"{_MDL_DIR}/mlx-community/Unsloth-Phi-4-4bit" if _MDL_DIR else "mlx-community/Unsloth-Phi-4-4bit")
+LLAMA8B_PATH = os.environ.get("LLAMA8B_MODEL", f"{_MDL_DIR}/mlx-community/Hermes-3-Llama-3.1-8B-3bit" if _MDL_DIR else "mlx-community/Hermes-3-Llama-3.1-8B-3bit")
+QWEN27B_PATH = os.environ.get("QWEN27B_MODEL", f"{_MDL_DIR}/mlx-community/Qwen3.8-27B-8bit" if _MDL_DIR else "mlx-community/Qwen3.8-27B-8bit")
 
 SLICE_TEST = list(range(16, 76))  # n=60 held-out test
 SLICE_DEV = list(range(0, 16))    # n=16 dev
@@ -190,7 +192,7 @@ def run_secondary_family(op_rows, mm_rows, ta_rows) -> Dict[str, Any]:
         op_g = [it["answer_index"] for it in op_test]
         out["tasks"]["op"].update({
             "extract_s": round(time.perf_counter() - t0, 1),
-            "dev_cal": f"{op_dacc}/16",
+            "dev_cal": {"correct": op_dacc, "n": 16, "cfg": op_cfg},
             "hard": {"correct": sum(a == b for a, b in zip(op_hard, op_g)), "accuracy": round(float(np.mean([a == b for a, b in zip(op_hard, op_g)])), 4)},
             "soft_def": {"correct": sum(a == b for a, b in zip(op_def, op_g)), "accuracy": round(float(np.mean([a == b for a, b in zip(op_def, op_g)])), 4)},
             "soft_cal": {"correct": sum(a == b for a, b in zip(op_cal, op_g)), "accuracy": round(float(np.mean([a == b for a, b in zip(op_cal, op_g)])), 4), "solver_ms": round(op_ms, 3), "mcnemar_vs_direct": exact_mcnemar_p(op_cal, out["tasks"]["op"]["direct"]["preds"], op_g)},

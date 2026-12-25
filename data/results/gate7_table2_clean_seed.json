@@ -1,0 +1,244 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "seeding_protocol": "independent sha256(seed:fold:model_name) per model and fold (zero RNG coupling)",
+  "sizes_fp16_mb": {
+    "SeqConv_SoftIR": 1.139,
+    "SoftIR_Only_SeqConv": 0.027,
+    "MLP_SoftIR": 1.007,
+    "ChoiceMLP_SoftIR": 1.003,
+    "OP_Hybrid": 1.003,
+    "MM_Hybrid": 1.006,
+    "MM_SinglePass": 1.006,
+    "TA_Hybrid": 1.004
+  },
+  "op": {
+    "ZeroShot_Def": {
+      "per_seed": [
+        0.6133,
+        0.6133,
+        0.6133
+      ],
+      "mean": 0.6133,
+      "std": 0.0,
+      "pooled_cluster_ci95": [
+        0.543,
+        0.6797
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.0,
+      "delta_vs_hybrid_pp": -6.38
+    },
+    "Hidden_NoGraph": {
+      "per_seed": [
+        0.2578,
+        0.3086,
+        0.25
+      ],
+      "mean": 0.2721,
+      "std": 0.0318,
+      "pooled_cluster_ci95": [
+        0.2331,
+        0.3125
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.0,
+      "delta_vs_hybrid_pp": -40.5
+    },
+    "NoGraph_SoftIR": {
+      "per_seed": [
+        0.3555,
+        0.5156,
+        0.4961
+      ],
+      "mean": 0.4557,
+      "std": 0.0874,
+      "pooled_cluster_ci95": [
+        0.4089,
+        0.5026
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.0,
+      "delta_vs_hybrid_pp": -22.14
+    },
+    "SoftIR_Only": {
+      "per_seed": [
+        0.5352,
+        0.5117,
+        0.5352
+      ],
+      "mean": 0.5274,
+      "std": 0.0136,
+      "pooled_cluster_ci95": [
+        0.4635,
+        0.5911
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.0,
+      "delta_vs_hybrid_pp": -14.97
+    },
+    "Hybrid_Cartridge": {
+      "per_seed": [
+        0.6758,
+        0.6758,
+        0.6797
+      ],
+      "mean": 0.6771,
+      "std": 0.0023,
+      "pooled_cluster_ci95": [
+        0.6107,
+        0.7409
+      ]
+    }
+  },
+  "mm": {
+    "ZeroShot_Def": {
+      "per_seed": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "mean": 0.5,
+      "std": 0.0,
+      "pooled_cluster_ci95": [
+        0.4435,
+        0.5565
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.0066,
+      "delta_vs_hybrid_pp": -8.0
+    },
+    "Hidden_NoGraph": {
+      "per_seed": [
+        0.604,
+        0.588,
+        0.608
+      ],
+      "mean": 0.6,
+      "std": 0.0106,
+      "pooled_cluster_ci95": [
+        0.5529,
+        0.646
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.569,
+      "delta_vs_hybrid_pp": 2.0
+    },
+    "NoGraph_SoftIR": {
+      "per_seed": [
+        0.612,
+        0.552,
+        0.544
+      ],
+      "mean": 0.5693,
+      "std": 0.0372,
+      "pooled_cluster_ci95": [
+        0.5204,
+        0.6175
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.788,
+      "delta_vs_hybrid_pp": -1.07
+    },
+    "SinglePass": {
+      "per_seed": [
+        0.552,
+        0.452,
+        0.488
+      ],
+      "mean": 0.4973,
+      "std": 0.0506,
+      "pooled_cluster_ci95": [
+        0.4644,
+        0.5293
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.0076,
+      "delta_vs_hybrid_pp": -8.27
+    },
+    "Hybrid_Cartridge": {
+      "per_seed": [
+        0.576,
+        0.58,
+        0.584
+      ],
+      "mean": 0.58,
+      "std": 0.004,
+      "pooled_cluster_ci95": [
+        0.5302,
+        0.6299
+      ]
+    }
+  },
+  "ta": {
+    "ZeroShot_Def": {
+      "per_seed": [
+        0.676,
+        0.676,
+        0.676
+      ],
+      "mean": 0.676,
+      "std": 0.0,
+      "pooled_cluster_ci95": [
+        0.616,
+        0.732
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.783,
+      "delta_vs_hybrid_pp": -0.4
+    },
+    "Hidden_NoGraph": {
+      "per_seed": [
+        0.656,
+        0.66,
+        0.656
+      ],
+      "mean": 0.6573,
+      "std": 0.0023,
+      "pooled_cluster_ci95": [
+        0.5987,
+        0.716
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.5644,
+      "delta_vs_hybrid_pp": -2.27
+    },
+    "NoGraph_SoftIR": {
+      "per_seed": [
+        0.736,
+        0.736,
+        0.728
+      ],
+      "mean": 0.7333,
+      "std": 0.0046,
+      "pooled_cluster_ci95": [
+        0.6787,
+        0.7853
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.1108,
+      "delta_vs_hybrid_pp": 5.33
+    },
+    "SinglePass": {
+      "per_seed": [
+        0.624,
+        0.628,
+        0.62
+      ],
+      "mean": 0.624,
+      "std": 0.004,
+      "pooled_cluster_ci95": [
+        0.5653,
+        0.6827
+      ],
+      "pooled_cluster_p_vs_hybrid": 0.145,
+      "delta_vs_hybrid_pp": -5.6
+    },
+    "Hybrid_Cartridge": {
+      "per_seed": [
+        0.684,
+        0.68,
+        0.676
+      ],
+      "mean": 0.68,
+      "std": 0.004,
+      "pooled_cluster_ci95": [
+        0.6227,
+        0.736
+      ]
+    }
+  },
+  "elapsed_s": 322.9
+}

@@ -39,7 +39,7 @@ from repro.v2_musr_gate0 import (
     next_token_probs,
     yes_no_prob,
 )
-from softbus.temporal import (
+from temporal_softbus import (
     ChapterCartridge,
     CharacterEdge,
     SuspectSceneClaim,

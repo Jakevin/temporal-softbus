@@ -21,10 +21,10 @@ import mlx.optimizers as optim
 import numpy as np
 
 TSB_ROOT = Path(__file__).resolve().parent.parent
-SB_ROOT = Path("/Volumes/1Tb/projects/softbus-release")
-for p in (str(TSB_ROOT), str(SB_ROOT)):
-    if p not in sys.path:
-        sys.path.insert(0, p)
+import os
+SB_ROOT = Path(os.environ.get("TEMPORAL_SOFTBUS_DATA_ROOT", str(TSB_ROOT)))
+if str(TSB_ROOT) not in sys.path:
+    sys.path.insert(0, str(TSB_ROOT))
 
 from repro.v2_learned_cartridge_gate1 import (
     TemporalMMHybridCartridge,

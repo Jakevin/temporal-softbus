@@ -33,7 +33,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     hard_sat_whodunit,
@@ -42,13 +42,15 @@ from softbus.temporal import (
     solve_unreliable_narrator_whodunit,
 )
 
-DATA_DIR = REPO_ROOT / "data" / "v2"
+import os
+DATA_DIR = Path(os.environ.get("TEMPORAL_SOFTBUS_DATA_DIR", str(REPO_ROOT / "data" / "v2")))
 MUSR_DIR = DATA_DIR / "musr"
 CACHE_DIR = DATA_DIR / "cache"
-RESULTS_DIR = REPO_ROOT / "results" / "v2"
+RESULTS_DIR = REPO_ROOT / "data" / "results"
 
-QWEN17B = "/Volumes/1Tb/models/Qwen3-1.7B"
-EMB06B = "/Volumes/1Tb/models/Qwen3-Embedding-0.6B"
+_MDL_DIR = os.environ.get("TEMPORAL_SOFTBUS_MODEL_DIR", "")
+QWEN17B = os.environ.get("QWEN17B_MODEL", f"{_MDL_DIR}/Qwen3-1.7B" if _MDL_DIR else "Qwen/Qwen3-1.7B")
+EMB06B = os.environ.get("EMB06B_MODEL", f"{_MDL_DIR}/Qwen3-Embedding-0.6B" if _MDL_DIR else "Qwen/Qwen3-Embedding-0.6B")
 
 DEV_SLICE = range(0, 16)    # n=16, story-aligned
 TEST_SLICE = range(16, 76)  # n=60, story-aligned

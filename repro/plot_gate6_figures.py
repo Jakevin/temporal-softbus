@@ -14,7 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-TSB_ROOT = Path("/Volumes/1Tb/projects/temporal-softbus")
+TSB_ROOT = Path(__file__).resolve().parent.parent
 RES_DIR = TSB_ROOT / "data" / "results"
 FIG_DIR = TSB_ROOT / "paper" / "figures"
 

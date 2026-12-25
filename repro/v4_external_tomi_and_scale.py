@@ -46,7 +46,7 @@ from repro.v2_musr_gate0 import (
     save_json,
 )
 from repro.v2_musr_gate1 import cluster_bootstrap_acc_and_paired_p
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     hard_state_epistemic_belief,
@@ -59,8 +59,10 @@ TOMI_CACHE = CACHE_DIR / "tomi_200_results.json"
 MM_COT1024_CACHE = CACHE_DIR / "musr_mm_cot1024_preds.json"
 OP120_CACHE = CACHE_DIR / "op_120_cross_backbone.json"
 
-LLAMA3B = "/Volumes/1Tb/models/mlx-community/Llama-3.2-3B-Instruct-4bit"
-QWEN27B = "/Volumes/1Tb/models/mlx-community/Qwen3.8-27B-8bit"
+import os
+_MDL_DIR = os.environ.get("TEMPORAL_SOFTBUS_MODEL_DIR", "")
+LLAMA3B = os.environ.get("LLAMA3B_MODEL", f"{_MDL_DIR}/mlx-community/Llama-3.2-3B-Instruct-4bit" if _MDL_DIR else "mlx-community/Llama-3.2-3B-Instruct-4bit")
+QWEN27B = os.environ.get("QWEN27B_MODEL", f"{_MDL_DIR}/mlx-community/Qwen3.8-27B-8bit" if _MDL_DIR else "mlx-community/Qwen3.8-27B-8bit")
 
 OP_CAL_CFG = dict(lam_move=0.2, lam_obs=0.2, lam_phys=3.0, lam_init=0.5, obs_bias=-0.5, move_bias=-0.5)
 

@@ -22,7 +22,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from repro.v2_musr_gate0 import RESULTS_DIR, save_json
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     TeamAllocationPotential,
     hard_sat_team_allocation,

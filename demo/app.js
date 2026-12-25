@@ -79,6 +79,9 @@
       thRole: "Role",
       thSize: "FP16 MB",
       g6Title: "Gate 6: Lossless 2-Bit Cartridges (<code>753.2 KB</code>, 6.84×) & Shortcomings Closure",
+      g7Title: "Gate 7: Auto-Compiled Soft-Factor Graphs (Auto-SoftBus) & Diagnostics",
+      g7Desc: "Zero hand-crafted task solvers: frozen SLMs emit JSON factor clauses grounded with calibrated Soft-IR and solved by one universal min-plus engine.",
+      thBenchModel: "Benchmark / Model",
       g6Desc: "Real bit-packed uint8 weights (148–152 KB each), exact shared-prefix KV compile speedup, and few-shot / variable-scale OOD boundary.",
       limTitle: "Honest Scope & Limitations",
       footer: "Temporal SoftBus Zero-Server Interactive Demo · Exact pure-JS factor-graph solvers verified against Python · Deployed on Cloudflare Pages",
@@ -164,6 +167,9 @@
       thRole: "功能角色",
       thSize: "FP16 MB",
       g6Title: "Gate 6：無損 2-Bit 真實打包卡匣（<code>753.2 KB</code>，6.84×）與短板補強",
+      g7Title: "Gate 7：自動編譯軟因子圖（Auto-SoftBus）與瓶頸診斷",
+      g7Desc: "零任務手寫求解器：凍結小模型輸出 JSON 因子子句，經校準 Soft-IR 接地後由單一通用 min-plus 引擎求解。",
+      thBenchModel: "基準 / 模型",
       g6Desc: "真實 4 codes/byte uint8 權重（單顆 148–152 KB）、Exact Shared-Prefix KV 編譯加速與少樣本／變動規模邊界。",
       limTitle: "研究邊界與誠實限制",
       footer: "Temporal SoftBus 零伺服器互動展示 · 純 JS 因子圖求解器與 Python 精確對齊 · 部署於 Cloudflare Pages",
@@ -797,6 +803,36 @@
       document.getElementById("g6BoundaryNote").textContent = LANG === "zh"
         ? `結構先驗邊界：16 筆少樣本 OP 2-bit ${(100 * fsOp.hybrid_q2.mean).toFixed(1)}% vs. 無圖 ${(100 * fsOp.nograph_softir.mean).toFixed(1)}%；TA 角色條件化 ${(100 * fsTa.rc_factor_graph.mean).toFixed(1)}% vs. ${(100 * fsTa.nograph_softir.mean).toFixed(1)}%；變動規模 OOD TA(P=6,H=6) ${(100 * vsTa.softbus_acc).toFixed(1)}% vs. 固定3頭上限 ${(100 * vsTa.fixed_arity_3_upper_bound).toFixed(1)}%、MM(S=6) ${(100 * vsMm.softbus_acc).toFixed(1)}% vs. 固定2頭上限 ${(100 * vsMm.fixed_2_head_ceiling).toFixed(1)}%。`
         : `Structural prior boundary: 16-shot OP 2-bit ${(100 * fsOp.hybrid_q2.mean).toFixed(1)}% vs. No-Graph ${(100 * fsOp.nograph_softir.mean).toFixed(1)}%; role-conditioned TA ${(100 * fsTa.rc_factor_graph.mean).toFixed(1)}% vs. ${(100 * fsTa.nograph_softir.mean).toFixed(1)}%; variable-scale OOD TA(P=6,H=6) ${(100 * vsTa.softbus_acc).toFixed(1)}% vs. fixed-3-head ${(100 * vsTa.fixed_arity_3_upper_bound).toFixed(1)}%, MM(S=6) ${(100 * vsMm.softbus_acc).toFixed(1)}% vs. fixed-2-head ${(100 * vsMm.fixed_2_head_ceiling).toFixed(1)}%.`;
+    }
+
+    // Gate 7: Auto-Compiled Soft-Factor Graphs (Auto-SoftBus) & Bottleneck Diagnostics
+    if (bm.gate7 && bm.gate7.auto_graph) {
+      const ag = bm.gate7.auto_graph;
+      const rows = [
+        ["MM n=60 / Qwen3-1.7B", ag.gate7b_musr_mm_auto_graph_n60.qwen17b],
+        ["MM n=60 / Llama-3.2-3B", ag.gate7b_musr_mm_auto_graph_n60.llama3b],
+        ["AutoLogic-Noisy-60 / Qwen3-1.7B", ag.gate7c_autologic_60.qwen17b],
+        ["AutoLogic-Noisy-60 / Llama-3.2-3B", ag.gate7c_autologic_60.llama3b],
+      ];
+      document.querySelector("#g7AutoTable tbody").innerHTML = rows.map(([lbl, r]) => {
+        const pmc = r.auto_softbus.mcnemar_vs_auto_hardsat.p_two_sided;
+        const pStr = pmc < 0.0002 ? pmc.toExponential(1) : pmc.toFixed(4);
+        const cotStr = r.cot ? `${(100 * r.cot.accuracy).toFixed(1)}%` : "—";
+        return `<tr>
+          <td><strong>${esc(lbl)}</strong></td>
+          <td class="mono">${(100 * r.strict_json_rate).toFixed(0)}/${(100 * r.json_valid_rate).toFixed(0)}%</td>
+          <td class="mono">${r.mean_factors_per_item.toFixed(1)}</td>
+          <td class="mono">${(100 * r.direct.accuracy).toFixed(1)}%</td>
+          <td class="mono">${cotStr}</td>
+          <td class="mono">${(100 * r.auto_hardsat.accuracy).toFixed(1)}% (${(100 * r.auto_hard_unsat_rate).toFixed(0)}%U)</td>
+          <td class="mono"><strong>${(100 * r.auto_softbus.accuracy).toFixed(1)}%</strong></td>
+          <td class="mono">${pStr}</td>
+        </tr>`;
+      }).join("");
+      const diag = bm.gate7.provenance_audit.gate7a_bottleneck_diagnostics;
+      document.getElementById("g7DiagNote").textContent = LANG === "zh"
+        ? `瓶頸診斷（1.7B → 3B 固定圖）：OP ${diag.op.llama3b_delta_pp > 0 ? "+" : ""}${diag.op.llama3b_delta_pp.toFixed(1)} pp（抽取瓶頸，ToMi 87.5%）；TA ${diag.ta.llama3b_delta_pp > 0 ? "+" : ""}${diag.ta.llama3b_delta_pp.toFixed(1)} pp（混合）；MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp（固定 M/M/O 表達力瓶頸）。改用 Auto-SoftBus 後於 AutoLogic-Noisy-60 較 Auto-HardSAT 暴衝 +25.0 pp（1.7B）與 +36.7 pp（3B）。`
+        : `Bottleneck diagnostics (1.7B → 3B fixed graph): OP +${diag.op.llama3b_delta_pp.toFixed(1)} pp (extraction, ToMi 87.5%); TA +${diag.ta.llama3b_delta_pp.toFixed(1)} pp (mixed); MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp (fixed M/M/O expressivity). Auto-SoftBus beats Auto-HardSAT by +25.0 pp (1.7B) and +36.7 pp (3B) on identical noisy graphs.`;
     }
 
     // Manifest & Parity

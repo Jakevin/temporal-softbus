@@ -17,10 +17,11 @@
 
 - **Zero-Server Live Demo (English default, `?lang=zh` Traditional Chinese):** https://temporal-softbus-demo.pages.dev/
 - **Free Google Colab T4 Notebook (custom multi-scene stories, novel hot-swap, team allocation):** [notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb](https://colab.research.google.com/github/Jakevin/temporal-softbus/blob/main/notebooks/TemporalSoftBus_Colab_T4_Demo.ipynb)
-- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_preprint.pdf`](paper/TemporalSoftBus_v6_preprint.pdf) · latest v6; v5 draft DOI reserved)
-- **All 5 Exported FP16 Cartridges (`5.031 MB`):** [`cartridges/`](cartridges/manifest.json) &nbsp;|&nbsp; **Real Bit-Packed 2-Bit Cartridges (`753.16 KB`, `6.84×` lossless):** [`cartridges_q2/`](cartridges_q2/manifest.json)
-- **Zero-Contamination Novel Benchmark (`CleanWhodunit-8×12`):** [`data/clean_whodunit_8x12.json`](data/clean_whodunit_8x12.json)
-- **Verified Experiment Summaries & ToMi Split:** [`data/results/`](data/results/) & [`data/tomi_test_200.json`](data/tomi_test_200.json)
+- **Zenodo Preprint (DOI):** [https://doi.org/10.5281/zenodo.25606560](https://doi.org/10.5281/zenodo.25606560) ([`paper/TemporalSoftBus_v6_1_preprint.pdf`](paper/TemporalSoftBus_v6_1_preprint.pdf) · latest v6.1; v5 draft DOI reserved)
+- **All 5 Exported FP16 Cartridges (`5.031 MiB`):** [`cartridges/`](cartridges/manifest.json) &nbsp;|&nbsp; **Real Bit-Packed 2-Bit Cartridges (`753.16 KiB`, `6.84×` lossless):** [`cartridges_q2/`](cartridges_q2/manifest.json)
+- **Contamination-Free Benchmarks:** [`data/clean_whodunit_8x12.json`](data/clean_whodunit_8x12.json) &nbsp;|&nbsp; [`data/auto_logic_60.json`](data/auto_logic_60.json) (`AutoLogic-Noisy-60`)
+- **Unified Soft-Factor Graph DSL (`Auto-SoftBus`):** [`temporal_softbus/auto_graph.py`](temporal_softbus/auto_graph.py) (stdlib-only universal min-plus solver, zero task-specific code)
+- **Verified Experiment Summaries & ToMi Split:** [`data/results/`](data/results/) (`gate0`–`gate7`) & [`data/tomi_test_200.json`](data/tomi_test_200.json)
 
 ## Key Highlights
 
@@ -48,8 +49,14 @@
   - **Exact Shared-Prefix KV-Cache compile speedup (`Qwen3-1.7B`):** **`2.12×` `OP`** (`2,043 → 965 ms`), **`2.13×` `MM`** (`5,457 → 2,566 ms`), **`5.39×` `TA`** (`3,905 → 725 ms`), `median Δp <= 4e-5`, `98.4–99.1%` argmax parity.
   - **Structural prior boundary:** At `n_train = 16`, 2-bit `OP Hybrid` leads No-Graph+Soft-IR **`66.7% vs. 42.2% (+24.5 pp)`** and role-conditioned `TA` leads **`66.7% vs. 44.1% (+22.6 pp)`**; on variable-scale OOD, factor graphs lead fixed-arity ceilings by **`+35.4 pp`** (`TA P=6, H=6`: `87.5% vs. 52.1%`) and **`+29.2 pp`** (`MM S=6`: `60.5% vs. 31.3%`).
 
+- **Gate 7 (`v6.1`) — Auto-Compiled Soft-Factor Graphs (`Auto-SoftBus`) & Bottleneck Diagnostics:**
+  - Replaces task-specific hand-crafted solvers with a unified DSL + one universal exact min-plus solver (`temporal_softbus/auto_graph.py`, `< 1e-12` parity with all 3 legacy solvers).
+  - **MuSR `MM n=60` (zero M/M/O template):** `Qwen3-1.7B` `50.0%` (`Auto-HardSAT 48.3%`); `Llama-3.2-3B` **`56.7%`** (`Auto-HardSAT 55.0%`, beats hand-crafted M/M/O `53.3%`!).
+  - **Unseen 4th task `AutoLogic-Noisy-60` (zero task solver):** `Qwen3-1.7B` **`48.3%` vs. `23.3%` Auto-HardSAT** (`92%` UNSAT, **`+25.0 pp`, `p=6.1e-5`**); `Llama-3.2-3B` **`71.7%` vs. `35.0%` Auto-HardSAT** (`77%` UNSAT, **`+36.7 pp`, `p=1.0e-5`**, beats `CoT 53.3%`).
+
 ![Gate 6 2-Bit Quantization](paper/figures/fig5_cartridge_2bit_quant.png)
 ![Gate 6 Shortcomings Closure](paper/figures/fig6_shortcomings_closure.png)
+![Gate 7 Auto-SoftBus](paper/figures/fig7_auto_factor_graph.png)
 
 ## Pure-PyTorch Quick Start (Zero MLX Required)
 
@@ -95,22 +102,25 @@ Verified on deterministic unit-norm batches (`B=16`, promoted to FP32). All 5 ch
 
 ```text
 temporal-softbus/
-├── temporal_softbus/     # Pure-NumPy factor-graph solvers + pure-PyTorch cartridge loaders
-├── cartridges/           # All 5 exported FP16 .safetensors heads (5.031 MB) + manifest.json
+├── temporal_softbus/     # Stdlib-only factor-graph solvers, auto_graph.py DSL, quant2bit.py, PyTorch loaders
+├── cartridges/           # All 5 exported FP16 .safetensors heads (5.031 MiB) + manifest.json
+├── cartridges_q2/        # All 5 bit-packed 2-bit uint8 cartridges (753.16 KiB, 6.84x) + manifest.json
 ├── notebooks/            # Free Colab T4 3-tab Gradio notebook (custom stories + hot-swap)
 ├── demo/                 # Zero-server bilingual static demo deployed to Cloudflare Pages
-├── tests/                # 11 solver unit tests + MLX <-> PyTorch parity verification
-├── repro/                # Full MLX reproduction scripts (v2–v5) + build_demo_bundle.py
-├── data/                 # ToMi test split (200) + verified gate0–gate5 summary JSONs
-└── paper/                # TemporalSoftBus_v5_preprint.pdf, exact_stats.json, figures/
+├── tests/                # 22 pytest checks (11 solver, 5 quant2bit incl. Q2 manifest, 5 auto_graph, 1 shape/load)
+├── repro/                # Portable MLX reproduction scripts (v2–v7) + build_demo_bundle.py + plot_v6_1_figures.py
+├── data/                 # ToMi (200), CleanWhodunit-8x12, AutoLogic-Noisy-60, gate0–gate7 JSONs
+└── paper/                # TemporalSoftBus_v6_1_preprint.pdf, exact_stats.json, figures/ (fig1–fig7)
 ```
+
+*Note: Live MLX ↔ PyTorch parity (`tests/test_torch_mlx_parity.py --dump-mlx` / `--compare-mlx`) requires an Apple Silicon MLX environment and runs via CLI; default `pytest -q tests/` verifies pure-PyTorch shapes, committed `cartridges_q2/` SHA-256 integrity, exact `auto_graph` parity, and all solvers with zero MLX dependency.*
 
 ## Honest Scope & Limitations
 
-- **Learned cartridge gains are task-specific:** Against feature-matched `No-Graph + Soft-IR` controls, the `~1.0 MB` cartridges deliver large gains on temporal `OP` (`+22.4 pp`), but remain at parity on `MM` and slightly trail `ChoiceMLP + Soft-IR` on `TA`.
-- **No claim of dominance on `MuSR MM` vs. long CoT:** `SoftBus-Cal` (`60.3%`) matches `CoT-1024` (`56.8%`, `p_cl = 0.383`); the verified advantage is exact uniqueness (`60.4%` zero-tuning) and `0.54 ms` online solve time.
+- **Learned cartridge gains are task-specific:** Against feature-matched `No-Graph + Soft-IR` controls, the `~1.0 MiB` cartridges deliver large gains on temporal `OP` (`+22.4 pp`), but remain at parity on `MM` and slightly trail `ChoiceMLP + Soft-IR` on `TA`.
+- **No claim of dominance on `MuSR MM` vs. long CoT:** `SoftBus-Cal` (`60.3%`) matches `CoT-1024` (`56.8%`, `p_cl = 0.383`); the verified advantage is exact uniqueness (`60.4%` zero-tuning) and `0.55 ms` online solve time.
 - **Classic detective novel memorization:** Entity-anonymizing *Styles* collapses `MRR₂` from `0.929` to `0.159`; classic public-domain detective benchmarks should not be treated as contamination-free reasoning tests without anonymization audits.
-- **Offline compilation cost:** Frozen `Qwen3-1.7B` single-forward `Soft-IR` compilation takes `1.6–7.3 s/story` on MuSR (`0.66 s/story` on ToMi); online factor-graph inference takes `0.01–0.54 ms`.
+- **Offline compilation cost:** Frozen `Qwen3-1.7B` single-forward `Soft-IR` compilation averages `1.62 s/question` (`6.49 s/4q story`) on `OP`, `7.31 s/story` on `MM`, and `4.27 s/story` on `TA` (`0.66 s/story` on `ToMi`); exact shared-prefix KV caching accelerates compile `2.12×–5.39×`, and online factor-graph inference takes `0.01–0.55 ms`.
 
 ## Citation
 

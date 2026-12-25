@@ -15,8 +15,9 @@ import sys
 from pathlib import Path
 from typing import Any, Dict, List
 
-SRC = Path("/Volumes/1Tb/projects/softbus-release")
-DST = Path("/Volumes/1Tb/projects/temporal-softbus")
+import os
+DST = Path(__file__).resolve().parent.parent
+SRC = Path(os.environ.get("TEMPORAL_SOFTBUS_DATA_ROOT", str(DST)))
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 if str(DST) not in sys.path:

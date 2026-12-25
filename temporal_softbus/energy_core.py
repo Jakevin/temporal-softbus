@@ -1,8 +1,7 @@
 """Exact Temporal Epistemic & Unreliable-Narrator Soft-Energy solvers.
 
-Strictly generalizes SoftBus v1 (softbus/energy_solver.py), which corresponds to
-the special case T=1 (single static snapshot) and r_s=1 (fully reliable speakers).
-Pure Python + NumPy (no MLX/PyTorch dependency).
+Canonical module: `temporal_softbus/energy_core.py`.
+Pure Python (stdlib-only; zero GPU, NumPy, MLX, or PyTorch dependency).
 """
 
 from __future__ import annotations

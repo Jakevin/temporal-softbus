@@ -24,7 +24,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from repro.v2_musr_gate0 import CACHE_DIR, RESULTS_DIR, exact_mcnemar_p, save_json
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     TeamAllocationPotential,

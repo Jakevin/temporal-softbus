@@ -1,0 +1,962 @@
+[
+  {
+    "id": "autologic_noisy_0",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "By Wednesday afternoon, Amara Mensah's cryogenics credential was renewed and active. Lukas Novak is on-site near North Lab and free throughout the overnight window. Darius Boateng lacks keycard clearance for North Lab and is committed to the grant defense. The shift board also assigns Henrik Lind to the mandatory parallel wafer run. Security activated Amara Mensah's keycard for North Lab earlier this week. Compliance flagged that Lukas Novak's cryogenics qualification expired two weeks ago. Amara Mensah has no overlapping duty during the midnight shift. Henrik Lind completed advanced cryogenics training and holds badge access to North Lab. Henrik Lind is scheduled to depart for a regional audit before midnight and cannot attend. Kieran Gallagher led a similar cryogenics team last quarter and holds a keycard for North Lab. Darius Boateng retains active cryogenics certification and passed the quarterly review. Operations confirmed Amara Mensah finished the prior handover cleanly. An earlier Monday draft listed Amara Mensah as tentatively unavailable for the shift. Travel records show Kieran Gallagher is still away on regional audit with an unrenewed cryogenics license.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Henrik Lind",
+      "Amara Mensah",
+      "Lukas Novak",
+      "Darius Boateng",
+      "Kieran Gallagher"
+    ],
+    "answer_index": 1,
+    "answer_name": "Amara Mensah"
+  },
+  {
+    "id": "autologic_noisy_1",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Lukas Novak retains active control firmware certification and passed the quarterly review. Yuki Morita led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Astrid Solberg completed advanced control firmware training and holds badge access to Main Control Bay. The shift board also assigns Astrid Solberg to the mandatory substation handover. Operations confirmed Tariq Benali finished the prior handover cleanly. Travel records show Yuki Morita is still away on supplier review with an unrenewed control firmware license. By Wednesday afternoon, Tariq Benali's control firmware credential was renewed and active. Compliance flagged that Mateo Alvarez's control firmware qualification expired two weeks ago. Tariq Benali has no overlapping duty during the midnight shift. Mateo Alvarez is on-site near Main Control Bay and free throughout the overnight window. A colleague wondered during lunch whether Tariq Benali's Main Control Bay badge had lapsed. Astrid Solberg is scheduled to depart for a off-site inspection before midnight and cannot attend. Security activated Tariq Benali's keycard for Main Control Bay earlier this week. Lukas Novak lacks keycard clearance for Main Control Bay and is committed to the emergency valve test.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Astrid Solberg",
+      "Mateo Alvarez",
+      "Lukas Novak",
+      "Tariq Benali",
+      "Yuki Morita"
+    ],
+    "answer_index": 3,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_2",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "By Wednesday afternoon, Tariq Benali's flight navigation credential was renewed and active. Farah Haddad lacks keycard clearance for Dock Operations and is committed to the radar calibration. Priya Subramanian is scheduled to depart for a safety workshop before midnight and cannot attend. Operations confirmed Tariq Benali finished the prior handover cleanly. Mei-Ling Zhou led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Compliance flagged that Sora Watanabe's flight navigation qualification expired two weeks ago. The shift board also assigns Priya Subramanian to the mandatory radar calibration. Sora Watanabe is on-site near Dock Operations and free throughout the overnight window. A brief note from Tuesday mistakenly placed Tariq Benali on the radar calibration roster. Security activated Tariq Benali's keycard for Dock Operations earlier this week. Farah Haddad retains active flight navigation certification and passed the quarterly review. Priya Subramanian completed advanced flight navigation training and holds badge access to Dock Operations. Tariq Benali has no overlapping duty during the midnight shift. Travel records show Mei-Ling Zhou is still away on remote relay check with an unrenewed flight navigation license.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Tariq Benali",
+      "Priya Subramanian",
+      "Sora Watanabe",
+      "Farah Haddad",
+      "Mei-Ling Zhou"
+    ],
+    "answer_index": 0,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_3",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Travel records show Owen McAllister is still away on regional audit with an unrenewed cryogenics license. Rohan Kulkarni is scheduled to depart for a Berlin summit before midnight and cannot attend. An earlier Monday draft listed Kenji Fujimoto as tentatively unavailable for the shift. The shift board also assigns Rohan Kulkarni to the mandatory parallel wafer run. Operations confirmed Kenji Fujimoto finished the prior handover cleanly. By Wednesday afternoon, Kenji Fujimoto's cryogenics credential was renewed and active. Kenji Fujimoto has no overlapping duty during the midnight shift. Leila Mansouri is on-site near North Lab and free throughout the overnight window. Rohan Kulkarni completed advanced cryogenics training and holds badge access to North Lab. Security activated Kenji Fujimoto's keycard for North Lab earlier this week. Mei-Ling Zhou retains active cryogenics certification and passed the quarterly review. Mei-Ling Zhou lacks keycard clearance for North Lab and is committed to the grant defense. Compliance flagged that Leila Mansouri's cryogenics qualification expired two weeks ago. Owen McAllister led a similar cryogenics team last quarter and holds a keycard for North Lab.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Rohan Kulkarni",
+      "Leila Mansouri",
+      "Kenji Fujimoto",
+      "Mei-Ling Zhou",
+      "Owen McAllister"
+    ],
+    "answer_index": 2,
+    "answer_name": "Kenji Fujimoto"
+  },
+  {
+    "id": "autologic_noisy_4",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Farah Haddad is scheduled to depart for a supplier review before midnight and cannot attend. Farah Haddad completed advanced control firmware training and holds badge access to Main Control Bay. Security activated Caleb Lindholm's keycard for Main Control Bay earlier this week. Travel records show Sora Watanabe is still away on off-site inspection with an unrenewed control firmware license. Sora Watanabe led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Operations confirmed Caleb Lindholm finished the prior handover cleanly. By Wednesday afternoon, Caleb Lindholm's control firmware credential was renewed and active. Owen McAllister lacks keycard clearance for Main Control Bay and is committed to the emergency valve test. The shift board also assigns Farah Haddad to the mandatory backup drill. A colleague wondered during lunch whether Caleb Lindholm's Main Control Bay badge had lapsed. Caleb Lindholm has no overlapping duty during the midnight shift. Compliance flagged that Priya Subramanian's control firmware qualification expired two weeks ago. Priya Subramanian is on-site near Main Control Bay and free throughout the overnight window. Owen McAllister retains active control firmware certification and passed the quarterly review.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Caleb Lindholm",
+      "Farah Haddad",
+      "Priya Subramanian",
+      "Owen McAllister",
+      "Sora Watanabe"
+    ],
+    "answer_index": 0,
+    "answer_name": "Caleb Lindholm"
+  },
+  {
+    "id": "autologic_noisy_5",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Tariq Benali retains active flight navigation certification and passed the quarterly review. Ananya Deshmukh is on-site near Dock Operations and free throughout the overnight window. Tariq Benali lacks keycard clearance for Dock Operations and is committed to the night ferry escort. Zara Al-Rashid led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Leila Mansouri has no overlapping duty during the midnight shift. Ingrid Halvorsen completed advanced flight navigation training and holds badge access to Dock Operations. Ingrid Halvorsen is scheduled to depart for a safety workshop before midnight and cannot attend. Compliance flagged that Ananya Deshmukh's flight navigation qualification expired two weeks ago. Operations confirmed Leila Mansouri finished the prior handover cleanly. A brief note from Tuesday mistakenly placed Leila Mansouri on the radar calibration roster. By Wednesday afternoon, Leila Mansouri's flight navigation credential was renewed and active. Security activated Leila Mansouri's keycard for Dock Operations earlier this week. The shift board also assigns Ingrid Halvorsen to the mandatory radar calibration. Travel records show Zara Al-Rashid is still away on safety workshop with an unrenewed flight navigation license.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Ananya Deshmukh",
+      "Leila Mansouri",
+      "Tariq Benali",
+      "Zara Al-Rashid"
+    ],
+    "answer_index": 2,
+    "answer_name": "Leila Mansouri"
+  },
+  {
+    "id": "autologic_noisy_6",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Nadia Okafor retains active cryogenics certification and passed the quarterly review. Operations confirmed Zara Al-Rashid finished the prior handover cleanly. Rohan Kulkarni is on-site near North Lab and free throughout the overnight window. Nadia Okafor lacks keycard clearance for North Lab and is committed to the grant defense. The shift board also assigns Yuki Morita to the mandatory parallel wafer run. Compliance flagged that Rohan Kulkarni's cryogenics qualification expired two weeks ago. By Wednesday afternoon, Zara Al-Rashid's cryogenics credential was renewed and active. Kenji Fujimoto led a similar cryogenics team last quarter and holds a keycard for North Lab. Yuki Morita completed advanced cryogenics training and holds badge access to North Lab. Yuki Morita is scheduled to depart for a regional audit before midnight and cannot attend. Travel records show Kenji Fujimoto is still away on regional audit with an unrenewed cryogenics license. Security activated Zara Al-Rashid's keycard for North Lab earlier this week. Zara Al-Rashid has no overlapping duty during the midnight shift. An earlier Monday draft listed Zara Al-Rashid as tentatively unavailable for the shift.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Yuki Morita",
+      "Rohan Kulkarni",
+      "Nadia Okafor",
+      "Kenji Fujimoto",
+      "Zara Al-Rashid"
+    ],
+    "answer_index": 4,
+    "answer_name": "Zara Al-Rashid"
+  },
+  {
+    "id": "autologic_noisy_7",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Compliance flagged that Darius Boateng's control firmware qualification expired two weeks ago. Farah Haddad lacks keycard clearance for Main Control Bay and is committed to the substation handover. Operations confirmed Tariq Benali finished the prior handover cleanly. Security activated Tariq Benali's keycard for Main Control Bay earlier this week. Farah Haddad retains active control firmware certification and passed the quarterly review. Ingrid Halvorsen completed advanced control firmware training and holds badge access to Main Control Bay. By Wednesday afternoon, Tariq Benali's control firmware credential was renewed and active. Travel records show Tomasz Kowalski is still away on overnight transit with an unrenewed control firmware license. Tomasz Kowalski led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Darius Boateng is on-site near Main Control Bay and free throughout the overnight window. Tariq Benali has no overlapping duty during the midnight shift. A colleague wondered during lunch whether Tariq Benali's Main Control Bay badge had lapsed. The shift board also assigns Ingrid Halvorsen to the mandatory substation handover. Ingrid Halvorsen is scheduled to depart for a supplier review before midnight and cannot attend.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Tariq Benali",
+      "Darius Boateng",
+      "Farah Haddad",
+      "Tomasz Kowalski"
+    ],
+    "answer_index": 1,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_8",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "The shift board also assigns Darius Boateng to the mandatory night ferry escort. Leila Mansouri lacks keycard clearance for Dock Operations and is committed to the cargo escort. Operations confirmed Hana Takahashi finished the prior handover cleanly. By Wednesday afternoon, Hana Takahashi's flight navigation credential was renewed and active. Mateo Alvarez led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Compliance flagged that Henrik Lind's flight navigation qualification expired two weeks ago. Hana Takahashi has no overlapping duty during the midnight shift. Henrik Lind is on-site near Dock Operations and free throughout the overnight window. Travel records show Mateo Alvarez is still away on remote relay check with an unrenewed flight navigation license. Leila Mansouri retains active flight navigation certification and passed the quarterly review. A brief note from Tuesday mistakenly placed Hana Takahashi on the night ferry escort roster. Darius Boateng is scheduled to depart for a coastal survey before midnight and cannot attend. Darius Boateng completed advanced flight navigation training and holds badge access to Dock Operations. Security activated Hana Takahashi's keycard for Dock Operations earlier this week.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Darius Boateng",
+      "Hana Takahashi",
+      "Henrik Lind",
+      "Leila Mansouri",
+      "Mateo Alvarez"
+    ],
+    "answer_index": 1,
+    "answer_name": "Hana Takahashi"
+  },
+  {
+    "id": "autologic_noisy_9",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Compliance flagged that Ingrid Halvorsen's cryogenics qualification expired two weeks ago. Operations confirmed Farah Haddad finished the prior handover cleanly. Security activated Farah Haddad's keycard for North Lab earlier this week. Amara Mensah retains active cryogenics certification and passed the quarterly review. The shift board also assigns Kenji Fujimoto to the mandatory grant defense. Kenji Fujimoto completed advanced cryogenics training and holds badge access to North Lab. Kieran Gallagher led a similar cryogenics team last quarter and holds a keycard for North Lab. Travel records show Kieran Gallagher is still away on field maintenance with an unrenewed cryogenics license. An earlier Monday draft listed Farah Haddad as tentatively unavailable for the shift. Ingrid Halvorsen is on-site near North Lab and free throughout the overnight window. By Wednesday afternoon, Farah Haddad's cryogenics credential was renewed and active. Amara Mensah lacks keycard clearance for North Lab and is committed to the grant defense. Kenji Fujimoto is scheduled to depart for a regional audit before midnight and cannot attend. Farah Haddad has no overlapping duty during the midnight shift.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Kenji Fujimoto",
+      "Farah Haddad",
+      "Ingrid Halvorsen",
+      "Amara Mensah",
+      "Kieran Gallagher"
+    ],
+    "answer_index": 1,
+    "answer_name": "Farah Haddad"
+  },
+  {
+    "id": "autologic_noisy_10",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Travel records show Tariq Benali is still away on supplier review with an unrenewed control firmware license. By Wednesday afternoon, Nadia Okafor's control firmware credential was renewed and active. Owen McAllister is on-site near Main Control Bay and free throughout the overnight window. The shift board also assigns Kieran Gallagher to the mandatory substation handover. Kieran Gallagher is scheduled to depart for a supplier review before midnight and cannot attend. A colleague wondered during lunch whether Nadia Okafor's Main Control Bay badge had lapsed. Henrik Lind lacks keycard clearance for Main Control Bay and is committed to the substation handover. Kieran Gallagher completed advanced control firmware training and holds badge access to Main Control Bay. Henrik Lind retains active control firmware certification and passed the quarterly review. Compliance flagged that Owen McAllister's control firmware qualification expired two weeks ago. Security activated Nadia Okafor's keycard for Main Control Bay earlier this week. Tariq Benali led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Nadia Okafor has no overlapping duty during the midnight shift. Operations confirmed Nadia Okafor finished the prior handover cleanly.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Nadia Okafor",
+      "Kieran Gallagher",
+      "Owen McAllister",
+      "Henrik Lind",
+      "Tariq Benali"
+    ],
+    "answer_index": 0,
+    "answer_name": "Nadia Okafor"
+  },
+  {
+    "id": "autologic_noisy_11",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Sora Watanabe retains active flight navigation certification and passed the quarterly review. A brief note from Tuesday mistakenly placed Hana Takahashi on the radar calibration roster. By Wednesday afternoon, Hana Takahashi's flight navigation credential was renewed and active. Hana Takahashi has no overlapping duty during the midnight shift. Operations confirmed Hana Takahashi finished the prior handover cleanly. Ananya Deshmukh is scheduled to depart for a remote relay check before midnight and cannot attend. Security activated Hana Takahashi's keycard for Dock Operations earlier this week. The shift board also assigns Ananya Deshmukh to the mandatory radar calibration. Ananya Deshmukh completed advanced flight navigation training and holds badge access to Dock Operations. Compliance flagged that Ingrid Halvorsen's flight navigation qualification expired two weeks ago. Darius Boateng led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Ingrid Halvorsen is on-site near Dock Operations and free throughout the overnight window. Sora Watanabe lacks keycard clearance for Dock Operations and is committed to the night ferry escort. Travel records show Darius Boateng is still away on remote relay check with an unrenewed flight navigation license.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Ananya Deshmukh",
+      "Hana Takahashi",
+      "Ingrid Halvorsen",
+      "Sora Watanabe",
+      "Darius Boateng"
+    ],
+    "answer_index": 1,
+    "answer_name": "Hana Takahashi"
+  },
+  {
+    "id": "autologic_noisy_12",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Zara Al-Rashid completed advanced cryogenics training and holds badge access to North Lab. Travel records show Yuki Morita is still away on regional audit with an unrenewed cryogenics license. Zara Al-Rashid is scheduled to depart for a field maintenance before midnight and cannot attend. Compliance flagged that Farah Haddad's cryogenics qualification expired two weeks ago. Security activated Tariq Benali's keycard for North Lab earlier this week. Farah Haddad is on-site near North Lab and free throughout the overnight window. The shift board also assigns Zara Al-Rashid to the mandatory instrument teardown. Yuki Morita led a similar cryogenics team last quarter and holds a keycard for North Lab. Tariq Benali has no overlapping duty during the midnight shift. Kenji Fujimoto lacks keycard clearance for North Lab and is committed to the instrument teardown. Operations confirmed Tariq Benali finished the prior handover cleanly. Kenji Fujimoto retains active cryogenics certification and passed the quarterly review. An earlier Monday draft listed Tariq Benali as tentatively unavailable for the shift. By Wednesday afternoon, Tariq Benali's cryogenics credential was renewed and active.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Zara Al-Rashid",
+      "Farah Haddad",
+      "Tariq Benali",
+      "Kenji Fujimoto",
+      "Yuki Morita"
+    ],
+    "answer_index": 2,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_13",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Compliance flagged that Mateo Alvarez's control firmware qualification expired two weeks ago. Lukas Novak is scheduled to depart for a off-site inspection before midnight and cannot attend. Mateo Alvarez is on-site near Main Control Bay and free throughout the overnight window. Security activated Hana Takahashi's keycard for Main Control Bay earlier this week. Travel records show Kenji Fujimoto is still away on overnight transit with an unrenewed control firmware license. Kenji Fujimoto led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Operations confirmed Hana Takahashi finished the prior handover cleanly. The shift board also assigns Lukas Novak to the mandatory emergency valve test. Tariq Benali retains active control firmware certification and passed the quarterly review. By Wednesday afternoon, Hana Takahashi's control firmware credential was renewed and active. A colleague wondered during lunch whether Hana Takahashi's Main Control Bay badge had lapsed. Lukas Novak completed advanced control firmware training and holds badge access to Main Control Bay. Hana Takahashi has no overlapping duty during the midnight shift. Tariq Benali lacks keycard clearance for Main Control Bay and is committed to the backup drill.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Hana Takahashi",
+      "Lukas Novak",
+      "Mateo Alvarez",
+      "Tariq Benali",
+      "Kenji Fujimoto"
+    ],
+    "answer_index": 0,
+    "answer_name": "Hana Takahashi"
+  },
+  {
+    "id": "autologic_noisy_14",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Priya Subramanian is on-site near Dock Operations and free throughout the overnight window. Mateo Alvarez lacks keycard clearance for Dock Operations and is committed to the radar calibration. A brief note from Tuesday mistakenly placed Farah Haddad on the radar calibration roster. By Wednesday afternoon, Farah Haddad's flight navigation credential was renewed and active. Travel records show Ananya Deshmukh is still away on coastal survey with an unrenewed flight navigation license. Ananya Deshmukh led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Farah Haddad has no overlapping duty during the midnight shift. Security activated Farah Haddad's keycard for Dock Operations earlier this week. Rohan Kulkarni completed advanced flight navigation training and holds badge access to Dock Operations. Operations confirmed Farah Haddad finished the prior handover cleanly. Rohan Kulkarni is scheduled to depart for a safety workshop before midnight and cannot attend. Compliance flagged that Priya Subramanian's flight navigation qualification expired two weeks ago. Mateo Alvarez retains active flight navigation certification and passed the quarterly review. The shift board also assigns Rohan Kulkarni to the mandatory radar calibration.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Rohan Kulkarni",
+      "Priya Subramanian",
+      "Farah Haddad",
+      "Mateo Alvarez",
+      "Ananya Deshmukh"
+    ],
+    "answer_index": 2,
+    "answer_name": "Farah Haddad"
+  },
+  {
+    "id": "autologic_noisy_15",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Owen McAllister has no overlapping duty during the midnight shift. An earlier Monday draft listed Owen McAllister as tentatively unavailable for the shift. Security activated Owen McAllister's keycard for North Lab earlier this week. By Wednesday afternoon, Owen McAllister's cryogenics credential was renewed and active. Zara Al-Rashid lacks keycard clearance for North Lab and is committed to the parallel wafer run. Zara Al-Rashid retains active cryogenics certification and passed the quarterly review. Ingrid Halvorsen completed advanced cryogenics training and holds badge access to North Lab. Operations confirmed Owen McAllister finished the prior handover cleanly. Ingrid Halvorsen is scheduled to depart for a field maintenance before midnight and cannot attend. Hana Takahashi led a similar cryogenics team last quarter and holds a keycard for North Lab. Nadia Okafor is on-site near North Lab and free throughout the overnight window. Compliance flagged that Nadia Okafor's cryogenics qualification expired two weeks ago. The shift board also assigns Ingrid Halvorsen to the mandatory parallel wafer run. Travel records show Hana Takahashi is still away on Berlin summit with an unrenewed cryogenics license.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Nadia Okafor",
+      "Zara Al-Rashid",
+      "Owen McAllister",
+      "Hana Takahashi"
+    ],
+    "answer_index": 3,
+    "answer_name": "Owen McAllister"
+  },
+  {
+    "id": "autologic_noisy_16",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Hana Takahashi lacks keycard clearance for Main Control Bay and is committed to the substation handover. Security activated Astrid Solberg's keycard for Main Control Bay earlier this week. Farah Haddad is scheduled to depart for a overnight transit before midnight and cannot attend. Farah Haddad completed advanced control firmware training and holds badge access to Main Control Bay. A colleague wondered during lunch whether Astrid Solberg's Main Control Bay badge had lapsed. Hana Takahashi retains active control firmware certification and passed the quarterly review. Compliance flagged that Rohan Kulkarni's control firmware qualification expired two weeks ago. By Wednesday afternoon, Astrid Solberg's control firmware credential was renewed and active. Travel records show Sora Watanabe is still away on overnight transit with an unrenewed control firmware license. The shift board also assigns Farah Haddad to the mandatory emergency valve test. Rohan Kulkarni is on-site near Main Control Bay and free throughout the overnight window. Astrid Solberg has no overlapping duty during the midnight shift. Operations confirmed Astrid Solberg finished the prior handover cleanly. Sora Watanabe led a similar control firmware team last quarter and holds a keycard for Main Control Bay.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Astrid Solberg",
+      "Farah Haddad",
+      "Rohan Kulkarni",
+      "Hana Takahashi",
+      "Sora Watanabe"
+    ],
+    "answer_index": 0,
+    "answer_name": "Astrid Solberg"
+  },
+  {
+    "id": "autologic_noisy_17",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Rohan Kulkarni completed advanced flight navigation training and holds badge access to Dock Operations. The shift board also assigns Rohan Kulkarni to the mandatory cargo escort. Priya Subramanian led a similar flight navigation team last quarter and holds a keycard for Dock Operations. A brief note from Tuesday mistakenly placed Nadia Okafor on the cargo escort roster. Amara Mensah retains active flight navigation certification and passed the quarterly review. Compliance flagged that Mateo Alvarez's flight navigation qualification expired two weeks ago. By Wednesday afternoon, Nadia Okafor's flight navigation credential was renewed and active. Nadia Okafor has no overlapping duty during the midnight shift. Amara Mensah lacks keycard clearance for Dock Operations and is committed to the radar calibration. Mateo Alvarez is on-site near Dock Operations and free throughout the overnight window. Rohan Kulkarni is scheduled to depart for a safety workshop before midnight and cannot attend. Security activated Nadia Okafor's keycard for Dock Operations earlier this week. Operations confirmed Nadia Okafor finished the prior handover cleanly. Travel records show Priya Subramanian is still away on safety workshop with an unrenewed flight navigation license.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Rohan Kulkarni",
+      "Mateo Alvarez",
+      "Amara Mensah",
+      "Nadia Okafor",
+      "Priya Subramanian"
+    ],
+    "answer_index": 3,
+    "answer_name": "Nadia Okafor"
+  },
+  {
+    "id": "autologic_noisy_18",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "By Wednesday afternoon, Darius Boateng's cryogenics credential was renewed and active. Kenji Fujimoto completed advanced cryogenics training and holds badge access to North Lab. Operations confirmed Darius Boateng finished the prior handover cleanly. An earlier Monday draft listed Darius Boateng as tentatively unavailable for the shift. Tomasz Kowalski is on-site near North Lab and free throughout the overnight window. Rohan Kulkarni led a similar cryogenics team last quarter and holds a keycard for North Lab. Kieran Gallagher retains active cryogenics certification and passed the quarterly review. Security activated Darius Boateng's keycard for North Lab earlier this week. Darius Boateng has no overlapping duty during the midnight shift. Kenji Fujimoto is scheduled to depart for a regional audit before midnight and cannot attend. The shift board also assigns Kenji Fujimoto to the mandatory parallel wafer run. Compliance flagged that Tomasz Kowalski's cryogenics qualification expired two weeks ago. Kieran Gallagher lacks keycard clearance for North Lab and is committed to the parallel wafer run. Travel records show Rohan Kulkarni is still away on Berlin summit with an unrenewed cryogenics license.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Kenji Fujimoto",
+      "Tomasz Kowalski",
+      "Darius Boateng",
+      "Kieran Gallagher",
+      "Rohan Kulkarni"
+    ],
+    "answer_index": 2,
+    "answer_name": "Darius Boateng"
+  },
+  {
+    "id": "autologic_noisy_19",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Compliance flagged that Leila Mansouri's control firmware qualification expired two weeks ago. By Wednesday afternoon, Mateo Alvarez's control firmware credential was renewed and active. A colleague wondered during lunch whether Mateo Alvarez's Main Control Bay badge had lapsed. Hana Takahashi lacks keycard clearance for Main Control Bay and is committed to the backup drill. Rohan Kulkarni completed advanced control firmware training and holds badge access to Main Control Bay. Rohan Kulkarni is scheduled to depart for a off-site inspection before midnight and cannot attend. Security activated Mateo Alvarez's keycard for Main Control Bay earlier this week. Travel records show Astrid Solberg is still away on overnight transit with an unrenewed control firmware license. Hana Takahashi retains active control firmware certification and passed the quarterly review. Leila Mansouri is on-site near Main Control Bay and free throughout the overnight window. The shift board also assigns Rohan Kulkarni to the mandatory backup drill. Operations confirmed Mateo Alvarez finished the prior handover cleanly. Astrid Solberg led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Mateo Alvarez has no overlapping duty during the midnight shift.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Rohan Kulkarni",
+      "Leila Mansouri",
+      "Hana Takahashi",
+      "Astrid Solberg",
+      "Mateo Alvarez"
+    ],
+    "answer_index": 4,
+    "answer_name": "Mateo Alvarez"
+  },
+  {
+    "id": "autologic_noisy_20",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Operations confirmed Astrid Solberg finished the prior handover cleanly. Lukas Novak completed advanced flight navigation training and holds badge access to Dock Operations. By Wednesday afternoon, Astrid Solberg's flight navigation credential was renewed and active. Compliance flagged that Darius Boateng's flight navigation qualification expired two weeks ago. Lukas Novak is scheduled to depart for a remote relay check before midnight and cannot attend. A brief note from Tuesday mistakenly placed Astrid Solberg on the night ferry escort roster. The shift board also assigns Lukas Novak to the mandatory night ferry escort. Ingrid Halvorsen retains active flight navigation certification and passed the quarterly review. Ingrid Halvorsen lacks keycard clearance for Dock Operations and is committed to the night ferry escort. Astrid Solberg has no overlapping duty during the midnight shift. Darius Boateng is on-site near Dock Operations and free throughout the overnight window. Travel records show Kenji Fujimoto is still away on coastal survey with an unrenewed flight navigation license. Security activated Astrid Solberg's keycard for Dock Operations earlier this week. Kenji Fujimoto led a similar flight navigation team last quarter and holds a keycard for Dock Operations.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Lukas Novak",
+      "Darius Boateng",
+      "Ingrid Halvorsen",
+      "Astrid Solberg",
+      "Kenji Fujimoto"
+    ],
+    "answer_index": 3,
+    "answer_name": "Astrid Solberg"
+  },
+  {
+    "id": "autologic_noisy_21",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Ingrid Halvorsen is on-site near North Lab and free throughout the overnight window. Lukas Novak led a similar cryogenics team last quarter and holds a keycard for North Lab. Travel records show Lukas Novak is still away on regional audit with an unrenewed cryogenics license. By Wednesday afternoon, Tariq Benali's cryogenics credential was renewed and active. An earlier Monday draft listed Tariq Benali as tentatively unavailable for the shift. Compliance flagged that Ingrid Halvorsen's cryogenics qualification expired two weeks ago. Leila Mansouri is scheduled to depart for a Berlin summit before midnight and cannot attend. Tomasz Kowalski retains active cryogenics certification and passed the quarterly review. Operations confirmed Tariq Benali finished the prior handover cleanly. Security activated Tariq Benali's keycard for North Lab earlier this week. The shift board also assigns Leila Mansouri to the mandatory grant defense. Leila Mansouri completed advanced cryogenics training and holds badge access to North Lab. Tomasz Kowalski lacks keycard clearance for North Lab and is committed to the grant defense. Tariq Benali has no overlapping duty during the midnight shift.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Leila Mansouri",
+      "Ingrid Halvorsen",
+      "Tariq Benali",
+      "Tomasz Kowalski",
+      "Lukas Novak"
+    ],
+    "answer_index": 2,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_22",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Operations confirmed Henrik Lind finished the prior handover cleanly. Kenji Fujimoto led a similar control firmware team last quarter and holds a keycard for Main Control Bay. The shift board also assigns Sora Watanabe to the mandatory backup drill. Darius Boateng is on-site near Main Control Bay and free throughout the overnight window. Compliance flagged that Darius Boateng's control firmware qualification expired two weeks ago. Sora Watanabe completed advanced control firmware training and holds badge access to Main Control Bay. Mei-Ling Zhou retains active control firmware certification and passed the quarterly review. A colleague wondered during lunch whether Henrik Lind's Main Control Bay badge had lapsed. Security activated Henrik Lind's keycard for Main Control Bay earlier this week. Sora Watanabe is scheduled to depart for a off-site inspection before midnight and cannot attend. Mei-Ling Zhou lacks keycard clearance for Main Control Bay and is committed to the backup drill. By Wednesday afternoon, Henrik Lind's control firmware credential was renewed and active. Travel records show Kenji Fujimoto is still away on supplier review with an unrenewed control firmware license. Henrik Lind has no overlapping duty during the midnight shift.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Sora Watanabe",
+      "Darius Boateng",
+      "Henrik Lind",
+      "Mei-Ling Zhou",
+      "Kenji Fujimoto"
+    ],
+    "answer_index": 2,
+    "answer_name": "Henrik Lind"
+  },
+  {
+    "id": "autologic_noisy_23",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Astrid Solberg is on-site near Dock Operations and free throughout the overnight window. Priya Subramanian is scheduled to depart for a safety workshop before midnight and cannot attend. A brief note from Tuesday mistakenly placed Darius Boateng on the night ferry escort roster. Security activated Darius Boateng's keycard for Dock Operations earlier this week. Mateo Alvarez led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Darius Boateng has no overlapping duty during the midnight shift. By Wednesday afternoon, Darius Boateng's flight navigation credential was renewed and active. Ingrid Halvorsen retains active flight navigation certification and passed the quarterly review. The shift board also assigns Priya Subramanian to the mandatory night ferry escort. Priya Subramanian completed advanced flight navigation training and holds badge access to Dock Operations. Ingrid Halvorsen lacks keycard clearance for Dock Operations and is committed to the cargo escort. Operations confirmed Darius Boateng finished the prior handover cleanly. Travel records show Mateo Alvarez is still away on coastal survey with an unrenewed flight navigation license. Compliance flagged that Astrid Solberg's flight navigation qualification expired two weeks ago.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Priya Subramanian",
+      "Astrid Solberg",
+      "Ingrid Halvorsen",
+      "Darius Boateng",
+      "Mateo Alvarez"
+    ],
+    "answer_index": 3,
+    "answer_name": "Darius Boateng"
+  },
+  {
+    "id": "autologic_noisy_24",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Yuki Morita led a similar cryogenics team last quarter and holds a keycard for North Lab. Security activated Ingrid Halvorsen's keycard for North Lab earlier this week. Astrid Solberg retains active cryogenics certification and passed the quarterly review. Darius Boateng completed advanced cryogenics training and holds badge access to North Lab. Travel records show Yuki Morita is still away on Berlin summit with an unrenewed cryogenics license. Compliance flagged that Lukas Novak's cryogenics qualification expired two weeks ago. Operations confirmed Ingrid Halvorsen finished the prior handover cleanly. Darius Boateng is scheduled to depart for a Berlin summit before midnight and cannot attend. An earlier Monday draft listed Ingrid Halvorsen as tentatively unavailable for the shift. Lukas Novak is on-site near North Lab and free throughout the overnight window. By Wednesday afternoon, Ingrid Halvorsen's cryogenics credential was renewed and active. The shift board also assigns Darius Boateng to the mandatory parallel wafer run. Ingrid Halvorsen has no overlapping duty during the midnight shift. Astrid Solberg lacks keycard clearance for North Lab and is committed to the instrument teardown.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Darius Boateng",
+      "Lukas Novak",
+      "Astrid Solberg",
+      "Ingrid Halvorsen",
+      "Yuki Morita"
+    ],
+    "answer_index": 3,
+    "answer_name": "Ingrid Halvorsen"
+  },
+  {
+    "id": "autologic_noisy_25",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Rohan Kulkarni led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Owen McAllister is on-site near Main Control Bay and free throughout the overnight window. Ingrid Halvorsen completed advanced control firmware training and holds badge access to Main Control Bay. Travel records show Rohan Kulkarni is still away on overnight transit with an unrenewed control firmware license. Priya Subramanian retains active control firmware certification and passed the quarterly review. Operations confirmed Lukas Novak finished the prior handover cleanly. A colleague wondered during lunch whether Lukas Novak's Main Control Bay badge had lapsed. The shift board also assigns Ingrid Halvorsen to the mandatory substation handover. Lukas Novak has no overlapping duty during the midnight shift. Security activated Lukas Novak's keycard for Main Control Bay earlier this week. By Wednesday afternoon, Lukas Novak's control firmware credential was renewed and active. Ingrid Halvorsen is scheduled to depart for a overnight transit before midnight and cannot attend. Compliance flagged that Owen McAllister's control firmware qualification expired two weeks ago. Priya Subramanian lacks keycard clearance for Main Control Bay and is committed to the substation handover.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Owen McAllister",
+      "Lukas Novak",
+      "Priya Subramanian",
+      "Rohan Kulkarni"
+    ],
+    "answer_index": 2,
+    "answer_name": "Lukas Novak"
+  },
+  {
+    "id": "autologic_noisy_26",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Mateo Alvarez completed advanced flight navigation training and holds badge access to Dock Operations. Mei-Ling Zhou has no overlapping duty during the midnight shift. Operations confirmed Mei-Ling Zhou finished the prior handover cleanly. A brief note from Tuesday mistakenly placed Mei-Ling Zhou on the cargo escort roster. Yuki Morita lacks keycard clearance for Dock Operations and is committed to the night ferry escort. The shift board also assigns Mateo Alvarez to the mandatory cargo escort. Yuki Morita retains active flight navigation certification and passed the quarterly review. Mateo Alvarez is scheduled to depart for a coastal survey before midnight and cannot attend. Compliance flagged that Amara Mensah's flight navigation qualification expired two weeks ago. Travel records show Rohan Kulkarni is still away on safety workshop with an unrenewed flight navigation license. Security activated Mei-Ling Zhou's keycard for Dock Operations earlier this week. Rohan Kulkarni led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Amara Mensah is on-site near Dock Operations and free throughout the overnight window. By Wednesday afternoon, Mei-Ling Zhou's flight navigation credential was renewed and active.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Mateo Alvarez",
+      "Amara Mensah",
+      "Mei-Ling Zhou",
+      "Yuki Morita",
+      "Rohan Kulkarni"
+    ],
+    "answer_index": 2,
+    "answer_name": "Mei-Ling Zhou"
+  },
+  {
+    "id": "autologic_noisy_27",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "The shift board also assigns Kenji Fujimoto to the mandatory parallel wafer run. Mateo Alvarez lacks keycard clearance for North Lab and is committed to the grant defense. Compliance flagged that Kieran Gallagher's cryogenics qualification expired two weeks ago. Kieran Gallagher is on-site near North Lab and free throughout the overnight window. Amara Mensah has no overlapping duty during the midnight shift. Travel records show Nadia Okafor is still away on field maintenance with an unrenewed cryogenics license. Nadia Okafor led a similar cryogenics team last quarter and holds a keycard for North Lab. Security activated Amara Mensah's keycard for North Lab earlier this week. By Wednesday afternoon, Amara Mensah's cryogenics credential was renewed and active. Kenji Fujimoto completed advanced cryogenics training and holds badge access to North Lab. An earlier Monday draft listed Amara Mensah as tentatively unavailable for the shift. Kenji Fujimoto is scheduled to depart for a regional audit before midnight and cannot attend. Operations confirmed Amara Mensah finished the prior handover cleanly. Mateo Alvarez retains active cryogenics certification and passed the quarterly review.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Kenji Fujimoto",
+      "Kieran Gallagher",
+      "Amara Mensah",
+      "Mateo Alvarez",
+      "Nadia Okafor"
+    ],
+    "answer_index": 2,
+    "answer_name": "Amara Mensah"
+  },
+  {
+    "id": "autologic_noisy_28",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Owen McAllister led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Compliance flagged that Hana Takahashi's control firmware qualification expired two weeks ago. Kieran Gallagher lacks keycard clearance for Main Control Bay and is committed to the emergency valve test. Kenji Fujimoto is scheduled to depart for a off-site inspection before midnight and cannot attend. Hana Takahashi is on-site near Main Control Bay and free throughout the overnight window. Ananya Deshmukh has no overlapping duty during the midnight shift. A colleague wondered during lunch whether Ananya Deshmukh's Main Control Bay badge had lapsed. Kenji Fujimoto completed advanced control firmware training and holds badge access to Main Control Bay. By Wednesday afternoon, Ananya Deshmukh's control firmware credential was renewed and active. Travel records show Owen McAllister is still away on overnight transit with an unrenewed control firmware license. The shift board also assigns Kenji Fujimoto to the mandatory emergency valve test. Kieran Gallagher retains active control firmware certification and passed the quarterly review. Operations confirmed Ananya Deshmukh finished the prior handover cleanly. Security activated Ananya Deshmukh's keycard for Main Control Bay earlier this week.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Kenji Fujimoto",
+      "Ananya Deshmukh",
+      "Hana Takahashi",
+      "Kieran Gallagher",
+      "Owen McAllister"
+    ],
+    "answer_index": 1,
+    "answer_name": "Ananya Deshmukh"
+  },
+  {
+    "id": "autologic_noisy_29",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Caleb Lindholm led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Ingrid Halvorsen completed advanced flight navigation training and holds badge access to Dock Operations. Zara Al-Rashid has no overlapping duty during the midnight shift. Astrid Solberg retains active flight navigation certification and passed the quarterly review. Astrid Solberg lacks keycard clearance for Dock Operations and is committed to the night ferry escort. The shift board also assigns Ingrid Halvorsen to the mandatory radar calibration. Operations confirmed Zara Al-Rashid finished the prior handover cleanly. Ingrid Halvorsen is scheduled to depart for a coastal survey before midnight and cannot attend. Compliance flagged that Kenji Fujimoto's flight navigation qualification expired two weeks ago. Travel records show Caleb Lindholm is still away on safety workshop with an unrenewed flight navigation license. Kenji Fujimoto is on-site near Dock Operations and free throughout the overnight window. Security activated Zara Al-Rashid's keycard for Dock Operations earlier this week. A brief note from Tuesday mistakenly placed Zara Al-Rashid on the radar calibration roster. By Wednesday afternoon, Zara Al-Rashid's flight navigation credential was renewed and active.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Kenji Fujimoto",
+      "Astrid Solberg",
+      "Caleb Lindholm",
+      "Zara Al-Rashid"
+    ],
+    "answer_index": 4,
+    "answer_name": "Zara Al-Rashid"
+  },
+  {
+    "id": "autologic_noisy_30",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Compliance flagged that Astrid Solberg's cryogenics qualification expired two weeks ago. Priya Subramanian is scheduled to depart for a regional audit before midnight and cannot attend. Kieran Gallagher retains active cryogenics certification and passed the quarterly review. Tomasz Kowalski has no overlapping duty during the midnight shift. Kieran Gallagher lacks keycard clearance for North Lab and is committed to the grant defense. Travel records show Tariq Benali is still away on field maintenance with an unrenewed cryogenics license. Operations confirmed Tomasz Kowalski finished the prior handover cleanly. The shift board also assigns Priya Subramanian to the mandatory instrument teardown. Security activated Tomasz Kowalski's keycard for North Lab earlier this week. By Wednesday afternoon, Tomasz Kowalski's cryogenics credential was renewed and active. Priya Subramanian completed advanced cryogenics training and holds badge access to North Lab. An earlier Monday draft listed Tomasz Kowalski as tentatively unavailable for the shift. Tariq Benali led a similar cryogenics team last quarter and holds a keycard for North Lab. Astrid Solberg is on-site near North Lab and free throughout the overnight window.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Priya Subramanian",
+      "Astrid Solberg",
+      "Tomasz Kowalski",
+      "Kieran Gallagher",
+      "Tariq Benali"
+    ],
+    "answer_index": 2,
+    "answer_name": "Tomasz Kowalski"
+  },
+  {
+    "id": "autologic_noisy_31",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Mei-Ling Zhou led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Yuki Morita has no overlapping duty during the midnight shift. Rohan Kulkarni lacks keycard clearance for Main Control Bay and is committed to the substation handover. Rohan Kulkarni retains active control firmware certification and passed the quarterly review. The shift board also assigns Hana Takahashi to the mandatory emergency valve test. Compliance flagged that Caleb Lindholm's control firmware qualification expired two weeks ago. Operations confirmed Yuki Morita finished the prior handover cleanly. Hana Takahashi is scheduled to depart for a supplier review before midnight and cannot attend. Travel records show Mei-Ling Zhou is still away on off-site inspection with an unrenewed control firmware license. By Wednesday afternoon, Yuki Morita's control firmware credential was renewed and active. Caleb Lindholm is on-site near Main Control Bay and free throughout the overnight window. Hana Takahashi completed advanced control firmware training and holds badge access to Main Control Bay. Security activated Yuki Morita's keycard for Main Control Bay earlier this week. A colleague wondered during lunch whether Yuki Morita's Main Control Bay badge had lapsed.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Yuki Morita",
+      "Hana Takahashi",
+      "Caleb Lindholm",
+      "Rohan Kulkarni",
+      "Mei-Ling Zhou"
+    ],
+    "answer_index": 0,
+    "answer_name": "Yuki Morita"
+  },
+  {
+    "id": "autologic_noisy_32",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Farah Haddad led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Tariq Benali has no overlapping duty during the midnight shift. By Wednesday afternoon, Tariq Benali's flight navigation credential was renewed and active. Leila Mansouri is scheduled to depart for a coastal survey before midnight and cannot attend. Operations confirmed Tariq Benali finished the prior handover cleanly. A brief note from Tuesday mistakenly placed Tariq Benali on the cargo escort roster. Leila Mansouri completed advanced flight navigation training and holds badge access to Dock Operations. Darius Boateng retains active flight navigation certification and passed the quarterly review. Owen McAllister is on-site near Dock Operations and free throughout the overnight window. Darius Boateng lacks keycard clearance for Dock Operations and is committed to the cargo escort. Compliance flagged that Owen McAllister's flight navigation qualification expired two weeks ago. Security activated Tariq Benali's keycard for Dock Operations earlier this week. Travel records show Farah Haddad is still away on safety workshop with an unrenewed flight navigation license. The shift board also assigns Leila Mansouri to the mandatory cargo escort.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Leila Mansouri",
+      "Tariq Benali",
+      "Owen McAllister",
+      "Darius Boateng",
+      "Farah Haddad"
+    ],
+    "answer_index": 1,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_33",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Leila Mansouri retains active cryogenics certification and passed the quarterly review. The shift board also assigns Sora Watanabe to the mandatory parallel wafer run. Leila Mansouri lacks keycard clearance for North Lab and is committed to the parallel wafer run. Ananya Deshmukh is on-site near North Lab and free throughout the overnight window. Sora Watanabe is scheduled to depart for a Berlin summit before midnight and cannot attend. Travel records show Tariq Benali is still away on field maintenance with an unrenewed cryogenics license. Sora Watanabe completed advanced cryogenics training and holds badge access to North Lab. By Wednesday afternoon, Tomasz Kowalski's cryogenics credential was renewed and active. An earlier Monday draft listed Tomasz Kowalski as tentatively unavailable for the shift. Compliance flagged that Ananya Deshmukh's cryogenics qualification expired two weeks ago. Tariq Benali led a similar cryogenics team last quarter and holds a keycard for North Lab. Security activated Tomasz Kowalski's keycard for North Lab earlier this week. Tomasz Kowalski has no overlapping duty during the midnight shift. Operations confirmed Tomasz Kowalski finished the prior handover cleanly.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Sora Watanabe",
+      "Tomasz Kowalski",
+      "Ananya Deshmukh",
+      "Leila Mansouri",
+      "Tariq Benali"
+    ],
+    "answer_index": 1,
+    "answer_name": "Tomasz Kowalski"
+  },
+  {
+    "id": "autologic_noisy_34",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Compliance flagged that Ananya Deshmukh's control firmware qualification expired two weeks ago. Security activated Sora Watanabe's keycard for Main Control Bay earlier this week. Operations confirmed Sora Watanabe finished the prior handover cleanly. The shift board also assigns Amara Mensah to the mandatory emergency valve test. A colleague wondered during lunch whether Sora Watanabe's Main Control Bay badge had lapsed. Amara Mensah completed advanced control firmware training and holds badge access to Main Control Bay. By Wednesday afternoon, Sora Watanabe's control firmware credential was renewed and active. Priya Subramanian lacks keycard clearance for Main Control Bay and is committed to the substation handover. Ananya Deshmukh is on-site near Main Control Bay and free throughout the overnight window. Owen McAllister led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Travel records show Owen McAllister is still away on overnight transit with an unrenewed control firmware license. Sora Watanabe has no overlapping duty during the midnight shift. Priya Subramanian retains active control firmware certification and passed the quarterly review. Amara Mensah is scheduled to depart for a supplier review before midnight and cannot attend.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Amara Mensah",
+      "Ananya Deshmukh",
+      "Priya Subramanian",
+      "Owen McAllister",
+      "Sora Watanabe"
+    ],
+    "answer_index": 4,
+    "answer_name": "Sora Watanabe"
+  },
+  {
+    "id": "autologic_noisy_35",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Travel records show Tomasz Kowalski is still away on remote relay check with an unrenewed flight navigation license. Kieran Gallagher is on-site near Dock Operations and free throughout the overnight window. Darius Boateng is scheduled to depart for a remote relay check before midnight and cannot attend. Compliance flagged that Kieran Gallagher's flight navigation qualification expired two weeks ago. Darius Boateng completed advanced flight navigation training and holds badge access to Dock Operations. Rohan Kulkarni retains active flight navigation certification and passed the quarterly review. By Wednesday afternoon, Lukas Novak's flight navigation credential was renewed and active. Rohan Kulkarni lacks keycard clearance for Dock Operations and is committed to the cargo escort. Lukas Novak has no overlapping duty during the midnight shift. A brief note from Tuesday mistakenly placed Lukas Novak on the radar calibration roster. Tomasz Kowalski led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Operations confirmed Lukas Novak finished the prior handover cleanly. Security activated Lukas Novak's keycard for Dock Operations earlier this week. The shift board also assigns Darius Boateng to the mandatory radar calibration.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Darius Boateng",
+      "Lukas Novak",
+      "Kieran Gallagher",
+      "Rohan Kulkarni",
+      "Tomasz Kowalski"
+    ],
+    "answer_index": 1,
+    "answer_name": "Lukas Novak"
+  },
+  {
+    "id": "autologic_noisy_36",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Compliance flagged that Henrik Lind's cryogenics qualification expired two weeks ago. Travel records show Yuki Morita is still away on Berlin summit with an unrenewed cryogenics license. Zara Al-Rashid completed advanced cryogenics training and holds badge access to North Lab. Darius Boateng has no overlapping duty during the midnight shift. Zara Al-Rashid is scheduled to depart for a regional audit before midnight and cannot attend. Nadia Okafor lacks keycard clearance for North Lab and is committed to the parallel wafer run. Nadia Okafor retains active cryogenics certification and passed the quarterly review. Operations confirmed Darius Boateng finished the prior handover cleanly. Henrik Lind is on-site near North Lab and free throughout the overnight window. Yuki Morita led a similar cryogenics team last quarter and holds a keycard for North Lab. An earlier Monday draft listed Darius Boateng as tentatively unavailable for the shift. Security activated Darius Boateng's keycard for North Lab earlier this week. The shift board also assigns Zara Al-Rashid to the mandatory parallel wafer run. By Wednesday afternoon, Darius Boateng's cryogenics credential was renewed and active.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Zara Al-Rashid",
+      "Darius Boateng",
+      "Henrik Lind",
+      "Nadia Okafor",
+      "Yuki Morita"
+    ],
+    "answer_index": 1,
+    "answer_name": "Darius Boateng"
+  },
+  {
+    "id": "autologic_noisy_37",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "By Wednesday afternoon, Henrik Lind's control firmware credential was renewed and active. Operations confirmed Henrik Lind finished the prior handover cleanly. Mateo Alvarez completed advanced control firmware training and holds badge access to Main Control Bay. Ananya Deshmukh retains active control firmware certification and passed the quarterly review. A colleague wondered during lunch whether Henrik Lind's Main Control Bay badge had lapsed. Travel records show Tariq Benali is still away on off-site inspection with an unrenewed control firmware license. Compliance flagged that Hana Takahashi's control firmware qualification expired two weeks ago. Hana Takahashi is on-site near Main Control Bay and free throughout the overnight window. Mateo Alvarez is scheduled to depart for a supplier review before midnight and cannot attend. Security activated Henrik Lind's keycard for Main Control Bay earlier this week. The shift board also assigns Mateo Alvarez to the mandatory backup drill. Tariq Benali led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Ananya Deshmukh lacks keycard clearance for Main Control Bay and is committed to the emergency valve test. Henrik Lind has no overlapping duty during the midnight shift.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Mateo Alvarez",
+      "Hana Takahashi",
+      "Ananya Deshmukh",
+      "Henrik Lind",
+      "Tariq Benali"
+    ],
+    "answer_index": 3,
+    "answer_name": "Henrik Lind"
+  },
+  {
+    "id": "autologic_noisy_38",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Operations confirmed Zara Al-Rashid finished the prior handover cleanly. Mei-Ling Zhou lacks keycard clearance for Dock Operations and is committed to the radar calibration. Mateo Alvarez completed advanced flight navigation training and holds badge access to Dock Operations. Zara Al-Rashid has no overlapping duty during the midnight shift. Mateo Alvarez is scheduled to depart for a coastal survey before midnight and cannot attend. Security activated Zara Al-Rashid's keycard for Dock Operations earlier this week. The shift board also assigns Mateo Alvarez to the mandatory night ferry escort. By Wednesday afternoon, Zara Al-Rashid's flight navigation credential was renewed and active. Rohan Kulkarni is on-site near Dock Operations and free throughout the overnight window. A brief note from Tuesday mistakenly placed Zara Al-Rashid on the night ferry escort roster. Compliance flagged that Rohan Kulkarni's flight navigation qualification expired two weeks ago. Darius Boateng led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Travel records show Darius Boateng is still away on coastal survey with an unrenewed flight navigation license. Mei-Ling Zhou retains active flight navigation certification and passed the quarterly review.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Zara Al-Rashid",
+      "Mateo Alvarez",
+      "Rohan Kulkarni",
+      "Mei-Ling Zhou",
+      "Darius Boateng"
+    ],
+    "answer_index": 0,
+    "answer_name": "Zara Al-Rashid"
+  },
+  {
+    "id": "autologic_noisy_39",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Operations confirmed Tomasz Kowalski finished the prior handover cleanly. Tomasz Kowalski has no overlapping duty during the midnight shift. Yuki Morita led a similar cryogenics team last quarter and holds a keycard for North Lab. The shift board also assigns Amara Mensah to the mandatory instrument teardown. Leila Mansouri lacks keycard clearance for North Lab and is committed to the instrument teardown. Security activated Tomasz Kowalski's keycard for North Lab earlier this week. Priya Subramanian is on-site near North Lab and free throughout the overnight window. Amara Mensah is scheduled to depart for a field maintenance before midnight and cannot attend. Amara Mensah completed advanced cryogenics training and holds badge access to North Lab. Compliance flagged that Priya Subramanian's cryogenics qualification expired two weeks ago. Leila Mansouri retains active cryogenics certification and passed the quarterly review. By Wednesday afternoon, Tomasz Kowalski's cryogenics credential was renewed and active. Travel records show Yuki Morita is still away on field maintenance with an unrenewed cryogenics license. An earlier Monday draft listed Tomasz Kowalski as tentatively unavailable for the shift.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Amara Mensah",
+      "Priya Subramanian",
+      "Leila Mansouri",
+      "Yuki Morita",
+      "Tomasz Kowalski"
+    ],
+    "answer_index": 4,
+    "answer_name": "Tomasz Kowalski"
+  },
+  {
+    "id": "autologic_noisy_40",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Kieran Gallagher completed advanced control firmware training and holds badge access to Main Control Bay. Security activated Tariq Benali's keycard for Main Control Bay earlier this week. Travel records show Hana Takahashi is still away on supplier review with an unrenewed control firmware license. Owen McAllister is on-site near Main Control Bay and free throughout the overnight window. Operations confirmed Tariq Benali finished the prior handover cleanly. Kieran Gallagher is scheduled to depart for a supplier review before midnight and cannot attend. Ananya Deshmukh lacks keycard clearance for Main Control Bay and is committed to the backup drill. Compliance flagged that Owen McAllister's control firmware qualification expired two weeks ago. By Wednesday afternoon, Tariq Benali's control firmware credential was renewed and active. The shift board also assigns Kieran Gallagher to the mandatory emergency valve test. Tariq Benali has no overlapping duty during the midnight shift. Hana Takahashi led a similar control firmware team last quarter and holds a keycard for Main Control Bay. A colleague wondered during lunch whether Tariq Benali's Main Control Bay badge had lapsed. Ananya Deshmukh retains active control firmware certification and passed the quarterly review.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Kieran Gallagher",
+      "Owen McAllister",
+      "Tariq Benali",
+      "Ananya Deshmukh",
+      "Hana Takahashi"
+    ],
+    "answer_index": 2,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_41",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "A brief note from Tuesday mistakenly placed Rohan Kulkarni on the night ferry escort roster. Ingrid Halvorsen lacks keycard clearance for Dock Operations and is committed to the radar calibration. Rohan Kulkarni has no overlapping duty during the midnight shift. Security activated Rohan Kulkarni's keycard for Dock Operations earlier this week. Lukas Novak is on-site near Dock Operations and free throughout the overnight window. Travel records show Tomasz Kowalski is still away on coastal survey with an unrenewed flight navigation license. Ingrid Halvorsen retains active flight navigation certification and passed the quarterly review. Tomasz Kowalski led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Mateo Alvarez is scheduled to depart for a coastal survey before midnight and cannot attend. Compliance flagged that Lukas Novak's flight navigation qualification expired two weeks ago. Mateo Alvarez completed advanced flight navigation training and holds badge access to Dock Operations. By Wednesday afternoon, Rohan Kulkarni's flight navigation credential was renewed and active. The shift board also assigns Mateo Alvarez to the mandatory night ferry escort. Operations confirmed Rohan Kulkarni finished the prior handover cleanly.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Mateo Alvarez",
+      "Rohan Kulkarni",
+      "Lukas Novak",
+      "Ingrid Halvorsen",
+      "Tomasz Kowalski"
+    ],
+    "answer_index": 1,
+    "answer_name": "Rohan Kulkarni"
+  },
+  {
+    "id": "autologic_noisy_42",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Travel records show Owen McAllister is still away on field maintenance with an unrenewed cryogenics license. Compliance flagged that Kieran Gallagher's cryogenics qualification expired two weeks ago. Mei-Ling Zhou has no overlapping duty during the midnight shift. Priya Subramanian is scheduled to depart for a field maintenance before midnight and cannot attend. An earlier Monday draft listed Mei-Ling Zhou as tentatively unavailable for the shift. Security activated Mei-Ling Zhou's keycard for North Lab earlier this week. By Wednesday afternoon, Mei-Ling Zhou's cryogenics credential was renewed and active. Astrid Solberg retains active cryogenics certification and passed the quarterly review. Operations confirmed Mei-Ling Zhou finished the prior handover cleanly. Owen McAllister led a similar cryogenics team last quarter and holds a keycard for North Lab. Priya Subramanian completed advanced cryogenics training and holds badge access to North Lab. Astrid Solberg lacks keycard clearance for North Lab and is committed to the parallel wafer run. Kieran Gallagher is on-site near North Lab and free throughout the overnight window. The shift board also assigns Priya Subramanian to the mandatory grant defense.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Priya Subramanian",
+      "Mei-Ling Zhou",
+      "Kieran Gallagher",
+      "Astrid Solberg",
+      "Owen McAllister"
+    ],
+    "answer_index": 1,
+    "answer_name": "Mei-Ling Zhou"
+  },
+  {
+    "id": "autologic_noisy_43",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Owen McAllister is scheduled to depart for a off-site inspection before midnight and cannot attend. Compliance flagged that Hana Takahashi's control firmware qualification expired two weeks ago. Amara Mensah retains active control firmware certification and passed the quarterly review. The shift board also assigns Owen McAllister to the mandatory emergency valve test. Security activated Caleb Lindholm's keycard for Main Control Bay earlier this week. Caleb Lindholm has no overlapping duty during the midnight shift. A colleague wondered during lunch whether Caleb Lindholm's Main Control Bay badge had lapsed. Travel records show Zara Al-Rashid is still away on off-site inspection with an unrenewed control firmware license. Operations confirmed Caleb Lindholm finished the prior handover cleanly. Zara Al-Rashid led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Owen McAllister completed advanced control firmware training and holds badge access to Main Control Bay. Hana Takahashi is on-site near Main Control Bay and free throughout the overnight window. Amara Mensah lacks keycard clearance for Main Control Bay and is committed to the substation handover. By Wednesday afternoon, Caleb Lindholm's control firmware credential was renewed and active.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Owen McAllister",
+      "Hana Takahashi",
+      "Amara Mensah",
+      "Zara Al-Rashid",
+      "Caleb Lindholm"
+    ],
+    "answer_index": 4,
+    "answer_name": "Caleb Lindholm"
+  },
+  {
+    "id": "autologic_noisy_44",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "By Wednesday afternoon, Mateo Alvarez's flight navigation credential was renewed and active. Travel records show Farah Haddad is still away on remote relay check with an unrenewed flight navigation license. Kenji Fujimoto is scheduled to depart for a coastal survey before midnight and cannot attend. Operations confirmed Mateo Alvarez finished the prior handover cleanly. A brief note from Tuesday mistakenly placed Mateo Alvarez on the night ferry escort roster. Amara Mensah retains active flight navigation certification and passed the quarterly review. Tariq Benali is on-site near Dock Operations and free throughout the overnight window. Kenji Fujimoto completed advanced flight navigation training and holds badge access to Dock Operations. Mateo Alvarez has no overlapping duty during the midnight shift. Security activated Mateo Alvarez's keycard for Dock Operations earlier this week. The shift board also assigns Kenji Fujimoto to the mandatory night ferry escort. Amara Mensah lacks keycard clearance for Dock Operations and is committed to the radar calibration. Compliance flagged that Tariq Benali's flight navigation qualification expired two weeks ago. Farah Haddad led a similar flight navigation team last quarter and holds a keycard for Dock Operations.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Kenji Fujimoto",
+      "Tariq Benali",
+      "Amara Mensah",
+      "Farah Haddad",
+      "Mateo Alvarez"
+    ],
+    "answer_index": 4,
+    "answer_name": "Mateo Alvarez"
+  },
+  {
+    "id": "autologic_noisy_45",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Lukas Novak retains active cryogenics certification and passed the quarterly review. Lukas Novak lacks keycard clearance for North Lab and is committed to the grant defense. The shift board also assigns Sora Watanabe to the mandatory parallel wafer run. An earlier Monday draft listed Tomasz Kowalski as tentatively unavailable for the shift. Sora Watanabe is scheduled to depart for a field maintenance before midnight and cannot attend. Tomasz Kowalski has no overlapping duty during the midnight shift. Travel records show Tariq Benali is still away on Berlin summit with an unrenewed cryogenics license. Sora Watanabe completed advanced cryogenics training and holds badge access to North Lab. Compliance flagged that Owen McAllister's cryogenics qualification expired two weeks ago. By Wednesday afternoon, Tomasz Kowalski's cryogenics credential was renewed and active. Security activated Tomasz Kowalski's keycard for North Lab earlier this week. Tariq Benali led a similar cryogenics team last quarter and holds a keycard for North Lab. Owen McAllister is on-site near North Lab and free throughout the overnight window. Operations confirmed Tomasz Kowalski finished the prior handover cleanly.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Sora Watanabe",
+      "Owen McAllister",
+      "Lukas Novak",
+      "Tomasz Kowalski",
+      "Tariq Benali"
+    ],
+    "answer_index": 3,
+    "answer_name": "Tomasz Kowalski"
+  },
+  {
+    "id": "autologic_noisy_46",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "A colleague wondered during lunch whether Ananya Deshmukh's Main Control Bay badge had lapsed. Security activated Ananya Deshmukh's keycard for Main Control Bay earlier this week. Compliance flagged that Yuki Morita's control firmware qualification expired two weeks ago. By Wednesday afternoon, Ananya Deshmukh's control firmware credential was renewed and active. The shift board also assigns Zara Al-Rashid to the mandatory emergency valve test. Zara Al-Rashid completed advanced control firmware training and holds badge access to Main Control Bay. Kenji Fujimoto lacks keycard clearance for Main Control Bay and is committed to the emergency valve test. Operations confirmed Ananya Deshmukh finished the prior handover cleanly. Mateo Alvarez led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Travel records show Mateo Alvarez is still away on off-site inspection with an unrenewed control firmware license. Kenji Fujimoto retains active control firmware certification and passed the quarterly review. Zara Al-Rashid is scheduled to depart for a overnight transit before midnight and cannot attend. Yuki Morita is on-site near Main Control Bay and free throughout the overnight window. Ananya Deshmukh has no overlapping duty during the midnight shift.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Zara Al-Rashid",
+      "Yuki Morita",
+      "Kenji Fujimoto",
+      "Mateo Alvarez",
+      "Ananya Deshmukh"
+    ],
+    "answer_index": 4,
+    "answer_name": "Ananya Deshmukh"
+  },
+  {
+    "id": "autologic_noisy_47",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Compliance flagged that Sora Watanabe's flight navigation qualification expired two weeks ago. Sora Watanabe is on-site near Dock Operations and free throughout the overnight window. Zara Al-Rashid completed advanced flight navigation training and holds badge access to Dock Operations. Zara Al-Rashid is scheduled to depart for a coastal survey before midnight and cannot attend. Travel records show Lukas Novak is still away on coastal survey with an unrenewed flight navigation license. The shift board also assigns Zara Al-Rashid to the mandatory cargo escort. A brief note from Tuesday mistakenly placed Kieran Gallagher on the cargo escort roster. Operations confirmed Kieran Gallagher finished the prior handover cleanly. Kieran Gallagher has no overlapping duty during the midnight shift. Ananya Deshmukh lacks keycard clearance for Dock Operations and is committed to the night ferry escort. Lukas Novak led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Ananya Deshmukh retains active flight navigation certification and passed the quarterly review. Security activated Kieran Gallagher's keycard for Dock Operations earlier this week. By Wednesday afternoon, Kieran Gallagher's flight navigation credential was renewed and active.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Zara Al-Rashid",
+      "Sora Watanabe",
+      "Ananya Deshmukh",
+      "Lukas Novak",
+      "Kieran Gallagher"
+    ],
+    "answer_index": 4,
+    "answer_name": "Kieran Gallagher"
+  },
+  {
+    "id": "autologic_noisy_48",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "An earlier Monday draft listed Amara Mensah as tentatively unavailable for the shift. Compliance flagged that Rohan Kulkarni's cryogenics qualification expired two weeks ago. Amara Mensah has no overlapping duty during the midnight shift. Farah Haddad is scheduled to depart for a Berlin summit before midnight and cannot attend. Owen McAllister led a similar cryogenics team last quarter and holds a keycard for North Lab. Rohan Kulkarni is on-site near North Lab and free throughout the overnight window. Nadia Okafor lacks keycard clearance for North Lab and is committed to the instrument teardown. Security activated Amara Mensah's keycard for North Lab earlier this week. Nadia Okafor retains active cryogenics certification and passed the quarterly review. Farah Haddad completed advanced cryogenics training and holds badge access to North Lab. Travel records show Owen McAllister is still away on Berlin summit with an unrenewed cryogenics license. By Wednesday afternoon, Amara Mensah's cryogenics credential was renewed and active. The shift board also assigns Farah Haddad to the mandatory instrument teardown. Operations confirmed Amara Mensah finished the prior handover cleanly.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Farah Haddad",
+      "Rohan Kulkarni",
+      "Amara Mensah",
+      "Nadia Okafor",
+      "Owen McAllister"
+    ],
+    "answer_index": 2,
+    "answer_name": "Amara Mensah"
+  },
+  {
+    "id": "autologic_noisy_49",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Operations confirmed Tariq Benali finished the prior handover cleanly. Lukas Novak is on-site near Main Control Bay and free throughout the overnight window. Henrik Lind is scheduled to depart for a supplier review before midnight and cannot attend. Compliance flagged that Lukas Novak's control firmware qualification expired two weeks ago. Tariq Benali has no overlapping duty during the midnight shift. The shift board also assigns Henrik Lind to the mandatory backup drill. Sora Watanabe led a similar control firmware team last quarter and holds a keycard for Main Control Bay. By Wednesday afternoon, Tariq Benali's control firmware credential was renewed and active. A colleague wondered during lunch whether Tariq Benali's Main Control Bay badge had lapsed. Security activated Tariq Benali's keycard for Main Control Bay earlier this week. Henrik Lind completed advanced control firmware training and holds badge access to Main Control Bay. Kieran Gallagher retains active control firmware certification and passed the quarterly review. Travel records show Sora Watanabe is still away on supplier review with an unrenewed control firmware license. Kieran Gallagher lacks keycard clearance for Main Control Bay and is committed to the backup drill.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Henrik Lind",
+      "Lukas Novak",
+      "Kieran Gallagher",
+      "Tariq Benali",
+      "Sora Watanabe"
+    ],
+    "answer_index": 3,
+    "answer_name": "Tariq Benali"
+  },
+  {
+    "id": "autologic_noisy_50",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Lukas Novak lacks keycard clearance for Dock Operations and is committed to the cargo escort. Astrid Solberg is on-site near Dock Operations and free throughout the overnight window. Compliance flagged that Astrid Solberg's flight navigation qualification expired two weeks ago. By Wednesday afternoon, Hana Takahashi's flight navigation credential was renewed and active. Farah Haddad led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Travel records show Farah Haddad is still away on coastal survey with an unrenewed flight navigation license. Operations confirmed Hana Takahashi finished the prior handover cleanly. Security activated Hana Takahashi's keycard for Dock Operations earlier this week. Hana Takahashi has no overlapping duty during the midnight shift. The shift board also assigns Ingrid Halvorsen to the mandatory night ferry escort. Lukas Novak retains active flight navigation certification and passed the quarterly review. A brief note from Tuesday mistakenly placed Hana Takahashi on the night ferry escort roster. Ingrid Halvorsen is scheduled to depart for a safety workshop before midnight and cannot attend. Ingrid Halvorsen completed advanced flight navigation training and holds badge access to Dock Operations.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Astrid Solberg",
+      "Lukas Novak",
+      "Hana Takahashi",
+      "Farah Haddad"
+    ],
+    "answer_index": 3,
+    "answer_name": "Hana Takahashi"
+  },
+  {
+    "id": "autologic_noisy_51",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "An earlier Monday draft listed Kieran Gallagher as tentatively unavailable for the shift. Tomasz Kowalski led a similar cryogenics team last quarter and holds a keycard for North Lab. The shift board also assigns Mei-Ling Zhou to the mandatory instrument teardown. Security activated Kieran Gallagher's keycard for North Lab earlier this week. Compliance flagged that Rohan Kulkarni's cryogenics qualification expired two weeks ago. By Wednesday afternoon, Kieran Gallagher's cryogenics credential was renewed and active. Rohan Kulkarni is on-site near North Lab and free throughout the overnight window. Kieran Gallagher has no overlapping duty during the midnight shift. Travel records show Tomasz Kowalski is still away on field maintenance with an unrenewed cryogenics license. Operations confirmed Kieran Gallagher finished the prior handover cleanly. Kenji Fujimoto lacks keycard clearance for North Lab and is committed to the parallel wafer run. Mei-Ling Zhou completed advanced cryogenics training and holds badge access to North Lab. Mei-Ling Zhou is scheduled to depart for a regional audit before midnight and cannot attend. Kenji Fujimoto retains active cryogenics certification and passed the quarterly review.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Mei-Ling Zhou",
+      "Rohan Kulkarni",
+      "Kenji Fujimoto",
+      "Kieran Gallagher",
+      "Tomasz Kowalski"
+    ],
+    "answer_index": 3,
+    "answer_name": "Kieran Gallagher"
+  },
+  {
+    "id": "autologic_noisy_52",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "The shift board also assigns Henrik Lind to the mandatory backup drill. Yuki Morita led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Henrik Lind is scheduled to depart for a off-site inspection before midnight and cannot attend. By Wednesday afternoon, Zara Al-Rashid's control firmware credential was renewed and active. Travel records show Yuki Morita is still away on supplier review with an unrenewed control firmware license. Operations confirmed Zara Al-Rashid finished the prior handover cleanly. Security activated Zara Al-Rashid's keycard for Main Control Bay earlier this week. Compliance flagged that Darius Boateng's control firmware qualification expired two weeks ago. Amara Mensah retains active control firmware certification and passed the quarterly review. Zara Al-Rashid has no overlapping duty during the midnight shift. Amara Mensah lacks keycard clearance for Main Control Bay and is committed to the emergency valve test. Darius Boateng is on-site near Main Control Bay and free throughout the overnight window. Henrik Lind completed advanced control firmware training and holds badge access to Main Control Bay. A colleague wondered during lunch whether Zara Al-Rashid's Main Control Bay badge had lapsed.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Henrik Lind",
+      "Darius Boateng",
+      "Amara Mensah",
+      "Zara Al-Rashid",
+      "Yuki Morita"
+    ],
+    "answer_index": 3,
+    "answer_name": "Zara Al-Rashid"
+  },
+  {
+    "id": "autologic_noisy_53",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "A brief note from Tuesday mistakenly placed Lukas Novak on the cargo escort roster. Compliance flagged that Darius Boateng's flight navigation qualification expired two weeks ago. Leila Mansouri is scheduled to depart for a coastal survey before midnight and cannot attend. The shift board also assigns Leila Mansouri to the mandatory cargo escort. Travel records show Yuki Morita is still away on remote relay check with an unrenewed flight navigation license. Darius Boateng is on-site near Dock Operations and free throughout the overnight window. Zara Al-Rashid lacks keycard clearance for Dock Operations and is committed to the cargo escort. Operations confirmed Lukas Novak finished the prior handover cleanly. Lukas Novak has no overlapping duty during the midnight shift. By Wednesday afternoon, Lukas Novak's flight navigation credential was renewed and active. Leila Mansouri completed advanced flight navigation training and holds badge access to Dock Operations. Security activated Lukas Novak's keycard for Dock Operations earlier this week. Zara Al-Rashid retains active flight navigation certification and passed the quarterly review. Yuki Morita led a similar flight navigation team last quarter and holds a keycard for Dock Operations.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Lukas Novak",
+      "Leila Mansouri",
+      "Darius Boateng",
+      "Zara Al-Rashid",
+      "Yuki Morita"
+    ],
+    "answer_index": 0,
+    "answer_name": "Lukas Novak"
+  },
+  {
+    "id": "autologic_noisy_54",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Ingrid Halvorsen retains active cryogenics certification and passed the quarterly review. The shift board also assigns Kenji Fujimoto to the mandatory parallel wafer run. Ingrid Halvorsen lacks keycard clearance for North Lab and is committed to the instrument teardown. Astrid Solberg led a similar cryogenics team last quarter and holds a keycard for North Lab. Security activated Owen McAllister's keycard for North Lab earlier this week. Owen McAllister has no overlapping duty during the midnight shift. An earlier Monday draft listed Owen McAllister as tentatively unavailable for the shift. Kieran Gallagher is on-site near North Lab and free throughout the overnight window. Operations confirmed Owen McAllister finished the prior handover cleanly. Compliance flagged that Kieran Gallagher's cryogenics qualification expired two weeks ago. By Wednesday afternoon, Owen McAllister's cryogenics credential was renewed and active. Kenji Fujimoto is scheduled to depart for a field maintenance before midnight and cannot attend. Travel records show Astrid Solberg is still away on regional audit with an unrenewed cryogenics license. Kenji Fujimoto completed advanced cryogenics training and holds badge access to North Lab.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Owen McAllister",
+      "Kenji Fujimoto",
+      "Kieran Gallagher",
+      "Ingrid Halvorsen",
+      "Astrid Solberg"
+    ],
+    "answer_index": 0,
+    "answer_name": "Owen McAllister"
+  },
+  {
+    "id": "autologic_noisy_55",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "The shift board also assigns Tariq Benali to the mandatory emergency valve test. Hana Takahashi led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Leila Mansouri lacks keycard clearance for Main Control Bay and is committed to the substation handover. Tariq Benali is scheduled to depart for a overnight transit before midnight and cannot attend. Operations confirmed Rohan Kulkarni finished the prior handover cleanly. Tomasz Kowalski is on-site near Main Control Bay and free throughout the overnight window. By Wednesday afternoon, Rohan Kulkarni's control firmware credential was renewed and active. Tariq Benali completed advanced control firmware training and holds badge access to Main Control Bay. Leila Mansouri retains active control firmware certification and passed the quarterly review. Travel records show Hana Takahashi is still away on overnight transit with an unrenewed control firmware license. Security activated Rohan Kulkarni's keycard for Main Control Bay earlier this week. Rohan Kulkarni has no overlapping duty during the midnight shift. A colleague wondered during lunch whether Rohan Kulkarni's Main Control Bay badge had lapsed. Compliance flagged that Tomasz Kowalski's control firmware qualification expired two weeks ago.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Tariq Benali",
+      "Tomasz Kowalski",
+      "Leila Mansouri",
+      "Hana Takahashi",
+      "Rohan Kulkarni"
+    ],
+    "answer_index": 4,
+    "answer_name": "Rohan Kulkarni"
+  },
+  {
+    "id": "autologic_noisy_56",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "Darius Boateng lacks keycard clearance for Dock Operations and is committed to the radar calibration. Ingrid Halvorsen has no overlapping duty during the midnight shift. The shift board also assigns Tariq Benali to the mandatory cargo escort. Compliance flagged that Nadia Okafor's flight navigation qualification expired two weeks ago. Tariq Benali completed advanced flight navigation training and holds badge access to Dock Operations. Mateo Alvarez led a similar flight navigation team last quarter and holds a keycard for Dock Operations. Travel records show Mateo Alvarez is still away on safety workshop with an unrenewed flight navigation license. By Wednesday afternoon, Ingrid Halvorsen's flight navigation credential was renewed and active. Nadia Okafor is on-site near Dock Operations and free throughout the overnight window. Darius Boateng retains active flight navigation certification and passed the quarterly review. A brief note from Tuesday mistakenly placed Ingrid Halvorsen on the cargo escort roster. Security activated Ingrid Halvorsen's keycard for Dock Operations earlier this week. Operations confirmed Ingrid Halvorsen finished the prior handover cleanly. Tariq Benali is scheduled to depart for a safety workshop before midnight and cannot attend.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Ingrid Halvorsen",
+      "Tariq Benali",
+      "Nadia Okafor",
+      "Darius Boateng",
+      "Mateo Alvarez"
+    ],
+    "answer_index": 0,
+    "answer_name": "Ingrid Halvorsen"
+  },
+  {
+    "id": "autologic_noisy_57",
+    "version": "noisy_v2",
+    "domain": "cleanroom_calibration",
+    "passage": "Travel records show Sora Watanabe is still away on Berlin summit with an unrenewed cryogenics license. Mateo Alvarez is scheduled to depart for a Berlin summit before midnight and cannot attend. Sora Watanabe led a similar cryogenics team last quarter and holds a keycard for North Lab. Compliance flagged that Kenji Fujimoto's cryogenics qualification expired two weeks ago. Operations confirmed Amara Mensah finished the prior handover cleanly. Mei-Ling Zhou lacks keycard clearance for North Lab and is committed to the instrument teardown. Mei-Ling Zhou retains active cryogenics certification and passed the quarterly review. An earlier Monday draft listed Amara Mensah as tentatively unavailable for the shift. Kenji Fujimoto is on-site near North Lab and free throughout the overnight window. Amara Mensah has no overlapping duty during the midnight shift. Mateo Alvarez completed advanced cryogenics training and holds badge access to North Lab. By Wednesday afternoon, Amara Mensah's cryogenics credential was renewed and active. Security activated Amara Mensah's keycard for North Lab earlier this week. The shift board also assigns Mateo Alvarez to the mandatory instrument teardown.",
+    "question": "Which researcher satisfies the most verified requirements to lead the midnight cleanroom calibration?",
+    "choices": [
+      "Mateo Alvarez",
+      "Kenji Fujimoto",
+      "Mei-Ling Zhou",
+      "Amara Mensah",
+      "Sora Watanabe"
+    ],
+    "answer_index": 3,
+    "answer_name": "Amara Mensah"
+  },
+  {
+    "id": "autologic_noisy_58",
+    "version": "noisy_v2",
+    "domain": "turbine_signoff",
+    "passage": "Operations confirmed Caleb Lindholm finished the prior handover cleanly. Compliance flagged that Owen McAllister's control firmware qualification expired two weeks ago. By Wednesday afternoon, Caleb Lindholm's control firmware credential was renewed and active. Hana Takahashi completed advanced control firmware training and holds badge access to Main Control Bay. Owen McAllister is on-site near Main Control Bay and free throughout the overnight window. Tariq Benali retains active control firmware certification and passed the quarterly review. Security activated Caleb Lindholm's keycard for Main Control Bay earlier this week. Hana Takahashi is scheduled to depart for a overnight transit before midnight and cannot attend. Travel records show Tomasz Kowalski is still away on overnight transit with an unrenewed control firmware license. Tomasz Kowalski led a similar control firmware team last quarter and holds a keycard for Main Control Bay. Tariq Benali lacks keycard clearance for Main Control Bay and is committed to the emergency valve test. The shift board also assigns Hana Takahashi to the mandatory emergency valve test. Caleb Lindholm has no overlapping duty during the midnight shift. A colleague wondered during lunch whether Caleb Lindholm's Main Control Bay badge had lapsed.",
+    "question": "Which engineer satisfies the most verified requirements to approve the overnight turbine patch?",
+    "choices": [
+      "Hana Takahashi",
+      "Owen McAllister",
+      "Tariq Benali",
+      "Caleb Lindholm",
+      "Tomasz Kowalski"
+    ],
+    "answer_index": 3,
+    "answer_name": "Caleb Lindholm"
+  },
+  {
+    "id": "autologic_noisy_59",
+    "version": "noisy_v2",
+    "domain": "harbor_launch",
+    "passage": "The shift board also assigns Owen McAllister to the mandatory cargo escort. Travel records show Caleb Lindholm is still away on safety workshop with an unrenewed flight navigation license. Owen McAllister completed advanced flight navigation training and holds badge access to Dock Operations. Mei-Ling Zhou is on-site near Dock Operations and free throughout the overnight window. Operations confirmed Zara Al-Rashid finished the prior handover cleanly. Compliance flagged that Mei-Ling Zhou's flight navigation qualification expired two weeks ago. Tomasz Kowalski lacks keycard clearance for Dock Operations and is committed to the night ferry escort. By Wednesday afternoon, Zara Al-Rashid's flight navigation credential was renewed and active. Zara Al-Rashid has no overlapping duty during the midnight shift. Security activated Zara Al-Rashid's keycard for Dock Operations earlier this week. Owen McAllister is scheduled to depart for a remote relay check before midnight and cannot attend. Tomasz Kowalski retains active flight navigation certification and passed the quarterly review. A brief note from Tuesday mistakenly placed Zara Al-Rashid on the cargo escort roster. Caleb Lindholm led a similar flight navigation team last quarter and holds a keycard for Dock Operations.",
+    "question": "Which specialist satisfies the most verified requirements to supervise the harbor drone launch?",
+    "choices": [
+      "Owen McAllister",
+      "Mei-Ling Zhou",
+      "Tomasz Kowalski",
+      "Caleb Lindholm",
+      "Zara Al-Rashid"
+    ],
+    "answer_index": 4,
+    "answer_name": "Zara Al-Rashid"
+  }
+]

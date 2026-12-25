@@ -56,7 +56,7 @@ from repro.v2_musr_gate0 import (
     split_paragraphs,
     yes_no_prob,
 )
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     hard_sat_whodunit,

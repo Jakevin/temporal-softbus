@@ -47,7 +47,7 @@ from repro.v2_learned_cartridge_gate1 import (
 from repro.v2_musr_gate0 import CACHE_DIR, RESULTS_DIR, load_musr_rows, save_json
 from repro.v2_musr_gate1 import cluster_bootstrap_acc_and_paired_p
 from repro.v4_fast_controls_and_stats import _count_fp16_mb, _sin_pe, pooled_multiseed_cluster_stats
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     TeamAllocationPotential,

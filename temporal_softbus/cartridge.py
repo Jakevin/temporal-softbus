@@ -68,7 +68,7 @@ class SuspectSceneClaim:
             p_means=tuple(float(x) for x in data["p_means"]),  # type: ignore[return-value]
             p_motive=tuple(float(x) for x in data["p_motive"]),  # type: ignore[return-value]
             p_opp=tuple(float(x) for x in data["p_opp"]),  # type: ignore[return-value]
-            quote=str(data["quote"]),
+            quote=str(data.get("quote", "")),
         )
 
 
@@ -94,7 +94,7 @@ class CharacterEdge:
             dst=str(data["dst"]),
             relation=str(data["relation"]),
             confidence=float(data["confidence"]),
-            quote=str(data["quote"]),
+            quote=str(data.get("quote", "")),
         )
 
 

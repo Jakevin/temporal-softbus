@@ -43,7 +43,7 @@ from repro.v2_musr_gate0 import (
     yes_no_prob,
 )
 from repro.v2_novel_styles_gate0 import REL_LABELS, chunk_chapter_scenes, parse_chapters
-from softbus.temporal import ChapterCartridge, CharacterEdge, SuspectSceneClaim, hard_sat_whodunit, solve_conspiracy_whodunit
+from temporal_softbus import ChapterCartridge, CharacterEdge, SuspectSceneClaim, hard_sat_whodunit, solve_conspiracy_whodunit
 
 NOVEL_PATH = REPO_ROOT / "data" / "v2" / "pg863_styles.txt"
 ANON_CART_DIR = RESULTS_DIR / "styles_anon_cartridges"

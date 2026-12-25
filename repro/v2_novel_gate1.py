@@ -33,7 +33,7 @@ from repro.v2_novel_styles_gate0 import (
     extract_chapter_cartridge,
 )
 import repro.v2_novel_styles_gate0 as styles_mod
-from softbus.temporal import (
+from temporal_softbus import (
     ChapterCartridge,
     CharacterEdge,
     SuspectSceneClaim,

@@ -47,7 +47,7 @@ from repro.v2_musr_gate0 import (
 )
 from repro.v2_musr_gate1 import cluster_bootstrap_acc_and_paired_p
 from repro.v2_musr_team_gate1 import parse_ta_choice
-from softbus.temporal import (
+from temporal_softbus import (
     SceneBeliefPotential,
     SuspectSceneClaim,
     TeamAllocationPotential,

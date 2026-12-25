@@ -72,3 +72,26 @@ def test_all_methods_roundtrip(tmp_path: Path) -> None:
         info = pack_fp16_cartridge_to_q2(src_p, dst_p, method=method, group_size=64)
         assert info["dst_kb"] < 165.0
         assert info["snr_db"] > 6.0
+
+
+def test_committed_cartridges_q2_manifest_integrity() -> None:
+    import hashlib
+    import json
+
+    q2_dir = REPO_ROOT / "cartridges_q2"
+    manifest = json.loads((q2_dir / "manifest.json").read_text())
+    entries = manifest["cartridges"]
+    assert len(entries) == 5, f"Expected 5 committed Q2 cartridges, got {len(entries)}"
+    for meta in entries:
+        name = meta["id"]
+        fpath = q2_dir / meta["filename"]
+        assert fpath.exists(), f"Missing committed Q2 file: {fpath}"
+        raw = fpath.read_bytes()
+        assert len(raw) == meta["dst_bytes"], f"{name} byte mismatch: {len(raw)} vs {meta['dst_bytes']}"
+        sha = hashlib.sha256(raw).hexdigest()
+        assert sha == meta["sha256"], f"{name} SHA-256 mismatch"
+        model = load_q2_cartridge(name, q2_dir, device="cpu", dtype=torch.float32)
+        h = torch.zeros(2, 2048, dtype=torch.float32)
+        out = model.fc1(h)
+        assert torch.isfinite(out).all(), f"{name} non-finite fc1 output"
+

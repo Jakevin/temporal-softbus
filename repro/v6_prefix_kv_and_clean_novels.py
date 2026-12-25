@@ -28,10 +28,10 @@ from mlx_lm import load as lm_load
 from mlx_lm.models.cache import make_prompt_cache, trim_prompt_cache
 
 TSB_ROOT = Path(__file__).resolve().parent.parent
-SB_ROOT = Path("/Volumes/1Tb/projects/softbus-release")
-for p in (str(TSB_ROOT), str(SB_ROOT)):
-    if p not in sys.path:
-        sys.path.insert(0, p)
+import os
+SB_ROOT = Path(os.environ.get("TEMPORAL_SOFTBUS_DATA_ROOT", str(TSB_ROOT)))
+if str(TSB_ROOT) not in sys.path:
+    sys.path.insert(0, str(TSB_ROOT))
 
 from repro.v2_musr_gate0 import (
     MM_ATTR_SPECS,

@@ -48,7 +48,7 @@ from repro.v2_musr_gate0 import (
     split_paragraphs,
 )
 from repro.v2_musr_gate1 import cluster_bootstrap_acc_and_paired_p
-from softbus.temporal import (
+from temporal_softbus import (
     TeamAllocationPotential,
     hard_sat_team_allocation,
     solve_team_allocation_soft_energy,
