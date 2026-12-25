@@ -15,7 +15,7 @@ import json
 import math
 import re
 from dataclasses import dataclass, field
-from itertools import product
+from itertools import permutations, product
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 from .cartridge import (
@@ -614,6 +614,80 @@ def _solve_kleene3_conjunction(
     )
 
 
+def _solve_permutation_order(
+    spec: FactorGraphSpec,
+    *,
+    hard_limit: bool,
+    eps: float,
+    tau: float,
+) -> FactorGraphResult:
+    """Exact min-plus solver over linear permutations of K entities (K <= 6).
+
+    Encodes pairwise precedence factors `(a, b, (p_F, p_T, p_U))` where `sat = perm[a] < perm[b]`,
+    unary rank factors `(a, probs_K)`, and a soft target-rank query distribution `target_rank_probs`.
+    """
+    entities = list(spec.metadata["entities"])
+    K = len(entities)
+    pair_factors = list(spec.metadata.get("pair_factors", []))
+    rank_factors = list(spec.metadata.get("rank_factors", []))
+    tr_probs = list(spec.metadata.get("target_rank_probs", [1.0 / K] * K))
+    tr_hard = max(range(K), key=lambda r: tr_probs[r])
+
+    best_per_ent = [INF] * K
+    best_assigns: List[Dict[str, int]] = [{} for _ in range(K)]
+
+    for perm in permutations(range(K)):
+        e = 0.0
+        for a, b, triple in pair_factors:
+            sat = perm[a] < perm[b]
+            if hard_limit:
+                arg = _hard_argmax_triple(*triple)
+                if arg == 1 and not sat:
+                    e = INF
+                    break
+                if arg == 0 and sat:
+                    e = INF
+                    break
+            else:
+                c0, c1 = _unary_log_odds_costs(triple, eps)
+                e += c1 if sat else c0
+        if e >= INF:
+            continue
+        for a, probs_k in rank_factors:
+            if hard_limit:
+                br = max(range(K), key=lambda r: probs_k[r])
+                if perm[a] != br:
+                    e = INF
+                    break
+            else:
+                e += _nll(probs_k[perm[a]], eps)
+        if e >= INF:
+            continue
+        for ei in range(K):
+            if hard_limit:
+                if perm[ei] == tr_hard and e < best_per_ent[ei]:
+                    best_per_ent[ei] = float(e)
+                    best_assigns[ei] = {entities[j]: perm[j] + 1 for j in range(K)}
+            else:
+                etot = float(e + _nll(tr_probs[perm[ei]], eps))
+                if etot < best_per_ent[ei]:
+                    best_per_ent[ei] = etot
+                    best_assigns[ei] = {entities[j]: perm[j] + 1 for j in range(K)}
+
+    energies = {entities[i]: float(best_per_ent[i]) for i in range(K)}
+    pred_idx = min(range(K), key=lambda i: energies[entities[i]])
+    winner = entities[pred_idx]
+    status = "unsat" if (hard_limit and all(energies[en] >= INF / 2 for en in entities)) else "ok"
+    return FactorGraphResult(
+        pred_value=winner,
+        pred_idx=pred_idx,
+        energies=energies,
+        probs=_softmin_probs(energies, entities, tau),
+        best_assignment=best_assigns[pred_idx] or {spec.target_var: winner},
+        status=status,
+    )
+
+
 def solve_factor_graph(
     spec: FactorGraphSpec,
     *,
@@ -627,6 +701,7 @@ def solve_factor_graph(
       - Exact O(T L^2) Viterbi DP when `transition_factors` are present.
       - Exact factorized reliability-gated minimization for `"whodunit_mmo"` IR.
       - Tropical Kleene-3 (K3) conjunction for `"kleene3_conjunction"` IR.
+      - Exact permutation linear-order solver for `"permutation_order"` IR.
       - Exact general target/auxiliary discrete factor-graph solver otherwise.
     """
     if spec.transition_factors:
@@ -635,6 +710,8 @@ def solve_factor_graph(
         return _solve_whodunit_factorized(spec, hard_limit=hard_limit, eps=eps, tau=tau)
     if spec.metadata.get("ir_family") == "kleene3_conjunction":
         return _solve_kleene3_conjunction(spec, hard_limit=hard_limit, eps=eps, tau=tau)
+    if spec.metadata.get("ir_family") == "permutation_order":
+        return _solve_permutation_order(spec, hard_limit=hard_limit, eps=eps, tau=tau)
     return _solve_general_target_factor_graph(spec, hard_limit=hard_limit, eps=eps, tau=tau)
 
 
@@ -1097,5 +1174,28 @@ def build_kleene3_factor_graph(
             "ir_family": "kleene3_conjunction",
             "checks": checks,
             "hard_mode": hard_mode,
+        },
+    )
+
+
+def build_permutation_order_factor_graph(
+    entities: Sequence[str],
+    pair_factors: Sequence[Tuple[int, int, Tuple[float, float, float]]],
+    rank_factors: Sequence[Tuple[int, Sequence[float]]],
+    target_rank_probs: Sequence[float],
+) -> FactorGraphSpec:
+    """Compile linear-ordering clues into an exact permutation `FactorGraphSpec`."""
+    ents = list(entities)
+    if len(ents) > 6:
+        raise ValueError(f"Exact permutation enumeration supports K <= 6 (got {len(ents)})")
+    return FactorGraphSpec(
+        variables=[FactorVar(name="H_target_entity", domain=ents)],
+        target_var="H_target_entity",
+        metadata={
+            "ir_family": "permutation_order",
+            "entities": ents,
+            "pair_factors": [(int(a), int(b), tuple(float(x) for x in t)) for a, b, t in pair_factors],
+            "rank_factors": [(int(a), [float(x) for x in pr]) for a, pr in rank_factors],
+            "target_rank_probs": [float(x) for x in target_rank_probs],
         },
     )

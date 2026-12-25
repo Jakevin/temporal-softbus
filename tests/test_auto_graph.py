@@ -16,6 +16,7 @@ from temporal_softbus import (
     TeamAllocationPotential,
     build_auto_factor_graph_from_clauses,
     build_kleene3_factor_graph,
+    build_permutation_order_factor_graph,
     build_requirement_factor_graph,
     compile_epistemic_to_ir,
     compile_team_allocation_to_ir,
@@ -218,5 +219,37 @@ def test_kleene3_truth_table_and_unanimity_unsat() -> None:
     assert solve_factor_graph(spec_u, hard_limit=True).status == "unsat"
     assert solve_factor_graph(spec_u, hard_limit=False).status == "ok"
     assert solve_factor_graph(spec_u, hard_limit=False).pred_value == "False"
+
+
+def test_permutation_order_exact() -> None:
+    ents = ["gray", "red", "purple", "blue", "black"]
+    # True order: black(4) < blue(3) < gray(0) < purple(2) < red(1)
+    pairs = [
+        (4, 3, (0.04, 0.92, 0.04)),  # black < blue
+        (3, 0, (0.05, 0.90, 0.05)),  # blue < gray
+        (0, 1, (0.05, 0.90, 0.05)),  # gray < red
+    ]
+    ranks = [(2, [0.02, 0.02, 0.02, 0.92, 0.02])]  # purple == index 3 (4th)
+    spec = build_permutation_order_factor_graph(ents, pairs, ranks, [0.96, 0.01, 0.01, 0.01, 0.01])
+    assert solve_factor_graph(spec, hard_limit=False).pred_value == "black"
+    assert solve_factor_graph(spec, hard_limit=True).pred_value == "black"
+    assert solve_factor_graph(spec, hard_limit=True).status == "ok"
+
+
+def test_permutation_order_soft_recovery_vs_unsat() -> None:
+    ents = ["gray", "red", "purple", "blue", "black"]
+    ranks = [(2, [0.02, 0.02, 0.02, 0.92, 0.02])]
+    # Add one noisy conflicting edge (red < black with moderate confidence): Hard -> UNSAT, Soft -> recovers "black"!
+    noisy_pairs = [
+        (4, 3, (0.03, 0.94, 0.03)),
+        (3, 0, (0.03, 0.94, 0.03)),
+        (0, 1, (0.03, 0.94, 0.03)),
+        (1, 4, (0.35, 0.60, 0.05)),
+    ]
+    spec_noisy = build_permutation_order_factor_graph(ents, noisy_pairs, ranks, [0.96, 0.01, 0.01, 0.01, 0.01])
+    assert solve_factor_graph(spec_noisy, hard_limit=True).status == "unsat"
+    res_soft = solve_factor_graph(spec_noisy, hard_limit=False)
+    assert res_soft.status == "ok" and res_soft.pred_value == "black"
+
 
 

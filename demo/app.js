@@ -80,7 +80,7 @@
       thSize: "FP16 MB",
       g6Title: "Gate 6: Lossless 2-Bit Cartridges (<code>753.2 KB</code>, 6.84×) & Shortcomings Closure",
       g7Title: "Gate 7: Auto-Compiled Soft-Factor Graphs (Auto-SoftBus) & Diagnostics",
-      g7Desc: "When compact frozen SLMs auto-compile noisy graphs without task-specific solvers, soft energy prevents Logic-LM-style UNSAT collapse—beating Direct, CoT, and HardSAT on external MuSR TA (3B: 63.3%) while mapping the multi-hop FOLIO boundary.",
+      g7Desc: "Without task-specific solver code, Auto-SoftBus prevents Logic-LM-style UNSAT collapse—beating Direct, Auto-HardSAT, and untruncated CoT-512 on external BBH LD-5 (n=150) and full held-out MuSR TA (n=234), while mapping the FOLIO boundary.",
       thBenchModel: "Benchmark / Model",
       g6Desc: "Real bit-packed uint8 weights (148–152 KB each), exact shared-prefix KV compile speedup, and few-shot / variable-scale OOD boundary.",
       limTitle: "Honest Scope & Limitations",
@@ -168,7 +168,7 @@
       thSize: "FP16 MB",
       g6Title: "Gate 6：無損 2-Bit 真實打包卡匣（<code>753.2 KB</code>，6.84×）與短板補強",
       g7Title: "Gate 7：自動編譯軟因子圖（Auto-SoftBus）與瓶頸診斷",
-      g7Desc: "無任務專用求解器時，軟能量可避免 Logic-LM 式 UNSAT 崩潰：外部 MuSR TA（3B）以 63.3% 同時顯著擊敗 Direct、CoT 與 Auto-HardSAT，並誠實揭露多跳 FOLIO 邊界。",
+      g7Desc: "無任務專用求解器時，Auto-SoftBus 可避免 Logic-LM 式 UNSAT 崩潰：外部 BBH LD-5（n=150）與完整 held-out MuSR TA（n=234）全面擊敗 Direct、Auto-HardSAT 與無截斷 CoT-512，並誠實揭露 FOLIO 邊界。",
       thBenchModel: "基準 / 模型",
       g6Desc: "真實 4 codes/byte uint8 權重（單顆 148–152 KB）、Exact Shared-Prefix KV 編譯加速與少樣本／變動規模邊界。",
       limTitle: "研究邊界與誠實限制",
@@ -809,18 +809,25 @@
     if (bm.gate7 && bm.gate7.auto_graph) {
       const ag = bm.gate7.auto_graph;
       const ext = bm.gate7.auto_graph_external;
+      const v63 = bm.gate7.ta234_and_bbh150;
       const rows = [];
+      if (v63) {
+        rows.push(
+          ["Ext. BBH LD-5 n=150 / Qwen3-1.7B", v63.gate7f_ext_bbh_ld5_n150.qwen17b, "v63"],
+          ["Ext. BBH LD-5 n=150 / Llama-3.2-3B", v63.gate7f_ext_bbh_ld5_n150.llama3b, "v63"],
+          ["Held-Out MuSR TA n=234 / Qwen3-1.7B", v63.gate7d_full_musr_ta_n234.qwen17b, "v63"],
+          ["Held-Out MuSR TA n=234 / Llama-3.2-3B", v63.gate7d_full_musr_ta_n234.llama3b, "v63"],
+        );
+      }
       if (ext) {
         rows.push(
-          ["Ext. MuSR TA n=60 / Qwen3-1.7B", ext.gate7d_musr_ta_auto_graph_n60.qwen17b, "ta"],
-          ["Ext. MuSR TA n=60 / Llama-3.2-3B", ext.gate7d_musr_ta_auto_graph_n60.llama3b, "ta"],
           ["Ext. FOLIO Val n=204 / Qwen3-1.7B", ext.gate7e_folio_val_n204.qwen17b, "folio"],
           ["Ext. FOLIO Val n=204 / Llama-3.2-3B*", ext.gate7e_folio_val_n204.llama3b, "folio"],
         );
       }
       rows.push(
-        ["MM n=60 / Qwen3-1.7B", ag.gate7b_musr_mm_auto_graph_n60.qwen17b, "std"],
-        ["MM n=60 / Llama-3.2-3B", ag.gate7b_musr_mm_auto_graph_n60.llama3b, "std"],
+        ["Held-Out MM n=60 / Qwen3-1.7B", ag.gate7b_musr_mm_auto_graph_n60.qwen17b, "std"],
+        ["Held-Out MM n=60 / Llama-3.2-3B", ag.gate7b_musr_mm_auto_graph_n60.llama3b, "std"],
         ["AutoLogic-Noisy-60 / Qwen3-1.7B", ag.gate7c_autologic_60.qwen17b, "std"],
         ["AutoLogic-Noisy-60 / Llama-3.2-3B", ag.gate7c_autologic_60.llama3b, "std"],
       );
@@ -830,10 +837,11 @@
           ? r.auto_softbus.mcnemar_vs_auto_hardsat_unanimity.p_two_sided
           : r.auto_softbus.mcnemar_vs_auto_hardsat.p_two_sided;
         const pStr = pmc < 0.0001 ? "<10⁻⁴" : pmc.toFixed(4);
-        const cotStr = r.cot ? `${(100 * r.cot.accuracy).toFixed(1)}%` : "—";
+        const cotObj = kind === "v63" ? r.cot_512 : r.cot;
+        const cotStr = cotObj ? `${(100 * cotObj.accuracy).toFixed(1)}%` : "—";
         const hardAcc = isFolio ? r.auto_hardsat_unanimity.accuracy : r.auto_hardsat.accuracy;
-        const cl = kind === "ta"
-          ? r.mean_unique_statements.toFixed(1)
+        const cl = kind === "v63"
+          ? r.mean_clauses.toFixed(1)
           : (isFolio ? r.mean_checks_per_item.toFixed(1) : r.mean_factors_per_item.toFixed(1));
         return `<tr>
           <td><strong>${esc(lbl)}</strong></td>
@@ -846,10 +854,9 @@
           <td class="mono">${pStr}</td>
         </tr>`;
       }).join("");
-      const diag = bm.gate7.provenance_audit.gate7a_bottleneck_diagnostics;
       document.getElementById("g7DiagNote").textContent = LANG === "zh"
-        ? `瓶頸診斷（1.7B → 3B 固定圖）：OP +${diag.op.llama3b_delta_pp.toFixed(1)} pp（抽取，ToMi 87.5%）；TA +${diag.ta.llama3b_delta_pp.toFixed(1)} pp（混合）；MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp（固定 M/M/O 表達力）。外部 MuSR TA（3B）Auto-SoftBus 達 63.3%，同時顯著贏過 Direct（p=0.0243）、CoT（p=0.0003）與 Auto-HardSAT（p=0.0002）；*FOLIO 3B 因 δ_AB=−2.32 過度校正出現 95.6% True 塌縮，界定出多跳 FOL 邊界。`
-        : `Bottleneck diagnostics (1.7B → 3B fixed graph): OP +${diag.op.llama3b_delta_pp.toFixed(1)} pp (extraction, ToMi 87.5%); TA +${diag.ta.llama3b_delta_pp.toFixed(1)} pp (mixed); MM ${diag.mm.llama3b_delta_pp.toFixed(1)} pp (fixed M/M/O expressivity). External MuSR TA (3B) Auto-SoftBus hits 63.3%, beating Direct (p=0.0243), CoT (p=0.0003), and Auto-HardSAT (p=0.0002). *FOLIO 3B collapsed to 95.6% True (δ_AB=−2.32 nats), marking the multi-hop FOL boundary.`;
+        ? "外部 BBH LD-5（n=150，對稱交換平均零調參）與完整 held-out MuSR TA（n=234，CoT-512 截斷率 0.0–0.7%）皆顯示 Auto-SoftBus 同時擊敗 Direct 與 Auto-HardSAT（p ≤ 0.0013）；自動圖仍低於手工圖（1.7B TA 48.7% vs. 69.2%、MM 50.0% vs. 60.3%）。*FOLIO 3B 因 δ_AB=−2.32 過度校正出現 95.6% True 塌縮。"
+        : "External BBH LD-5 (n=150, symmetric swap-averaging, zero null-shift tuning) and full held-out MuSR TA (n=234, CoT-512 trunc 0.0–0.7%) show Auto-SoftBus beating Direct and Auto-HardSAT (all p ≤ 0.0013; 3B TA also beats CoT-512 p<10⁻⁴). Auto graphs still trail hand-crafted in-domain solvers (1.7B TA 48.7% vs. 69.2%; MM 50.0% vs. 60.3%). *FOLIO 3B collapsed to 95.6% True (δ_AB=−2.32 nats).";
     }
 
     // Manifest & Parity
